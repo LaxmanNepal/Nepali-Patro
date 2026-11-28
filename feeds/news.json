@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28T13:41:11.035504+00:00",
-  "lastSuccessfulUpdate": "2026-11-28T13:41:11.035504+00:00",
-  "newestPublishedTime": "2026-11-28T13:38:34+00:00",
+  "updatedAt": "2026-11-28T21:18:41.899879+00:00",
+  "lastSuccessfulUpdate": "2026-11-28T21:18:41.899879+00:00",
+  "newestPublishedTime": "2026-11-28T21:15:00+00:00",
   "status": "fresh",
   "source": "feeds/feeds.js",
   "feedCount": 34,
@@ -27,13 +27,783 @@
   ],
   "items": [
     {
-      "title": "घोप्टेभिरको सडक खुल्यो, तुइनखोलामा दिउँसो बन्द हुने",
-      "description": "नारायणगढ । पृथ्वी राजमार्गअन्तर्गत मुग्लिन–नौबिसे सडकखण्डको घोप्टेभिरमा आज साँझ ५ बजेदेखि सडक पूर्ण रूपमा सञ्चालनमा आएको छ । गत मङ्सिर ५ गतेदेखि आजसम्म दिउँसो सवारी आवागमन रोकेर पहिरो व्यवस्थापन तथा सडक सुरक्षित बनाउने काम गरिएको थियो",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/twin-khola-narayanghat-mugling-roady_npl_hiralal-gurung-6_NGPhrt19Ki.webp",
+      "title": "कस्तो रहला यो साताको तपाईंको भाग्य ?",
+      "description": "मंसिर १३ गते आइतबारदेखि १९ गते शनिबारसम्मको साप्ताहिक राशिफल। मेष (चू,चे,चो,ला,लि,लू,ले,लो,अ) सोमबारसम्मको समय मध्यम रहेकोले सरकारी तथा प्रशासनिक काममा कमजोर उपस्थिति रहनेछ। परिवारजनको असहयोगले नयाँ योजनाहरू थाती रहनेछन्। घरेलु कामको चापले गर्दा बाहिरी क्षेत्रमा सामेल हुन",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/horoscope_wraKHnbZ5T.jpg",
       "sourceLogo": "https://ratopati.com/favicon.ico",
       "sourceName": "रातोपाटी",
-      "publishedTime": "2026-11-28T13:38:34+00:00",
-      "articleUrl": "https://www.ratopati.com/story/608226/ghoptebhir-road-reopens-tuinkhola-to-be-closed-at-noon",
+      "publishedTime": "2026-11-28T21:15:00+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608256/how-was-your-luck-this-week",
+      "category": "national"
+    },
+    {
+      "title": "बर्दियामा स्थानीय तहमा भूमि प्रशासन सेवा विस्तारको तयारी",
+      "description": "बर्दिया । भूमि प्रशासनसम्बन्धी सेवा नागरिकलाई आफ्नै स्थानीय तहबाट उपलब्ध गराउने सरकारी नीतिअनुसार बर्दियामा सेवा विस्तारको तयारी तीव्र पारिएको छ । जिल्लाका आठ स्थानीय तहमध्ये राजापुर र ठाकुरबाबा नगरपालिकाले सेवा सञ्चालनमा ल्याइसकेका छन् भने बाँकी छ",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/OcMKe8olse.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T18:58:35+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608255/preparations-to-expand-land-administration-services-at-local-level-in-bardiya",
+      "category": "national"
+    },
+    {
+      "title": "जनताप्रति उत्तरदायी भएर काम गर्नुपर्छ : गृहमन्त्री गुरुङ",
+      "description": "सुनसरी । गृहमन्त्री सुधन गुरुङले जनताप्रति उत्तरदायी भएर काम गर्नुपर्ने बताएका छन् । शनिबार इटहरीमा आयोजित तमु ह्युल छोंज धी गुरुङ राष्ट्रिय परिषद्को १५औँ राष्ट्रिय पार्षद् सभालाई सम्बोधन गर्दै उनले जनताभन्दा माथि नेता नभई जनतालाई सधैँ",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/3GdMDj7kzy.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T18:54:05+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608254/we-must-act-responsibly-towards-the-people-home-minister-gurung",
+      "category": "politics"
+    },
+    {
+      "title": "मन्त्री श्रेष्ठद्वारा म्याग्दी र पर्वतका बाढी प्रभावित क्षेत्रको निरीक्षण",
+      "description": "म्याग्दी । ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले कालीगण्डकी नदीमा आएको बाढीबाट क्षति पुगेका म्याग्दी र पर्वतका विभिन्न क्षेत्रको शनिबार स्थलगत निरीक्षण गरेका छन् । सिँचाइ विभाग, नेपाल विद्युत् प्राधिकरण, सम्बन्धित जिल्लाका प्रमुख जिल्ला अधिकारी तथा",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/0WB8I5wJwM.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T18:50:39+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608253/minister-shrestha-inspects-flood-affected-areas-of-myagdi-and-parbat",
+      "category": "politics"
+    },
+    {
+      "title": "१२ बजे १२ समाचार : मधेसमा दलहरूको दौडधुप, स्वास्थ्य बजेट खुम्चिँदा आधारभूत सेवामै संकट",
+      "description": "काठमाडौँ । आज दिनभरका मुख्यमुख्य घटनाक्रमसहित रातोपाटीको रात्रिकालीन प्रस्तुति रातोपाटी ब्रिफिङमा १२ बजे १२ समाचार लिएर हाजिर भएका छौँ– १. संसद् र सडकबाट खबरदारी गर्ने कांग्रेसको निर्णय नेपाली कांग्रेसले भदौ २३ र २४ का घटनासँग सम्बन्धित छानबिन,",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/12-news_A7brB45rup.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T18:15:00+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608251/12-oclock-12-news-political-parties-in-madhesh-crisis-in-basic-services-as-health-budget-shrinks",
+      "category": "politics"
+    },
+    {
+      "title": "एक करोडभन्दा बढी मूल्यको फर्सीको बियाँ बरामद",
+      "description": "झापा । यहाँको मेचीनगर नगरपालिका–१ स्थित भालुखोपको जङ्गलमा लुकाई छिपाइ राखिएको अवस्थामा १९ हजार ४०० केजी फर्सीको बियाँ बरामद भएको छ । सशस्त्र प्रहरी बल नेपाल नं २ गण झापाबाट खटिएको टोलीले शनिबार दिउँसो बेवारिसे अवस्थामा",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/jhapa__dhzolqasr2_QnjZRO8TPN.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T18:05:34+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608252/pumpkin-seeds-worth-over-rs-10-million-seized",
+      "category": "national"
+    },
+    {
+      "title": "स्रोत नखुलेको रकमसहित दुई भारतीय नागरिक पक्राउ",
+      "description": "जनार्जन खत्रीसर्लाही, मङ्सिर १२ गते । सर्लाहीमा शनिबार स्रोत नखुलेको चार लाख नेपाली रुपियाँसहित दुई भारतीय युवक पक्राउ परेका छन् । पक्राउ पर्नेमा भारतको सितामढी इनर्वा ग्राम १ बस्न...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/393866/conversions/2-indians-Pakrau-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-11-28T17:54:50+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/230768",
+      "category": "national"
+    },
+    {
+      "title": "नेपाल मत्स्य समाजको नयाँ नेतृत्व चयन",
+      "description": "काठमाडौं। नेपाल मत्स्य समाजको सातौँ वार्षिक साधारण सभा तथा अधिवेशनले युगल किशोर तिवारीको अध्यक्षतामा नयाँ कार्यसमिति चयन गरेको छ। धोबीघाटमा शुक्रबार सम्पन्न अधिवेशनले ११ सदस्यीय कार्यसमिति सर्वसम्मत रूपमा चयन गरेको हो। अधिवेशनमा समाजकी अध्यक्ष डा. सुनिला राईको अध्यक्षता र कृषि, वन तथा वातावरण मन्त्री गीता चौधरीको प्रमुख आतिथ्य रहेको थियो। कार्यक्रममा मत्स्यप",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-11-28T17:46:43+00:00",
+      "articleUrl": "https://nepalnews.com/2026/11/28/nepal-fisheries-society-elects-new-leadership/",
+      "category": "business"
+    },
+    {
+      "title": "पोचेटिनोको युनाइटेडलाई ब्रेन्टफर्डको झट्का",
+      "description": "",
+      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/IMG_4944-1795887440.jpeg",
+      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
+      "sourceName": "हाम्रो खेलकुद",
+      "publishedTime": "2026-11-28T17:37:34+00:00",
+      "articleUrl": "https://www.hamrokhelkud.com/detail/175581",
+      "category": "sports"
+    },
+    {
+      "title": "कृषि र पशुपालनलाई व्यावसायिक बनाउने अभियानमा सत्यवती गाउँपालिका",
+      "description": "काठमाडौँ, मङ्सिर १२ गते । गुल्मीको सत्यवती गाउँपालिकाले स्थानीय किसानलाई निर्वाहमुखी कृषिबाट व्यावसायिक कृषितर्फ अग्रसर गराउने अभियान सञ्चालन गरिरहेको छ । स्थानीय भूगोल, हावापानी र...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/393864/conversions/photo-1-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-11-28T17:37:02+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/230766",
+      "category": "national"
+    },
+    {
+      "title": "ब्रेन्टफर्डसँग म्यानचेस्टर युनाइटेड ४–० ले पराजित",
+      "description": "काठमाडौँ । इङ्लिस प्रिमियर लिग अन्तर्गत सम्पन्न खेलमा ब्रेन्टफर्डले म्यानचेस्टर युनाइटेडमाथि ४–० गोलको फराकिलो जित दर्ता गरेको छ । म्यानचेस्टर युनाइटेडको घरेलु मैदानमा भएको खेलमा पाहुना टोली ब्रेन्टफर्ड पूर्ण रूपमा हाबी रह्यो । खेलको १९औँ मिनेटमा",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/man-united_UWwpfJqXWt.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T17:31:18+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608250/manchester-united-lost-4-0-to-brentford",
+      "category": "national"
+    },
+    {
+      "title": "घोप्टेभिरको सडक खुल्यो, तुइनखोलामा दिउँसो बन्द हुने",
+      "description": "नारायणगढ (चितवन), मङ्सिर १२ गते । पृथ्वी राजमार्गअन्तर्गत मुग्लिन–नौबिसे सडकखण्डको घोप्टेभिरमा आज साँझदेखि सडक पूर्णरूपमा सञ्चालनमा आएको छ ।गत मङ्सिर ५ गतेदेखि आजसम्म दिउँसो सवारी...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/393868/conversions/SA_Narayanghad-IMG_2216-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-11-28T17:29:24+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/230770",
+      "category": "national"
+    },
+    {
+      "title": "झारफुक गरेर निको पार्ने भन्दै भाइरल भएका व्यक्ति पक्राउ",
+      "description": "जुम्ला । झारफुकमार्फत बिरामी निको पार्ने दाबी गर्दै सामाजिक सञ्जालमा भाइरल भएको भिडियोमा देखिएका एक व्यक्ति पक्राउ परेका छन्। पक्राउ पर्नेमा जुम्लाको गुठिचौर गाउँपालिका–१ निवासी ४६ वर्षीय कालीबहादुर रोकाया रहेका छन्। उनी सोही स्थानकी १४ वर्षीया सावित्री रोकायालाई झारफुक गरेर निको पार्ने भन्दै सार्वजनिक भएको भिडियोमा देखिएका थिए। जिल्ला प्रहरी कार्यालय जुम्ला",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-11-28T17:28:34+00:00",
+      "articleUrl": "https://nepalnews.com/2026/11/28/man-arrested-for-claiming-to-cure-viral-infection-by-blowing-on-herbs/",
+      "category": "business"
+    },
+    {
+      "title": "धारा नेपालगन्ज म्याराथनको उपाधि पहिलोपटक विदेशी खेलाडीलाई",
+      "description": "",
+      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/IMG_4943-1795886689.jpeg",
+      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
+      "sourceName": "हाम्रो खेलकुद",
+      "publishedTime": "2026-11-28T17:25:05+00:00",
+      "articleUrl": "https://www.hamrokhelkud.com/detail/175580",
+      "category": "sports"
+    },
+    {
+      "title": "‘म गौरी’ पुस्तक लोकार्पण",
+      "description": "शिवा तामाङ काठमाडौँ, मङ्सिर १२ गते । चित्रकार एवं सर्जक गौरी जोशी श्रेष्ठको जीवनी “म गौरी” पुस्तक लोकार्पण भएको छ । प्रकाशक सहयात्राद्वारा शनिबार राजधानीमा आयोजित कार्यक्रममा ललितप...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/393863/conversions/m-gaure-puskata-lokarpan-2-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-11-28T17:08:28+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/230765",
+      "category": "national"
+    },
+    {
+      "title": "राष्ट्रिय खेलकुदको उद्घाटन प्रधानमन्त्रीले गर्ने",
+      "description": "सुर्खेत। दशौँ राष्ट्रिय खेलकुद प्रतियोगिताको उद्घाटन प्रधानमन्त्री वालेन्द्र शाहले गर्ने भएका छन्। राष्ट्रिय खेलकुद परिषद्ले शनिबार सुर्खेतमा आयोजना गरेको पत्रकार सम्मेलनमा शिक्षा तथा खेलकुदमन्त्री सस्मित पोखरेलले यो जानकारी दिएका हुन्। ‘प्रतियोगिताको उद्घाटनका लागि प्रधानमन्त्री आउनुहुन्छ,’ मन्त्री पोखरेलले भने, ‘उद्घाटनको समय भने १४ गतेपछि मात्रै थाहा हुन्",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-11-28T16:49:54+00:00",
+      "articleUrl": "https://nepalnews.com/2026/11/28/prime-minister-to-inaugurate-national-games/",
+      "category": "business"
+    },
+    {
+      "title": "चिकित्सक सङ्घका नवनिर्वाचित परिषद् सदस्यलाई प्रमाणपत्र प्रदान",
+      "description": "काठमाडौं, मङ्सिर १२ गते । नेपाल चिकित्सक संघ (एनएमए) का नवनिर्वाचित ६० जना परिषद् सदस्यलाई प्रमाणपत्र प्रदान गरिएको छ ।गत साउन २३ गते सम्पन्न निर्वाचनबाट निर्वाचित परिषद् सदस्यलाई...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/393862/conversions/f9b2e308-0a70-4da5-b4a9-ee78b920f709-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-11-28T16:47:17+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/230764",
+      "category": "national"
+    },
+    {
+      "title": "सुकुम्बासीलाई मन्त्री रावलले भनिन्– स्थानीय तहमा जग्गाको व्यवस्था हुन्छ, विचार गर्नुस्",
+      "description": "‘सोमबारसम्म छलफल गर्नुस्। त्यतिन्जेलसम्म तपाईंहरू पनि केही निर्णयमा पुग्नुस्। फेरि आउँछौं। फेरि कुरा गरौंला। आक्रोशमा नआउनुस् भन्नुभयो,’ मन्त्री रावलको भनाइ उद्धृत गर्दै कामीले सेतोपाटीसँग भने।",
+      "imageUrl": "",
+      "sourceLogo": "https://www.setopati.com/favicon.ico",
+      "sourceName": "सेतोपाटी",
+      "publishedTime": "2026-11-28T16:44:00+00:00",
+      "articleUrl": "https://www.setopati.com/social/403605",
+      "category": "politics"
+    },
+    {
+      "title": "किङ्स कप राष्ट्रिय भलिबल : गण्डकी शीर्षस्थानमा कायमै",
+      "description": "कास्की । पोखरा रङ्गशालामा जारी ‘किङ्स कप’ राष्ट्रिय आमन्त्रित पुरुष भलिबल प्रतियोगितामा गण्डकी प्रदेश भलिबल सङ्घले शीर्षस्थान कायमै राखेको छ । घरेलु टोली गण्डकी आज भएको खेलमा कोशी प्रदेशसँग पराजित भए पनि १० अङ्कसहित शीर्षस्थानमा",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/vollyball_jdoifzaetp-(2)_kBWJEWVsLI.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T16:41:05+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608249/kings-cup-national-volleyball-gandaki-remains-on-top",
+      "category": "national"
+    },
+    {
+      "title": "सरकारका कामकारबाही विधिमा आधारित हुनुपर्छ : सभामुख अर्याल",
+      "description": "पाल्पा । प्रतिनिधिसभाका सभामुख डोलप्रसाद (डिपी) अर्यालले सरकारका कामकारबाहीले कानुनी विधि र प्रक्रियालाई आधार बनाउनुपर्नेमा जोड दिएका छन् । उनले सङ्घीयता कार्यान्वयनका क्रममा देखिएका कानुनी तथा व्यावहारिक समस्या समाधान गर्न सरकारले केही कानुन संशोधनको प्रक्रिया",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/5unAHj2AbT.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T16:40:51+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608248/governments-work-should-be-based-on-law-speaker-aryal",
+      "category": "politics"
+    },
+    {
+      "title": "हनुमानढोकामा नरदेवीको बाह्रवर्षे नाच, राष्ट्रपतिले गरे अवलोकन (तस्बिरहरू)",
+      "description": "काठमाडौंको हनुमानढोका दरबार क्षेत्रस्थित नासलचोक डबलीमा शनिबार नरदेवीको श्रीश्वेतकाली अजिमाको बाह्रवर्षे देवी नाच प्रदर्शन गरिएको छ।",
+      "imageUrl": "",
+      "sourceLogo": "https://www.setopati.com/favicon.ico",
+      "sourceName": "सेतोपाटी",
+      "publishedTime": "2026-11-28T16:40:16+00:00",
+      "articleUrl": "https://www.setopati.com/social/403604",
+      "category": "politics"
+    },
+    {
+      "title": "विराटनगर–१९ मा निःशुल्क नाक, कान, घाँटी तथा दन्त शिविर, १०८ जना लाभान्वित",
+      "description": "विराटनगर । रोटरी क्लब अफ विराटनगर सेन्ट्रलको आयोजना तथा साना पाइला मोरङको सहयोगमा विराटनगर महानगरपालिका–१९ स्थित बैजनाथपुर नगर अस्पतालमा एक दिने निःशुल्क नाक, कान, घाँटी तथा दन्त स्वास्थ्य शिविर भएको छ । शिविरमा स्थानीय १ सय",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/sss_NUlosyJXh6.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T16:38:14+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608247/free-ear-nose-throat-and-dental-camp-in-biratnagar-19-108-people-benefited",
+      "category": "national"
+    },
+    {
+      "title": "विद्युत आपूर्तिमा अनियमितताको समस्या छिट्टै हट्छ : मन्त्री श्रेष्ठ",
+      "description": "नवराज नेपाली बागलुङ, मङ्सिर १२ गते । ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले विद्युत अनियमितताको समस्या समाधानको लागि पहल भइरहेको बताउनुभएको छ । उहाँले बागलुङमा समे...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/393861/conversions/KG_BAGLUNG_RSS_12_IMG_4907-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-11-28T16:37:33+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/230763",
+      "category": "politics"
+    },
+    {
+      "title": "तापक्रम वृद्धिसँगै मलेरिया सार्ने लामखुट्टेको फैलावट बढ्न सक्ने अध्ययनको निष्कर्ष",
+      "description": "काठमाडौँ । वैज्ञानिकहरूले उच्च तापक्रममा मलेरिया सार्ने लामखुट्टेको प्रजनन क्षमता बढाउन मद्दत गर्ने एउटा जीनको भिन्नता पत्ता लगाएका छन् । नयाँ अध्ययनअनुसार यो जीनको भिन्नताले भाले लामखुट्टेलाई गर्मीमा बढी प्रजनन गर्न सहयोग गर्छ भने पोथी लामखुट्टेलाई",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/dengue-mosquito_kv1xlm0vr3_3JUU8wAurT.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T16:31:31+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608246/study-concludes-that-the-spread-of-malaria-carrying-mosquitoes-may-increase-with-rising-temperatures",
+      "category": "national"
+    },
+    {
+      "title": "१० बजे १० समाचार : यस्ता छन् कांग्रेस केन्द्रीय कार्यसमिति बैठकका निर्णय, १०औँ राष्ट्रिय खेलकुद उद्घाटनको तयारी तीव्र",
+      "description": "काठमाडौँ । आज मिति २०८३ साल मंसिर महिनाको १२ गते शनिबार । आज दिनभरका मुख्यमुख्य घटनाक्रमसहित रातोपाटीको रात्रिकालीन प्रस्तुति रातोपाटी ब्रिफिङमा १० बजे १० समाचार लिएर हाजिर भएका छौँ– १. संसद् र सडकबाट खबरदारी गर्ने कांग्रेसको",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/cover-recovered-recovered-recovered-recovered-recovered-recovered_Q6dXBcIkrj.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T16:15:00+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608245/10-news-at-10-these-are-the-decisions-of-the-congress-central-working-committee-meeting-preparations-to-make-the-inauguration-of-the-10th-national-games-grand",
+      "category": "politics"
+    },
+    {
+      "title": "सर्लाहीमा सांसद अमरेश सिंहलाई कालो झण्डा, चार जना पक्राउ",
+      "description": "कालो झण्डा देखाएको आरोपमा प्रहरीले चार जनालाई पक्राउ गरेपछि हिन्दु सम्राट सेनाले त्यसको विरोध गरेको छ ।",
+      "imageUrl": "",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-11-28T16:12:36+00:00",
+      "articleUrl": "https://nepallive.com/story/353567",
+      "category": "politics"
+    },
+    {
+      "title": "सिग्नेचर पुल निर्माणको निरीक्षणपछि पूर्वाधारमन्त्रीले सिडिओलाई भने– ठेकेदारलाई जेलमा राख्नू",
+      "description": "‘सिडिओ साब! यो कन्ट्र्याक्टरले जबसम्म राम्रोसँग काम गर्दैन, तबसम्म जेलमै राख्नु। यस्ता फटाहाहरूलाई छोडेर हुन्छ भन्या! के हेरेर बस्नुहुन्छ, मोनिटरिङ गर्नु न भन्या,’ उनले भने।",
+      "imageUrl": "",
+      "sourceLogo": "https://www.setopati.com/favicon.ico",
+      "sourceName": "सेतोपाटी",
+      "publishedTime": "2026-11-28T16:12:00+00:00",
+      "articleUrl": "https://www.setopati.com/politics/403591",
+      "category": "politics"
+    },
+    {
+      "title": "रास्वपा सभापति लामिछानेद्वारा जलजले ग्यास अन्वेषणस्थलको अवलोकन",
+      "description": "यामराज बिष्टदैलेख, मङ्सिर १२ गते । राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सभापति रवि लामिछानेले दैलेखको भैरवी गाउँपालिका–१ स्थित जलजलेमा रहेको मिथेन ग्यास अन्वेषणस्थलको अवलोकन गर्...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/393859/conversions/rabi-lamichhane-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-11-28T16:11:04+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/230762",
+      "category": "national"
+    },
+    {
+      "title": "होल्डिङ सेन्टरमा आश्रितहरूले मन्त्री रावललाई बुझाए ६ बुँदे मागपत्र",
+      "description": "‘वैकल्पिक दिगो आवासको सुनिश्चितताबिना होल्डिङ सेन्टरबाट कुनै पनि परिवारलाई हटाउन पाइँदैन,’ उनीहरूले मागपत्रमा भनेका छन्।",
+      "imageUrl": "",
+      "sourceLogo": "https://www.setopati.com/favicon.ico",
+      "sourceName": "सेतोपाटी",
+      "publishedTime": "2026-11-28T16:06:00+00:00",
+      "articleUrl": "https://www.setopati.com/social/403602",
+      "category": "politics"
+    },
+    {
+      "title": "सभामुख अर्यालद्धारा सिद्धबाबा मन्दिरमा पूजाआजा",
+      "description": "रुपन्देही समाचारदातारुपन्देही, मङ्सिर १२ गते । सङ्घीय संसदका सभामुख डोलप्रसाद अर्याल (डीपी) ले रुपन्देहीको सीमा क्षेत्र पाल्पाको तिनाउ गाउँपालिका–३ स्थित प्रसिद्ध सिद्धबाबा मन्दिरम...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/393851/conversions/sabhamukh-pooja-(1)-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-11-28T16:01:23+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/230754",
+      "category": "national"
+    },
+    {
+      "title": "टेनिसमा शिभाली र स्वस्तिकाको जोडीलाई स्वर्ण",
+      "description": "काठमाडौँ । दशौँ राष्ट्रिय खेलकुदअन्तर्गत टेनिसको महिला डबल्समा आर्मीका शिभाली गुरुङ र स्वस्तिका विष्टको जोडीले शनिबार स्वर्ण जितेको छ । पाँच स्पर्धा समावेश टेनिसमा पहिलो स्वर्णको टुंगो लागेको हो । बर्दियाको गुलेरियामा भएको फाइनलमा शिभाली र",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/tennis-jodi_lDNavyQwzi.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T15:53:25+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608244/shivali-and-swastika-win-gold-in-tennis",
+      "category": "national"
+    },
+    {
+      "title": "नागरिकता लिनुभन्दा तीन वर्षअघि नै सोनिया गान्धीको नाम कसरी राखियो मतदाता सूचीमा?",
+      "description": "दिल्ली प्रहरीले शनिबार राउज एभेन्यु अदालतमा दुईवटा प्रतिवेदन पेस गरेको हो। प्रहरीका अनुसार जिल्ला प्रशासन र केन्द्रीय गृह मन्त्रालयबाट प्राप्त विवरणले सोनियाले सन् १९८३ अप्रिल ३० मा भारतीय नागरिकता प्राप्त गरेको पुष्टि गरेको छ। नागरिकता प्रमाणपत्रमा उनको नाम एन्टोनिया माइनो अर्थात् सोनिया गान्धी उल्लेख रहेको प्रतिवेदनमा जनाइएको छ।",
+      "imageUrl": "",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-11-28T15:51:43+00:00",
+      "articleUrl": "https://nepallive.com/story/353566",
+      "category": "national"
+    },
+    {
+      "title": "भीरबाट खसेर १५ वर्षीय विद्यार्थी बेपत्ता",
+      "description": "दमौली । तनहुँको आँबुखैरेनी गाउँपालिका–४ डम्पिङस्थित पृथ्वीराजमार्गबाट खसेर एक विद्यार्थी बेपत्ता भएका छन् । बेपत्ता हुनेमा चितवनको भरतपुर महानगरपालिका–६ चोकबजार निवासी १५ वर्षीय अङ्कित गुरुङ रहेका छन् । उनी कक्षा ९ मा अध्ययनरत थिए । प्रहरीका अनुसार शनिबार साँझ करिब ६ः१० बजे पोखराबाट चितवनतर्फ जाँदै गरेको ना ४ ख ५२८५ नम्बरको बसमा सवार गुरुङ शौच […]",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-11-28T15:48:39+00:00",
+      "articleUrl": "https://nepalnews.com/2026/11/28/15-year-old-student-goes-missing-after-falling-from-cliff/",
+      "category": "business"
+    },
+    {
+      "title": "१२ वर्षपछि भिक्टोरियाको सत्ता गठबन्धनको हातमा, जेस विल्सन प्रिमियर बन्ने",
+      "description": "पराजयपछि प्रतिक्रिया दिँदै क्यारोलले निर्वाचन परिणामको जिम्मेवारी आफूले लिने बताएका छन् ।",
+      "imageUrl": "",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-11-28T15:46:20+00:00",
+      "articleUrl": "https://nepallive.com/story/353565",
+      "category": "national"
+    },
+    {
+      "title": "जुगल हिमाल : प्रकृति र अध्यात्मको संगम (तस्वीरहरू)",
+      "description": "जुगल हिमाल पदयात्राको पहिलो आकर्षण प्राकृतिक सौन्दर्य नै हो । हिमाली भूगोल, हरियाली वन, खोलानाला, अग्ला डाँडाकाँडा, खुला उपत्यका र वरिपरि देखिने हिमशृंखलाले यात्रालाई सुरुदेखि नै रोमाञ्चक बनाउँछ । उचाइ बढ्दै जाँदा बदलिँदै जाने भूगोल र हिमालको नजिक पुग्दाको अनुभूतिले पदयात्रीलाई फरक संसारमा पुगेको महसुस गराउँछ ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Jugal-himal-16.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:45:56+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066806/jugal-himal-a-confluence-of-nature-and-spirituality-photos",
+      "category": "national"
+    },
+    {
+      "title": "टुट्यो बेलायतको सेटलमेन्ट सपना, हज्जारौं नेपाली विद्यार्थी र कामदार चिन्तित",
+      "description": "एकपछि अर्को अध्यागमन नियम कडाइले चारैतिर सम्भावनाका ढोका बन्द हुनलाग्दा आप्रवासीहरू चिन्तित छन् । यो चिन्ता उज्वल भविष्य खोजिरहेका हजारौं नेपाली विद्यार्थी र कामदारलाई समेत परेको छ ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/United-kingdom.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:44:25+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2067039/uk-settlement-dream-shattered-thousands-of-nepali-students-and-workers-worried",
+      "category": "national"
+    },
+    {
+      "title": "संविधानले दियो निःशुल्क आधारभूत स्वास्थ्यको हक, सरकार भन्छ- बजेटले धान्दैन",
+      "description": "२२४ आधारभूत सेवा लक्षित पहुँचमा पुर्‍याउन वार्षिक ६५ अर्ब ८० करोड रुपैयाँ आवश्यक पर्ने तर हाल २२ अर्ब ४० करोड मात्रै खर्च भइरहेको देखाउँदै स्वास्थ्य मन्त्रालयको अध्ययनले बजेट सीमितताका कारण आधारभूत सेवालाई तीन प्राथमिकता समूहमा बाँडेर चरणबद्ध लागु गर्न सिफारिस गरेको छ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Health-Service-1.png",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:43:02+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066578/the-constitution-provides-the-right-to-free-basic-healthcare-but-the-government-says-the-budget-cannot-cover-it",
+      "category": "politics"
+    },
+    {
+      "title": "शिक्षक सेवा आयोगको परीक्षामा २० थान मोबाइल जफत",
+      "description": "हेटौँडा। शिक्षक सेवा आयोगले सञ्चालन गरेको निम्न माध्यमिक तहको शिक्षक छनोटसम्बन्धी लिखित परीक्षामा मकवानपुरका विभिन्न परीक्षा केन्द्रबाट आज २० थान मोबाइल फोन जफत गरिएको छ। परीक्षा हलमा मोबाइल फोन लैजान नपाउने पूर्वसूचनालाई बेवास्ता गरी २० जना परीक्षार्थीले लुकाइछिपाइ लगेको मोबाइल फोन जफत गरिएको जिल्ला परीक्षा समन्वय समितिका संयोजक एवं मकवानपुरका प्रमुख जिल्ला",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-11-28T15:42:58+00:00",
+      "articleUrl": "https://nepalnews.com/2026/11/28/20-mobile-phones-seized-during-teachers-service-commission-exam/",
+      "category": "business"
+    },
+    {
+      "title": "छठघाटमा वृद्ध मृत्यु घटनाका आरोपी पाँच राउन्ड गोली प्रहार गरी समातिए",
+      "description": "हवाई फायरसहित पाँच राउन्ड गोली प्रहार गरी उनलाई नियन्त्रणमा लिइएको जनाएको छ ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/pakrau-1.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:42:24+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2067042/accused-of-elderly-mans-death-in-chhatghat-arrested-after-firing-five-rounds",
+      "category": "national"
+    },
+    {
+      "title": "एमसीसी कम्प्याक्टको म्याद एक वर्ष थप गर्ने अधिकार अर्थ मन्त्रालयलाई प्रदान",
+      "description": "अर्थ मन्त्रालय स्रोतका अनुसार मन्त्रिपरिषद्को बैठकले लागत नबढ्ने गरी एमसीसी कम्प्याक्ट अन्तर्गतका परियोजना सम्पन्न गर्ने म्याद एक वर्ष थप गर्ने अधिकार अर्थ मन्त्रालयलाई प्रदान गरेको हो ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2025/02/MCC_MCA-Nepal-n.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:42:02+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066964/ministry-of-finance-granted-authority-to-extend-mcc-compact-by-one-year",
+      "category": "national"
+    },
+    {
+      "title": "जसपालाई कांग्रेसको आश",
+      "description": "नेताहरूका अनुसार जसपा नेपालका अध्यक्ष यादव भने कांग्रेस नेतृत्वको साथ पाउनेमा आशावादी छन् ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Madhes-Sarkar.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:41:49+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066656/congress-hopes-for-jsp",
+      "category": "politics"
+    },
+    {
+      "title": "शे-फोक्सुण्डोको अनुपम सौन्दर्य, डोल्पाको अपार सम्भावना",
+      "description": "शे–फोक्सुण्डो पदमार्गको मुख्य आकर्षण भनेको यात्राको सुरुदेखि गन्तव्यसम्म बदलिँदै जाने भौगोलिक बनावट र प्राकृतिक दृश्यहरू हुन् । यस पदमार्गमा यात्रा गर्दा कतै जंगल, हरियालीको माझबाट खोला, नदी, नालाको कलकल आवाजसँगै अघि बढ्न पाइन्छ भने कतै सुख्खा भूभाग, उजाड पहाड र फरक भौगोलिक स्वरूपले यात्रुलाई आकर्षित गर्छ ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Dolpa.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:40:59+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066703/the-unique-beauty-of-shey-phoksundo-the-immense-potential-of-dolpa",
+      "category": "national"
+    },
+    {
+      "title": "देउवा समूहको महाधिवेशन : महामन्त्रीका आकांक्षी खुल्दै",
+      "description": "देउवा समूहले जिल्ला र प्रदेश अधिवेशनबाट नयाँ नेतृत्व चयन गरिरहेका बेला नेताहरू महामन्त्रीमा उम्मेदवारी दिने आन्तरिक तयारीमा जुटेका छन् ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Deuba-samuha-mahamantri.png",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:39:51+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066550/deuba-groups-general-convention-general-secretary-aspirants-are-emerging",
+      "category": "politics"
+    },
+    {
+      "title": "आइजनकोटलाई पहिले प्रधानमन्त्री बनाउन नेतन्याहू तयार, तर विपक्षीलाई छैन विश्वास",
+      "description": "नेतन्याहूले आइजनकोटलाई पहिले प्रधानमन्त्री बनाउने गरी आलोपालो सरकार सञ्चालनको प्रस्ताव अघि सार्ने तयारी गरेका छन्। प्रस्तावअनुसार सुरुको दुई वर्ष आइजनकोट र त्यसपछिको दुई वर्ष नेतन्याहू प्रधानमन्त्री बन्नेछन्।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/netamnyahu-Eisenkot.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:38:22+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2067001/netanyahu-ready-to-make-eisenkot-prime-minister-first-but-opposition-not-confident",
+      "category": "politics"
+    },
+    {
+      "title": "प्यालेस्टाइनको कथा : युरोपमा कोरिएको पेन्सिलको धर्को कसरी बन्यो रक्तरञ्जित सिमाना?",
+      "description": "गाजाका भग्नावशेषमुनि पुरिएका अबोध बालबालिकाहरूको आर्तनाद होस् वा साइरन बज्दा आफ्ना सन्तान छातीमा टाँसेर बङ्कर खोज्ने इजरायली आमाको भय– यी सबैको बीउ ११० वर्षअघि लन्डन र पेरिसका चिसा कोठाहरूमा रोपिएको थियो। आजको बमबारी, क्षेप्यास्त्र प्रहार र रक्तपात त्यही ऐतिहासिक घातप्रतिघातको परिणाम हो, जसको खाका बेलायती र फ्रान्सेलीहरूले पेन्सिल र स्केल चलाएर कोरेका थिए।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Umesh-sir-stpry-cover-2.png",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:37:35+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066733/the-story-of-palestine-how-a-pencil-line-drawn-in-europe-became-a-bloody-border",
+      "category": "national"
+    },
+    {
+      "title": "विश्‍वकप छनोटमा पुग्‍न नेपाललाई प्लेअफको परीक्षा",
+      "description": "लिग २ बाट सिधै विश्वकप छनोटमा पर्न नसकेपछि अब प्लेअफबाट भएपनि विश्वकपको ढोका उघार्ने अर्को फलामे ढोका पनि खोल्नुपर्ने चुनौती नेपाली टोलीसामू छ ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/nepali-cricket-featured.png",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:35:43+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2065803/nepal-faces-playoff-test-to-reach-world-cup-qualifiers",
+      "category": "national"
+    },
+    {
+      "title": "कर्णालीको आँगनमा राष्ट्रिय खेलकुदको उत्सव, मैदानदेखि गाउँसम्म फैलिँदै उत्साह",
+      "description": "हिमालका अग्ला चुचुरादेखि पहाडका बस्ती र प्रदेश राजधानी वीरेन्द्रनगरसम्म दशौँ राष्ट्रिय खेलकुद प्रतियोगिताको रौनक छ ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Rastriya-khelkud.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:33:37+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2067003/national-games-celebration-in-karnalis-courtyard-excitement-spreading-from-the-field-to-the-village",
+      "category": "national"
+    },
+    {
+      "title": "दीर्घकालीन योजनाका आधारमा विकास र पुनःस्थापना गर्नुपर्छ : मन्त्री श्रेष्ठ",
+      "description": "पर्वत, मङ्सिर १२गते । ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले विकास निर्माण तथा विपद्पछिको पुनःनिर्माण र पुनःस्थापनाका काम दीर्घकालीन योजना बनाएर अघि बढाउनुपर्ने बताउन...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/393852/conversions/biraj-bhakta-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-11-28T15:30:39+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/230755",
+      "category": "politics"
+    },
+    {
+      "title": "आर्थिक लाभ लिएको आरोपमा दुई ट्राफिक प्रहरी निलम्बित",
+      "description": "बाँके । बाँकेमा सेवाग्राहीसँग आचरणविपरीत आर्थिक लाभ लिएको देखिने भिडियो सार्वजनिक भएपछि दुई जना ट्राफिक प्रहरी निलम्बनमा परेका छन्। नेपाल प्रहरी राजमार्ग सुरक्षा तथा ट्राफिक व्यवस्थापन कार्यालय बुटवलले जिल्ला ट्राफिक प्रहरी कार्यालय बाँके मातहत कार्यरत प्रहरी जवान श्रीषराम थारु र टोपबहादुर खड्कालाई निलम्बन गरेको हो। कार्यालयका अनुसार अस्थायी ट्राफिक प्रहरी प",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-11-28T15:25:47+00:00",
+      "articleUrl": "https://nepalnews.com/2026/11/28/two-traffic-police-officers-suspended-for-taking-financial-benefits/",
+      "category": "business"
+    },
+    {
+      "title": "गृहजिल्लामै अमरेशको विरोध, कालो झण्डासहित पुत्ला दहन",
+      "description": "सर्लाही । राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सांसद अमरेशकुमार सिंहलाई आफ्नै गृहजिल्ला सर्लाहीमा विरोध गरिएको छ । हिन्दु सम्राट सेनाका कार्यकर्ताले मलंगवामा सिंहविरुद्ध प्रदर्शन गर्दै पुत्ला दहन गरेका छन् । कालो झण्डा देखाउने क्रममा प्रहरीले",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/amresh-birodh_TBVr7FOAQe.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T15:22:16+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608242/protests-against-amresh-in-his-home-district-effigy-burned-with-black-flags",
+      "category": "national"
+    },
+    {
+      "title": "बेलबारी गोल्डकप पुस ४ देखि, विजेतालाई ८ लाख पुरस्कार",
+      "description": "१२ मंसिर, बेलबारी । मोरङको बेलबारीमा नवौँ बेलबारी मेजर स्वर्गीय एनबी रुङ्गमाहाङ अन्तर्राष्ट्रिय आमन्त्रण रनिङ गोल्डकप आगामी पुस ४ देखि १० गतेसम्म सञ्चालन हुने भएको छ । आयोजक डाँगीहाट युथ क्लबले शनिबार बेलबारी–११ स्थित लक्ष्मीमार्ग खेलमैदानमा पत्रकार सम्मेलन गर्दै प्रतियोगिताको मिति, सहभागी टोली, पुरस्कार राशि तथा अनुमानित आम्दानी र खर्चको विवरण सार्वजनिक गरे",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/belbari-goldcup.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:19:14+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2067036/belbari-gold-cup-from-pus-4-8-lakh-prize-for-winner",
+      "category": "national"
+    },
+    {
+      "title": "शारीरिक सुगठनमा गण्डकीलाई चार स्वर्ण, आर्मी दोस्रो",
+      "description": "कर्णाली । दशौँ राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत शारीरिक सुगठनमा गण्डकी प्रदेशले चार स्वर्ण पदक जितेको छ । पश्चिम रुकुमको चौरजहारीमा आज सम्पन्न प्रतियोगितामा गण्डकीले चार स्वर्ण, एक रजत र तीन कास्य गरी आठ पदक प्राप्त गरेको प्रशिक्षक",
+      "imageUrl": "https://npcdn.ratopati.com/media/setting/banner-image_sPOGzj8QHe.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T15:17:24+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608241/gandaki-wins-four-gold-medals-in-bodybuilding-army-second",
+      "category": "national"
+    },
+    {
+      "title": "गृहमन्त्रीको चेतावनी- बिरामी खरिदबिक्री गर्नेलाई मानव बेचबिखनमा मुद्दा लगाउँछौं",
+      "description": "‘अझै पनि बिरामीहरू बेचबिखन भइरहेको छ भन्ने सुन्नमा आएको छ । आफ्ना नागरिक कसैले बेच्दाखेरि त गृहमन्त्रालय हेरेर बस्ने कुरा आउँदैन्,’ प्रतिष्ठानमा पत्रकारसँग कुराकानी गर्दै गृहमन्त्री गुरुङले भने ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/sudhan.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T15:06:01+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2067033/home-minister-warns-we-will-charge-those-who-buy-and-sell-patients-with-human-trafficking",
+      "category": "politics"
+    },
+    {
+      "title": "पृथ्वीराजमार्गको भिरबाट खसेर १५ वर्षीय विद्यार्थी बेपत्ता",
+      "description": "बेपत्ता हुनेमा चितवनको भरतपुर महानगरपालिका–६ चोकबजार निवासी १५ वर्षीय अङ्कित गुरुङ रहेका छन् । उनी कक्षा ९ मा अध्ययनरत थिए ।",
+      "imageUrl": "",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-11-28T15:05:15+00:00",
+      "articleUrl": "https://nepallive.com/story/353564",
+      "category": "national"
+    },
+    {
+      "title": "छठघाटमा वृद्धको हत्या गर्नेलाई प्रहरीले गोली हानेर नियन्त्रणमा लियो",
+      "description": "प्रहरीका अनुसार गत कात्तिक २९ गते धनी पोखरीस्थित छठघाटमा पूजासामग्री कुरेर बसेका रामजतन भोलिपल्ट बिहान मृत फेला परेका थिए। अनुसन्धानबाट पुरानो रिसइबीका कारण जयकुमारले कस्सी प्रहार गरी उनको हत्या गरेको खुलेको प्रहरीले जनाएको छ।",
+      "imageUrl": "",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-11-28T15:01:30+00:00",
+      "articleUrl": "https://nepallive.com/story/353563",
+      "category": "national"
+    },
+    {
+      "title": "शैक्षिक भ्रमणबाट फर्कने क्रममा नदीमा खसेर १५ वर्षीय बालक बेपत्ता",
+      "description": "तनहुँ । तनहुँको आँबुखैरेनी गाउँपालिका–४ स्थित डम्पिङ साइट क्षेत्रमा मर्स्याङ्दी नदीमा खसेर एक बालक बेपत्ता भएका छन् । चितवनस्थित पारिजात सेकेन्डरी विद्यालयबाट शैक्षिक भ्रमण गरी फर्कने क्रममा मङ्सिर १२ गते साँझ करिब ६ः२० बजे उक्त घटना",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/bepatta_trFVduxPTk.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T14:54:10+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608240/15-year-old-boy-goes-missing-after-falling-into-river-while-returning-from-educational-trip",
+      "category": "national"
+    },
+    {
+      "title": "बिरामी अन्य अस्पताल पठाएर बेच्नेमाथि मानव बेचबिखन मुद्दा चलाउने गृहमन्त्रीको चेतावनी",
+      "description": "विराटनगर। गृहमन्त्री सुधन गुरुङले उपचारका लागि आएका बिरामीलाई एक अस्पतालबाट अर्को अस्पतालमा लगेर बेच्ने गिरोह तथा संलग्न व्यक्तिहरूलाई मानव बेचबिखनअन्तर्गत मुद्दा चलाइने चेतावनी दिएका छन्। सुनसरीको धरानस्थित बीपी कोइराला विज्ञान प्रतिष्ठानको अनुगमनपछि सञ्चारकर्मीहरूसँग कुरा गर्दै गृहमन्त्री गुरुङले प्रतिष्ठानमा अझै पनि बिरामी बेचबिखन हुने गरेको गुनासो सुन्नम",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-11-28T14:52:47+00:00",
+      "articleUrl": "https://nepalnews.com/2026/11/28/home-minister-warns-of-human-trafficking-charges-against-those-who-send-patients-to-other-hospitals-and-sell-them/",
+      "category": "business"
+    },
+    {
+      "title": "विवाहपञ्चमीको निम्तो दिन जनकपुरबाट टोली अयोध्या प्रस्थान",
+      "description": "जनकपुरधाम। त्रेतायुगमा राजा जनकले माता सीता र भगवान रामको विवाहका लागि अयोध्याका राजा दशरथलाई निमन्त्रणा पठाएको ऐतिहासिक प्रसङ्गलाई स्मरण गराउँदै विवाहपञ्चमी महोत्सवको निम्तो दिन जनकपुरधामबाट एक टोली अयोध्या प्रस्थान गरेको छ। साताव्यापी विवाहपञ्चमी महोत्सवमा सहभागी हुन अयोध्यावासीलाई औपचारिक निमन्त्रणा दिन जानकी मन्दिर, जनकपुरधाम उपमहानगरपालिका, विश्व हिन्दु",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-11-28T14:45:28+00:00",
+      "articleUrl": "https://nepalnews.com/2026/11/28/a-team-from-janakpur-leaves-for-ayodhya-to-extend-invitations-for-bivah-panchami/",
+      "category": "business"
+    },
+    {
+      "title": "झापा महिला गोल्डकपको उपाधि एपीएफलाई",
+      "description": "झापा । झापा महिला गोल्डकपको उपाधि सशस्त्र प्रहरी बल (एपीएफ) फुटबल क्लबले जितेको छ । शुक्रबार दुधे रङ्गशालामा सम्पन्न फाइनलमा त्रिभुवन आर्मी फुटबल क्लबलाई पराजित गर्दै एपीएफ दोस्रो झापा महिला गोल्डकपको च्याम्पियन बनेको हो । उपाधिसँगै",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/football_wjvWfgoH80.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T14:44:00+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608239/apf-wins-jhapa-womens-gold-cup-title",
+      "category": "national"
+    },
+    {
+      "title": "आईसीसी विश्वकप छनोट प्ले अफ - नेपाली टोली घोषणा",
+      "description": "",
+      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/IMG_4941-1795876694.jpeg",
+      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
+      "sourceName": "हाम्रो खेलकुद",
+      "publishedTime": "2026-11-28T14:38:49+00:00",
+      "articleUrl": "https://www.hamrokhelkud.com/detail/175579",
+      "category": "sports"
+    },
+    {
+      "title": "कुटपिटबाट श्रीमतीको मृत्यु, श्रीमान् पक्राउ",
+      "description": "प्रहरीले घटनास्थल सुरक्षित राख्दै रमेशलाई नियन्त्रणमा लिएको थियो ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Ghatanasthal.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T14:34:53+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2067030/wife-dies-after-being-beaten-husband-arrested",
+      "category": "national"
+    },
+    {
+      "title": "सेवाग्राहीसँग घुस लिइरहेको भिडियो भाइरल भएपछि दुई ट्राफिक प्रहरी निलम्बित",
+      "description": "१२ मंसिर, काठमाडौं । सेवाग्राहीसँग आर्थिक लाभ(घुस) लिएको देखिने भिडियो सामाजिक सञ्जालमा सार्वजनिक भएपछि बाँकेमा कार्यरत दुई जना ट्राफिक प्रहरी निलम्बनमा परेका छन् । निलम्बनमा पर्नेमा अस्थायी ट्राफिक प्रहरी पोस्ट धनौलीमा कार्यरत प्रहरी जवान श्रीषराम थारू र नेपालगञ्जस्थित अस्थायी ट्राफिक प्रहरी पोस्टमा कार्यरत प्रहरी जवान टोपबहादुर खड्का रहेका छन् । उनीहरूलाई ",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/2-traffic.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T14:30:44+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2067027/two-traffic-police-officers-suspended-after-video-of-them-taking-bribe-from-a-service-recipient-goes-viral",
+      "category": "national"
+    },
+    {
+      "title": "कराँचीमा ६ तले भवन भत्किँदा मृत्यु हुनेको सङ्ख्या १२ पुग्यो",
+      "description": "कराँची । पाकिस्तानको दक्षिणी बन्दरगाह सहर कराँचीमा छ तले भवन भत्किँदा मृत्यु हुनेको सङ्ख्या १२ पुगेको छ । भग्नावशेषबाट शनिबार थप चार जनाको शव निकालिएपछि मृतकको सङ्ख्या बढेको उद्धार अधिकारीहरूले बताएका छन् । कम्तीमा आठ",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/karachi_v9WQV1pwtO.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T14:30:27+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608238/death-toll-rises-to-12-in-karachi-building-collapse",
+      "category": "national"
+    },
+    {
+      "title": "इरानी बन्दरगाहको नाकाबन्दी तोड्न खोज्ने अर्को जहाज अमेरिकी सेनाद्वारा निष्क्रिय",
+      "description": "इरानी बन्दरगाहमाथि लगाइएको अमेरिकी नौसैनिक नाकाबन्दी तोड्ने प्रयास गरेको अर्को व्यापारिक जहाजलाई अमेरिकी सेनाले ओमानको खाडीमा निष्क्रिय बनाएको छ । अमेरिकी सेनाको केन्द्रीय कमान्डले शुक्रबार उक्त जानकारी दिएको हो । अमेरिकी सेनाका अनुसार बिहीबार सैन्य विमानबाट",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/us-army-in-iraq_kAqgf8TBtZ.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T14:25:10+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608237/us-military-disables-another-ship-trying-to-break-iranian-port-blockade",
+      "category": "national"
+    },
+    {
+      "title": "स्रोत नखुलेको चार लाख रुपैयाँसहित दुई भारतीय पक्राउ",
+      "description": "पक्राउ पर्नेमा भारतको सीतामढी जिल्ला, इनर्वा ग्रामपञ्चायत–१ निवासी २८ वर्षीय गोविन्द गुप्ता रौनियार र सोही स्थानका २८ वर्षीय रामकुमार राम छन् ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/2-indians.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T14:22:34+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2067024/two-indians-arrested-with-rs-400000-from-unknown-source",
+      "category": "national"
+    },
+    {
+      "title": "भारतस्थित नेपालीका समस्या समाधान गर्न नेपाली समाज भारतको १० बुँदे माग",
+      "description": "नयाँ दिल्ली । नेपाली समाज भारतले भारतस्थित नेपाली नागरिकका हक–अधिकार, सुरक्षा, सामाजिक संरक्षण तथा नेपाल–भारत सम्बन्ध सुदृढीकरणका लागि १० बुँदे मागसहित नेपाली राजदूतावास, नयाँ दिल्लीमा ज्ञापनपत्र बुझाएको छ । समाजका केन्द्रीय सहसंयोजक आरबी खड्काले भारतका लागि",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/nepali-samaj-bharat_iWUzcha2ab.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T14:19:22+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608236/nepali-society-makes-10-point-demands-from-india-to-solve-the-problems-of-nepalis-in-india",
+      "category": "national"
+    },
+    {
+      "title": "चुनाव नजिकिँदै गर्दा मधेसमा दलहरूको दौडधुप",
+      "description": "काठमाडौँ । स्थानीय तह निर्वाचनको मिति घोषणा नहुँदै राजनीतिक दलहरू त्यसको तयारीमा जुटिसकेका छन्। उनीहरू तयारीस्वरूप विभिन्न कार्यक्रम लिएर जनतामाझ जान थालेका छन्। यस सन्दर्भमा अहिले सबैभन्दा बढी गतिविधि केन्द्रित भएको ठाउँ मधेस प्रदेश हो। मधेस प्रदेशतर्फ",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/dddf_z30bnSuuhz.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T14:15:00+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608211/as-elections-approach-parties-scramble-in-madhesh",
+      "category": "politics"
+    },
+    {
+      "title": "भुटानी पर्यटकको आकर्षक गन्तव्य बन्दै नेपाल",
+      "description": "झापा । शान्तिका अग्रदूत गौतम बुद्धको पवित्र भूमि र अनुपम प्राकृतिक सौन्दर्यले भरिपूर्ण नेपाल भुटानी पर्यटकको आकर्षक गन्तव्य बन्दै गएको छ । धार्मिक तीर्थयात्रा र घुमफिरका लागि भुटानी नागरिकको नेपाल आगमन पछिल्लो समय उत्साहजनक देखिएको छ",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/pokhara-city_uooq6ub6xo.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T14:08:54+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608235/nepal-is-becoming-an-attractive-destination-for-bhutanese-tourists",
+      "category": "national"
+    },
+    {
+      "title": "१०औँ राष्ट्रिय खेलकुदमा एनआरएनएका १९ देशका खेलाडी, चौथो स्थानको लक्ष्य",
+      "description": "काठमाडौँ । विदेशमा बस्ने नेपालीहरूको संस्था गैरआवासीय नेपाली संघ (एनआरएनए) ले कर्णाली प्रदेशमा आयोजना भइरहेको दशौँ राष्ट्रिय खेलकुद प्रतियोगितामा सहभागिता जनाएको छ । प्रतियोगितामा एनआरएनएले १९ देशका खेलाडीसहित ८२ जनाको टोली उतारेको छ । ‘एनआरएनए स्पोर्ट्स",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/nrna_5OGPlD9Brn.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T14:01:50+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608233/nrna-players-from-19-countries-aim-for-fourth-place-in-10th-national-games",
+      "category": "national"
+    },
+    {
+      "title": "‘कर्णाली भनेको सुर्खेत मात्रै होइन, जुम्ला पनि हो’",
+      "description": "सुर्खेत । शिक्षा तथा खेलकुदमन्त्री सस्मित पोखरेलले राष्ट्रिय खेलकुद प्रतियोगिता देशका सबै भूगोल र समुदायको उत्सव बन्नुपर्ने बताएका छन् । दशौँ राष्ट्रिय खेलकुद प्रतियोगिता २०८३ लक्षित पत्रकार सम्मेलनमा बोल्दै उनले राष्ट्रिय खेलकुदलाई काठमाडौँमा मात्र सीमित नराखी",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/sasmit-pokhrel_IDmrO8J0vo.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T13:57:51+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608231/karnali-is-not-just-surkhet-it-is-also-jumla",
+      "category": "national"
+    },
+    {
+      "title": "शक्तिखोर औद्योगिक क्षेत्रको काम अघि बढाउन निर्देशन",
+      "description": "नारायणगढ (चितवन)- पूर्वाधार विकासमन्त्री सुनिल लम्सालले चितवनको कालिका नगरपालिकास्थित शक्तिखोर औद्योगिक क्षेत्रको निर्माण प्रक्रिया अघि बढाउन निर्देशन दिएका छन् । आज औद्योगिक क्षेत्रको स्थलगत अवलोकन गर्दै उनले हालसम्मको कार्यप्रगति जानकारी लिएको र अन्तरमन्त्रालय समन्वयमार्फत औद्योगिक क्षेत्र सञ्चालनको प्रक्रिया तत्काल अघि बढाउन सम्बन्धित निकायलाई निर्देशन दि",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-11-28T13:56:09+00:00",
+      "articleUrl": "https://nepalnews.com/2026/11/28/instructions-to-move-forward-with-work-on-shaktikhor-industrial-zone/",
+      "category": "business"
+    },
+    {
+      "title": "आँबुखैरेनी-मुग्लिन सडकखण्डमा भिरबाट खसेर एक विद्यार्थी वेपत्ता",
+      "description": "गुरुङ पारिजात माध्यमिक विद्यालय, भरतपुरमा कक्षा ९ मा अध्ययनरत विद्यार्थी रहेको तनहुँ प्रहरीले जनाएको छ ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Balk-bepatta.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-11-28T13:53:42+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/11/2067017/a-student-has-gone-missing-after-falling-off-a-cliff-on-the-aabukhaireni-muglin-road-section",
+      "category": "national"
+    },
+    {
+      "title": "सार्वजनिक यातायातमा चोरी र पाकेटमारी गर्ने १२१ जना पक्राउ",
+      "description": "काठमाडौँ । सार्वजनिक यातायातमा यात्रुका नगद, मोबाइल, गरगहना तथा व्यक्तिगत सामान चोरी गर्ने, पाकेटमारी र लुटपाट गर्ने तथा महिलामाथि दुर्व्यवहार गर्ने अभियोगमा प्रहरीले एक महिलासहित १२१ जनालाई पक्राउ गरेको छ । केन्द्रीय प्रहरी समाचारकक्षका अनुसार काठमाडौँ",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/public-transportation-(12)_YySdRo5ATQ.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T13:49:38+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608230/121-people-arrested-for-theft-and-pickpocketing-on-public-transport",
+      "category": "national"
+    },
+    {
+      "title": "वर्षौँदेखि अवरुद्ध योजना सञ्चालनमा ल्याउने मन्त्री रावलको प्रतिबद्धता",
+      "description": "सप्तरी । भूमि व्यवस्था, सहकारी, सङ्घीय मामिला तथा सामान्य प्रशासनमन्त्री प्रतिभा रावलले वर्षौँदेखि अवरुद्ध रहेका योजनाहरू पुनःसञ्चालनमा ल्याउन आवश्यक प्रक्रिया अघि बढाउने प्रतिबद्धता व्यक्त गरेकी छन् । मन्त्री रावलले शुक्रबार राजविराज नगरपालिका–१५ स्थित शीत भण्डारको अनुगमन",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/pratibha-rawal_LRyc5M7EbA.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T13:46:55+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608229/minister-rawals-commitment-to-operationalize-projects-that-have-been-stalled-for-years",
+      "category": "politics"
+    },
+    {
+      "title": "फासीवादले कसरी जित्छ, कसरी असफल हुन्छ ?",
+      "description": "बीसौँ शताब्दीको सुरुवाती जर्मनी र इटालीमा समाजवादी, यहुदी र रोमा समुदायका मानिसहरूलाई आतंकित पारिरहेका बेला पनि फासीवादीहरूले आफ्नो जनाधारमा रहेका मजदुर र मध्यमवर्गीय मानिसहरूलाई सामाजिक सुरक्षा, रोजगारीका सुविधा, आवास कार्यक्रम, विशाल निर्माण परियोजना र मनोरञ्जनका",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/fascism_tX0d7bwgkv.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T13:45:00+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608214/how-does-fascism-win-how-does-it-fail",
+      "category": "politics"
+    },
+    {
+      "title": "गौतमबुद्ध रङ्गशालामा एनपीएल खेलाउने लक्ष्य, निर्माणलाई गति दिइने",
+      "description": "काठमाडौँ । नेपाल प्रिमियर लिग (एनपिएल) को चौथो संस्करणका खेल चितवनस्थित गौतमबुद्ध अन्तर्राष्ट्रिय क्रिकेट रङ्गशालामा सञ्चालन गर्ने लक्ष्यसहित निर्माण तथा व्यवस्थापनका काम अघि बढाइने भएको छ । पूर्वाधार विकासमन्त्री सुनील लम्सालले बिहीबार रङ्गशालाको स्थलगत निरीक्षण गर्दै",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/gautam-buddha_international-cricket-stadium_nepal-photo-library10_gficAAf6th.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-11-28T13:44:07+00:00",
+      "articleUrl": "https://www.ratopati.com/story/608228/goal-to-play-npl-at-gautam-buddha-stadium-construction-to-be-accelerated",
+      "category": "national"
+    },
+    {
+      "title": "महिला बास्केटबल उपाधिका लागि आर्मी र एपिएफ भिड्ने",
+      "description": "",
+      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/27436548-6702-4af1-b495-53781b95f334-1795873360.jpeg",
+      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
+      "sourceName": "हाम्रो खेलकुद",
+      "publishedTime": "2026-11-28T13:43:52+00:00",
+      "articleUrl": "https://www.hamrokhelkud.com/detail/175578",
+      "category": "sports"
+    },
+    {
+      "title": "सन्दीपको कप्तानीमा विश्वकप छनोट प्लेअफ खेल्ने नेपाली टिमको घोषणा",
+      "description": "काठमाडौं । सन् २०२७ मा आयोजना हुने आईसीसी पुरुष एकदिवसीय क्रिकेट विश्वकपको छनोटअन्तर्गत नेपालमा हुने प्लेअफ प्रतियोगिताका लागि नेपालले १५ सदस्यीय टोली घोषणा गरेको छ । नेपाल क्रिकेट संघ (क्यान)ले सन्दीप लामिछानेको कप्तानीमा १५ सदस्यीय टोली सार्वजनिक गरेको हो । घोषित टोलीमा अभिषेश गौतमले पहिलोपटक एकदिवसीय राष्ट्रिय टोलीमा स्थान बनाएका छन् । टोलीमा सन्दीप लामिछ",
+      "imageUrl": "",
+      "sourceLogo": "https://dainiknepal.com/favicon.ico",
+      "sourceName": "दैनिक नेपाल",
+      "publishedTime": "2026-11-28T13:41:12+00:00",
+      "articleUrl": "https://www.dainiknepal.com/2026/11/852765.html",
       "category": "national"
     },
     {
@@ -84,16 +854,6 @@
       "sourceName": "गोरखापत्र",
       "publishedTime": "2026-11-28T13:29:33+00:00",
       "articleUrl": "https://gorkhapatraonline.com/news/230752",
-      "category": "politics"
-    },
-    {
-      "title": "आइजनकोटलाई पहिले प्रधानमन्त्री बनाउन नेतन्याहू तयार, तर विपक्षीलाई छैन विश्वास",
-      "description": "नेतन्याहूले आइजनकोटलाई पहिले प्रधानमन्त्री बनाउने गरी आलोपालो सरकार सञ्चालनको प्रस्ताव अघि सार्ने तयारी गरेका छन्। प्रस्तावअनुसार सुरुको दुई वर्ष आइजनकोट र त्यसपछिको दुई वर्ष नेतन्याहू प्रधानमन्त्री बन्नेछन्।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/netamnyahu-Eisenkot.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-28T13:29:22+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2067001/netanyahu-ready-to-make-eisenkot-prime-minister-first-but-opposition-not-confident",
       "category": "politics"
     },
     {
@@ -207,16 +967,6 @@
       "category": "politics"
     },
     {
-      "title": "बर्दियामा स्थानीय तहमा भूमि प्रशासन सेवा विस्तारको तयारी",
-      "description": "बर्दिया, मङ्सिर १२ गते । भूमि प्रशासनसम्बन्धी सेवा नागरिकलाई आफ्नै स्थानीय तहबाट उपलब्ध गराउने सरकारी नीतिअनुसार बर्दियामा सेवा विस्तारको तयारी तीव्र पारिएको छ । जिल्लाका आठ स्थानी...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/393848/conversions/rajapur-original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-11-28T13:09:09+00:00",
-      "articleUrl": "https://gorkhapatraonline.com/news/230751",
-      "category": "national"
-    },
-    {
       "title": "४० थरलाई दलित सूचीमा राखेको भन्दै काठमाडौंका नेवार समुदायको विरोध प्रदर्शन",
       "description": "बिना अध्ययन काठमाडौंका नेवार जातिलाई दलित सूचीमा समावेश गरिएको भन्दै उपत्यकाका नेवार समुदायले सरकारको विरोध गरेका छन्।",
       "imageUrl": "",
@@ -245,16 +995,6 @@
       "publishedTime": "2026-11-28T13:06:26+00:00",
       "articleUrl": "https://www.setopati.com/literature/403582",
       "category": "national"
-    },
-    {
-      "title": "गौतमबुद्ध रङ्गशालामा एनपिएल खेलाउने लक्ष्य, निर्माणलाई गति दिइने",
-      "description": "चितवन । चितवन जिल्लास्थित गौतमबुद्ध अन्तर्राष्ट्रिय क्रिकेट रङ्गशालामा नेपाल प्रिमियर लिग (एनपिएल) को चौथो संस्करणका खेल सञ्चालन गर्ने लक्ष्यसहित निर्माण तथा व्यवस्थापनका काम अघि बढाइने भएको छ । पूर्वाधार विकासमन्त्री सुनील लम्सालले आज रङ्गशालाको स्थलगत निरीक्षण गर्दै बाँकी निर्माणलाई गति दिन र आवश्यक पूर्वाधार थप गर्न सम्बन्धित निकायलाई निर्देशन दिएका छन् ।",
-      "imageUrl": "",
-      "sourceLogo": "https://nepalnews.com/favicon.ico",
-      "sourceName": "नेपालन्युज",
-      "publishedTime": "2026-11-28T13:05:40+00:00",
-      "articleUrl": "https://nepalnews.com/2026/11/28/goal-to-play-npl-at-gautam-buddha-stadium-construction-to-be-accelerated/",
-      "category": "business"
     },
     {
       "title": "मलाई घर फर्काऊ : सिसाभित्र थुनिएका भगवानको चित्कार",
@@ -347,16 +1087,6 @@
       "category": "national"
     },
     {
-      "title": "१२ वर्षपछि भिक्टोरियाको सत्ता गठबन्धनको हातमा, जेस विल्सन प्रिमियर बन्ने",
-      "description": "शनिबारको निर्वाचनमा लिबरल–नेसनल गठबन्धनले बहुमततर्फको सफलता हासिल गरेपछि ३६ वर्षीया लिबरल नेतृ जेस विल्सन राज्यको नेतृत्व सम्हाल्ने तयारीमा छिन् ।",
-      "imageUrl": "",
-      "sourceLogo": "https://nepallive.com/favicon.ico",
-      "sourceName": "नेपाल लाइभ",
-      "publishedTime": "2026-11-28T12:43:02+00:00",
-      "articleUrl": "https://nepallive.com/story/353555",
-      "category": "national"
-    },
-    {
       "title": "‘देशको गृहमन्त्रीलाई पनि अर्को गृहमन्त्री चाहियो’",
       "description": "मंसिर १७ गते विवाह गर्न लागेको जानकारी दिँदै उनले खुसीको खबर पहिलोपटक सार्वजनिक रूपमा आफ्नै समुदायमाझ साट्न पाउँदा गर्व महसुस भएको बताए ।",
       "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Sudhan-Gurung-2.jpg",
@@ -395,16 +1125,6 @@
       "publishedTime": "2026-11-28T12:37:17+00:00",
       "articleUrl": "https://www.ratopati.com/story/608216/ignoring-the-letter-from-the-prime-ministers-office-and-the-ministry-tribhuvan-university-and-dahal-submitted-additional-applications",
       "category": "politics"
-    },
-    {
-      "title": "एमसीसी कम्प्याक्टको म्याद एक वर्ष थप गर्ने अधिकार अर्थ मन्त्रालयलाई प्रदान",
-      "description": "अर्थ मन्त्रालय स्रोतका अनुसार मन्त्रिपरिषद्को बैठकले लागत नबढ्ने गरी एमसीसी कम्प्याक्ट अन्तर्गतका परियोजना सम्पन्न गर्ने म्याद एक वर्ष थप गर्ने अधिकार अर्थ मन्त्रालयलाई प्रदान गरेको हो ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2025/02/MCC_MCA-Nepal-n.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-28T12:36:02+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066964/ministry-of-finance-granted-authority-to-extend-mcc-compact-by-one-year",
-      "category": "national"
     },
     {
       "title": "अन्तरात्माको कठघरामा: पाप, पुण्य, नैतिकता र न्यायिक विवेक",
@@ -565,16 +1285,6 @@
       "publishedTime": "2026-11-28T12:06:04+00:00",
       "articleUrl": "https://www.ratopati.com/story/608210/bhupendra-rais-challenge-to-gagan-how-does-the-loser-of-the-election-take-action-against-the-winner",
       "category": "politics"
-    },
-    {
-      "title": "दसौं राष्ट्रिय खेलकुदको उद्घाटन प्रधानमन्त्री शाहले गर्ने",
-      "description": "",
-      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/IMG_4932-1795867447.jpeg",
-      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
-      "sourceName": "हाम्रो खेलकुद",
-      "publishedTime": "2026-11-28T12:05:35+00:00",
-      "articleUrl": "https://www.hamrokhelkud.com/detail/175574",
-      "category": "sports"
     },
     {
       "title": "प्रधानमन्त्रीको भारत भ्रमणमाथि कांग्रेसको प्रश्न, सीमा मुद्दा प्राथमिकतामा नपरेको टिप्पणी",
@@ -925,16 +1635,6 @@
       "publishedTime": "2026-11-28T11:06:55+00:00",
       "articleUrl": "https://clickmandu.com/2026/11/508362.html",
       "category": "business"
-    },
-    {
-      "title": "विश्‍वकप छनोटमा पुग्‍न नेपाललाई प्लेअफको परीक्षा",
-      "description": "लिग २ बाट सिधै विश्वकप छनोटमा पर्न नसकेपछि अब प्लेअफबाट भएपनि विश्वकपको ढोका उघार्ने अर्को फलामे ढोका पनि खोल्नुपर्ने चुनौती नेपाली टोलीसामू छ ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/nepali-cricket-featured.png",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-28T10:59:43+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2065803/nepal-faces-playoff-test-to-reach-world-cup-qualifiers",
-      "category": "national"
     },
     {
       "title": "भारत भ्रमणमा सीमा विवाद नउठाएको भन्दै प्रधानमन्त्री शाहको काँग्रेसद्वारा आलोचना",
@@ -1317,16 +2017,6 @@
       "category": "politics"
     },
     {
-      "title": "जुगल हिमाल : प्रकृति र अध्यात्मको संगम (तस्वीरहरू)",
-      "description": "जुगल हिमाल पदयात्राको पहिलो आकर्षण प्राकृतिक सौन्दर्य नै हो । हिमाली भूगोल, हरियाली वन, खोलानाला, अग्ला डाँडाकाँडा, खुला उपत्यका र वरिपरि देखिने हिमशृंखलाले यात्रालाई सुरुदेखि नै रोमाञ्चक बनाउँछ । उचाइ बढ्दै जाँदा बदलिँदै जाने भूगोल र हिमालको नजिक पुग्दाको अनुभूतिले पदयात्रीलाई फरक संसारमा पुगेको महसुस गराउँछ ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Jugal-himal-16.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-28T07:58:56+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066806/jugal-himal-a-confluence-of-nature-and-spirituality-photos",
-      "category": "national"
-    },
-    {
       "title": "उपेन्द्र पौड्याललाई लाइफटाइम एचिभमेन्ट अवार्ड",
       "description": "काठमाडौँ। नेपाल बैंकर्स सङ्घले बैंकिङ तथा वित्तीय क्षेत्रको विकास, आधुनिकीकरण र दिगोपनमा विशिष्ट योगदान पुर्‍याएको भन्दै सङ्घका पूर्वअध्यक्ष उपेन्द्र पौड्याललाई ‘लाइफटाइम एचिभमेन्ट अवार्ड’ प्रदान गरेको छ। सङ्घको ४०औँ वार्षिक साधारणसभाका अवसरमा शुक्रबार आयोजित कार्यक्रममा नेपाल राष्ट्र बैंकका गभर्नर प्रा. डा. विश्वनाथ पौडेलले पौड्याललाई सम्मानपत्र प्रदान गरेक",
       "imageUrl": "",
@@ -1407,16 +2097,6 @@
       "category": "politics"
     },
     {
-      "title": "देउवा समूहको महाधिवेशन : महामन्त्रीका आकांक्षी खुल्दै",
-      "description": "देउवा समूहले जिल्ला र प्रदेश अधिवेशनबाट नयाँ नेतृत्व चयन गरिरहेका बेला नेताहरू महामन्त्रीमा उम्मेदवारी दिने आन्तरिक तयारीमा जुटेका छन् ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Deuba-samuha-mahamantri.png",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-28T06:43:51+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066550/deuba-groups-general-convention-general-secretary-aspirants-are-emerging",
-      "category": "politics"
-    },
-    {
       "title": "अस्ट्रेलियाले कडा बनायो टुरिस्ट भिसाको नियम, अब पुगेपछि म्याद थप्न नपाइने",
       "description": "१२ मंसिर, मेलबर्न । अस्ट्रेलियाले टुरिस्ट भिसासम्बन्धी नियममा परिवर्तन गर्दै थप कडाइ गरेको छ। शनिबारदेखि लागू भएको नयाँ व्यवस्थाअनुसार अब टुरिस्ट भिसामा अस्ट्रेलिया जाने यात्रुले त्यहाँ पुगिसकेपछि आफ्नो भिसाको अवधि थप्न पाउने छैनन्। यो नियम भिजिटर भिसा (सबक्लास ६००) का सबै श्रेणीमा लागू हुनेछ। हाल अस्ट्रेलियाले अधिकतम १२ महिनासम्मको टुरिस्ट भिसा जारी गर्ने ग",
       "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/09/Australia-5.jpg",
@@ -1494,16 +2174,6 @@
       "sourceName": "feeds.bbci.co.uk",
       "publishedTime": "2026-11-28T05:01:03+00:00",
       "articleUrl": "https://www.bbc.com/nepali/articles/c5n4el20g8nko?at_medium=RSS&at_campaign=rss",
-      "category": "national"
-    },
-    {
-      "title": "प्यालेस्टाइनको कथा : युरोपमा कोरिएको पेन्सिलको धर्को कसरी बन्यो रक्तरञ्जित सिमाना?",
-      "description": "गाजाका भग्नावशेषमुनि पुरिएका अबोध बालबालिकाहरूको आर्तनाद होस् वा साइरन बज्दा आफ्ना सन्तान छातीमा टाँसेर बङ्कर खोज्ने इजरायली आमाको भय– यी सबैको बीउ ११० वर्षअघि लन्डन र पेरिसका चिसा कोठाहरूमा रोपिएको थियो। आजको बमबारी, क्षेप्यास्त्र प्रहार र रक्तपात त्यही ऐतिहासिक घातप्रतिघातको परिणाम हो, जसको खाका बेलायती र फ्रान्सेलीहरूले पेन्सिल र स्केल चलाएर कोरेका थिए।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Umesh-sir-stpry-cover-2.png",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-28T05:00:35+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066733/the-story-of-palestine-how-a-pencil-line-drawn-in-europe-became-a-bloody-border",
       "category": "national"
     },
     {
@@ -1817,16 +2487,6 @@
       "category": "national"
     },
     {
-      "title": "संविधानले दियो निःशुल्क आधारभूत स्वास्थ्यको हक, सरकार भन्छ- बजेटले धान्दैन",
-      "description": "२२४ आधारभूत सेवा लक्षित पहुँचमा पुर्‍याउन वार्षिक ६५ अर्ब ८० करोड रुपैयाँ आवश्यक पर्ने तर हाल २२ अर्ब ४० करोड मात्रै खर्च भइरहेको देखाउँदै स्वास्थ्य मन्त्रालयको अध्ययनले बजेट सीमितताका कारण आधारभूत सेवालाई तीन प्राथमिकता समूहमा बाँडेर चरणबद्ध लागु गर्न सिफारिस गरेको छ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Health-Service-1.png",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-28T03:48:02+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066578/the-constitution-provides-the-right-to-free-basic-healthcare-but-the-government-says-the-budget-cannot-cover-it",
-      "category": "politics"
-    },
-    {
       "title": "बानेश्वरका यी क्षेत्रमा लगातार ४ दिन बिजुली जाने, दैनिक ५ घण्टा विद्युत् कटौती",
       "description": "काठमाडौं । काठमाडौंको बानेश्वर क्षेत्रका विभिन्न स्थानमा लगातार चार दिन विद्युत् आपूर्ति बन्द हुने भएको छ। नेपाल विद्युत् प्राधिकरणले वितरण प्रणाली भूमिगत गर्ने कामलाई अन्तिम रूप दिन भन्दै दैनिक पाँच घण्टा बिजुली कटौती गर्न लागेको हो। मङ्सिर १२ गतेदेखि १५ गतेसम्म बिहानदेखि दिउँसोसम्म विद्युत् अवरुद्ध हुने भएकाले सम्बन्धित क्षेत्रका उपभोक्ता प्रभावित हुनेछन्।",
       "imageUrl": "",
@@ -1947,16 +2607,6 @@
       "category": "national"
     },
     {
-      "title": "शे-फोक्सुण्डोको अनुपम सौन्दर्य, डोल्पाको अपार सम्भावना",
-      "description": "शे–फोक्सुण्डो पदमार्गको मुख्य आकर्षण भनेको यात्राको सुरुदेखि गन्तव्यसम्म बदलिँदै जाने भौगोलिक बनावट र प्राकृतिक दृश्यहरू हुन् । यस पदमार्गमा यात्रा गर्दा कतै जंगल, हरियालीको माझबाट खोला, नदी, नालाको कलकल आवाजसँगै अघि बढ्न पाइन्छ भने कतै सुख्खा भूभाग, उजाड पहाड र फरक भौगोलिक स्वरूपले यात्रुलाई आकर्षित गर्छ ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Dolpa.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-28T03:11:59+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066703/the-unique-beauty-of-shey-phoksundo-the-immense-potential-of-dolpa",
-      "category": "national"
-    },
-    {
       "title": "काठमाडौँ उपत्यकाको न्यूनतम तापक्रम लगातार दोस्रो दिन बढ्यो",
       "description": "काठमाडौं। काठमाडौं उपत्यकाको न्यूनतम तापक्रम आज शनिबार पुनः घटेको छ। जल तथा मौसम विज्ञान विभाग, मौसम पूर्वानुमान महाशाखाका अनुसार आज बिहान ५:४५ बजे गरिएको प्रारम्भिक मापनमा उपत्यकाको न्यूनतम तापक्रम ८.४ डिग्री सेल्सियस रेकर्ड गरिएको छ। महाशाखाले आधिकारिक न्यूनतम तापक्रम बिहान ८:४५ बजे मापन गर्ने जनाएको छ। सो समयमा तापक्रम सुरुको मापनभन्दा थोरै घट्ने वा स्थिर",
       "imageUrl": "",
@@ -1965,16 +2615,6 @@
       "publishedTime": "2026-11-28T03:11:00+00:00",
       "articleUrl": "https://nepalnews.com/2026/11/28/kathmandu-valleys-minimum-temperature-rises-for-second-consecutive-day/",
       "category": "business"
-    },
-    {
-      "title": "जसपालाई कांग्रेसको आश",
-      "description": "नेताहरूका अनुसार जसपा नेपालका अध्यक्ष यादव भने कांग्रेस नेतृत्वको साथ पाउनेमा आशावादी छन् ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Madhes-Sarkar.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-28T03:10:49+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066656/congress-hopes-for-jsp",
-      "category": "politics"
     },
     {
       "title": "मंगल ग्रहमा आलुको चिप्सजस्ता चट्टान फेला, रोभरहरूबाट अध्ययन जारी",
@@ -4385,646 +5025,6 @@
       "publishedTime": "2026-11-27T10:33:07+00:00",
       "articleUrl": "https://bankingkhabar.com/archives/170667",
       "category": "business"
-    },
-    {
-      "title": "धनगढीमा स्वास्थ्यजन्य फोहोरमैला व्यवस्थापन केन्द्र सञ्चालनमा",
-      "description": "धनगढी । कैलालीको धनगढी उपमहानगरपालिकाले अस्पताल तथा स्वास्थ्य संस्थाबाट निस्कने जोखिमयुक्त फोहोरको सुरक्षित व्यवस्थापन गर्न स्वास्थ्यजन्य फोहोरमैला व्यवस्थापन केन्द्र सञ्चालनमा ल्याएको छ । उपमहानगरपालिकाको वडा नम्बर २ मा स्थापना गरिएको केन्द्रको मङ्सिर ११ गते वडाध्यक्ष धर्मराज ओझाले उद्घाटन गरेका हुन् । उपमहानगरपालिकाकी उपप्रमुख कन्दकलाकुमारी रानाका अनुसार न",
-      "imageUrl": "",
-      "sourceLogo": "https://rajdhanidaily.com/favicon.ico",
-      "sourceName": "राजधानी",
-      "publishedTime": "2026-11-27T10:30:39+00:00",
-      "articleUrl": "https://rajdhanidaily.com/id/152182/",
-      "category": "national"
-    },
-    {
-      "title": "कांग्रेस देउवा पक्ष महाधिवेशनको तयारीमा, पाँचवटा उपसमिति संयोजक तोकियो",
-      "description": "",
-      "imageUrl": "https://nepalsamaya.com/uploads/posts/Deuba_51774599164-1789472459.jpg",
-      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
-      "sourceName": "नेपाल समय",
-      "publishedTime": "2026-11-27T10:24:51+00:00",
-      "articleUrl": "https://nepalsamaya.com/detail/148031",
-      "category": "politics"
-    },
-    {
-      "title": "राष्ट्रपति पाैडेल भेट्न प्रधानमन्त्री शाह शीतलनिवासमा",
-      "description": "‎काठमाडौं । राष्ट्रपति रामचन्द्र पौडेलसँग प्रधानमन्त्री वालेन्द्र शाहले भेट गरेका छन् । ‎राष्ट्रपति भवन शीतल निवासमा शुक्रबार भएको भेटवार्तामा राष्ट्रपति पौडेललाई आफ्नो हालै सम्पन्न भारत भ्रमणका ’boutमा प्रधानमन्त्री शाहले जानकारी गराएका छन् ।‎‎साथै, सो अवसरमा राष्ट्रपति पौडेल र प्रधानमन्त्री शाहबीच मुलुकको समसामयिक विषयमा पनि छलफल भएको राष्ट्रपतिका प्रेस सल",
-      "imageUrl": "",
-      "sourceLogo": "https://rajdhanidaily.com/favicon.ico",
-      "sourceName": "राजधानी",
-      "publishedTime": "2026-11-27T10:24:00+00:00",
-      "articleUrl": "https://rajdhanidaily.com/id/152180/",
-      "category": "politics"
-    },
-    {
-      "title": "बाेडेस्थित हाेल्डिङ सेन्टर पुग्याे प्रहरी, सुकुम्बासीमाथि धरपकड",
-      "description": "‎काठमाडौं । प्रहरीले भक्तपुरको बाेडेस्थित हाेल्डिङ सेन्टरबाट सुकुम्बासीलाई धरपकड गरेको छ । ‎शुक्रबार बिहानदेखि होल्डिङ सेन्टरको गेटबाहिर पलेँटी कसेर धर्ना बसेकालाई प्रहरीले समातेर लगेकाे हाे ।‎‎सुकुम्बासीहरुले कोही ‘व्यवस्था नगरी हटाउन पाइँदैन!’ लेखिएको पर्चा समातेका थिए भने कोहीले ‘हाम्रो बास खोस्न पाइँदैन, तानाशाही चलाउन पाइँदैन!’ लेखेका छन्।‎‎सँगै बसेका अ",
-      "imageUrl": "",
-      "sourceLogo": "https://rajdhanidaily.com/favicon.ico",
-      "sourceName": "राजधानी",
-      "publishedTime": "2026-11-27T10:22:11+00:00",
-      "articleUrl": "https://rajdhanidaily.com/id/152178/",
-      "category": "national"
-    },
-    {
-      "title": "नेपाल बैंकले सञ्चालनमा ल्यायो फोनपे भर्चुअल क्रेडिट कार्ड, मोबाइल एपबाटै आवेदन दिन सकिने",
-      "description": "बैंकिङ खबर / नेपाल बैंक लिमिटेडले फोनपे पेमेन्ट सर्भिस लिमिटेडसँगको सहकार्यमा भर्चुअल क्रेडिट कार्ड सेवा सञ्चालनमा ल्याएको छ । यस सेवामार्फत बैंकका ग्राहकले मोबाइल बैंकिङ एपबाटै भर्चुअल क्रेडिट कार्डका लागि आवेदन दिन सक्ने भएका छन् । नेपाल बैंक र फोनपेबीच मंसिर १० गते काठमाडौंस्थित बैंकको प्रधान कार्यालयमा भर्चुअल क्रेडिट कार्ड सेवा सञ्चालनसम्बन्धी सम्झौता भ",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-11-27T10:19:51+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/170664",
-      "category": "business"
-    },
-    {
-      "title": "टाँडीमा एथरको १७औँ एक्सपेरियन्स सेन्टर सञ्चालनमा, १ लाखसम्म क्यासब्याक",
-      "description": "",
-      "imageUrl": "",
-      "sourceLogo": "https://www.news24nepal.com/favicon.ico",
-      "sourceName": "न्यूज २४ नेपाल",
-      "publishedTime": "2026-11-27T10:19:24+00:00",
-      "articleUrl": "https://www.news24nepal.com/detail/14160",
-      "category": "national"
-    },
-    {
-      "title": "अनिल कुमार साहः क्रिकेट छाडेर व्यवसाय, परम्परा तोड्दै स्थापित",
-      "description": "विराटनगर । स्थापनाको ७५ वर्ष लामो इतिहास बोकेको मोरङ उद्योग व्यापार संघको नेतृत्वमा पुग्न कुनै बेला ठूला कर्पोरेट घरानाको पारिवारिक विरासत अनिवार्यजस्तै मानिन्थ्यो । तर, त्यही साढे ७ दशकको परम्परालाई तोड्दै सामान्य व्यवसायबाट उदाएका अनिल कुमार साह संघको निर्विरोध अध्यक्ष बनेका छन् । आज एक सफल हार्डवेयर व्यवसायी तथा उद्योगी–व्यापारीको शीर्ष नेताका रूपमा चिनिन",
-      "imageUrl": "",
-      "sourceLogo": "https://clickmandu.com/favicon.ico",
-      "sourceName": "क्लिकमाण्डु",
-      "publishedTime": "2026-11-27T10:18:28+00:00",
-      "articleUrl": "https://clickmandu.com/2026/11/508143.html",
-      "category": "business"
-    },
-    {
-      "title": "चितवनका ८३ परिवारलाई जग्गाधनी प्रमाणपत्र वितरण",
-      "description": "काठमाडौँ । चितवन जिल्लाका ८३ भूमिहीन सुकुम्बासी, भूमिहीन दलित तथा अव्यवस्थित बसोबासी परिवारले जग्गाधनी प्रमाणपुर्जा प्राप्त गरेका छन् । गत जेठ २५ गते समिति गठन भएको जिल्ला भूमि समस्या समाधान समितिले बिहीबार उनीहरूलाई जग्गाधनी प्रमाणपुर्जा वितरण गरेको हो । समितिका सदस्यसचिव श्रीधर ढुङ्गानाका अनुसार इच्छाकामना गाउँपालिकाका ६६ र रत्ननगर नगरपालिका–१२ का पाँच भूम",
-      "imageUrl": "https://media.arthasarokar.com/uploads/2026/11/jaggadhani.jpg",
-      "sourceLogo": "https://arthasarokar.com/favicon.ico",
-      "sourceName": "अर्थ सरोकार",
-      "publishedTime": "2026-11-27T10:11:57+00:00",
-      "articleUrl": "https://arthasarokar.com/2026/11/land-ownership-certificates-distributed-to-83-families-in-chitwan.html",
-      "category": "business"
-    },
-    {
-      "title": "विश्व एड्स दिवसमा एचआईभी/एड्स सचेतना फैलाउन सांगीतिक कन्सर्ट आयोजना हुँदै",
-      "description": "",
-      "imageUrl": "",
-      "sourceLogo": "https://www.news24nepal.com/favicon.ico",
-      "sourceName": "न्यूज २४ नेपाल",
-      "publishedTime": "2026-11-27T10:04:12+00:00",
-      "articleUrl": "https://www.news24nepal.com/detail/14159",
-      "category": "national"
-    },
-    {
-      "title": "रित्ता थाल बोकेर प्रदर्शनमा उत्रिए सुकुमबासी… (तस्वीरहरु)",
-      "description": "काठमाडौँ । भक्तपुरको बोडेस्थित होल्डिङ सेन्टरमा बसिरहेका सुकुम्बासीहरुले रित्तो थालसहित विरोध प्रदर्शन गरेका छन् । सरकारले खाना दिन बन्द गरेपछि उनीहरुले रित्तो थाल बजाउँदै विरोध जनाएका हुन् । उनीहरुले सरकार विरोधी प्लेकार्ड पनि प्रदर्शन गरेका थिए। सरकारले सूचना जारी गरी आजदेखि होल्डिङ सेन्टर खाली गर्न भनेको थियो । बाँकी तस्वीरमा हेर्नुहोस्ः",
-      "imageUrl": "https://media.arthasarokar.com/uploads/2026/11/Sukumbasi-Pradarshan-4.jpg",
-      "sourceLogo": "https://arthasarokar.com/favicon.ico",
-      "sourceName": "अर्थ सरोकार",
-      "publishedTime": "2026-11-27T09:58:41+00:00",
-      "articleUrl": "https://arthasarokar.com/2026/11/squatters-took-to-the-protest-carrying-empty-plates-photos.html",
-      "category": "business"
-    },
-    {
-      "title": "शुक्रबार ८.५७ अंकले घट्यो नेप्से परिसूचक, बजार २६२८.१७ बिन्दुमा",
-      "description": "काठमाडौँ । साताको कारोबारको अन्तिम दिन शुक्रबार सेयर बजार मापक नेप्से परिसूचक घटेको छ । शुक्रबार नेप्से परिसूचक ८.५७ अंकले घटेर २६२८.१७ बिन्दुमा पुगेको हो । नेप्सेमा कुल ३५३ कम्पनीको १ करोड ३१ लाख ९८ हजार ७५७ कित्ता सेयर खरिद बिक्री हुँदा रू. ४ अर्ब ८२ करोडमाथिको सेयर कारोबार भएको छ । आज सबैभन्दा धेरै Continue reading \"शुक्रबार ८.५७ अंकले घट्यो नेप्से परिसूच",
-      "imageUrl": "https://media.arthasarokar.com/uploads/2026/08/nepse.jpg",
-      "sourceLogo": "https://arthasarokar.com/favicon.ico",
-      "sourceName": "अर्थ सरोकार",
-      "publishedTime": "2026-11-27T09:49:00+00:00",
-      "articleUrl": "https://arthasarokar.com/2026/11/on-friday-the-nepse-index-dropped-by-8-57-points-with-the-market-at-2628-17-points.html",
-      "category": "business"
-    },
-    {
-      "title": "बैंकर्स संघको अध्यक्ष बने ग्लोबल आइएमईका सिइओ रेग्मी, उपाध्यक्षमा कुमारीका सिइओ खनाल निर्विरोध",
-      "description": "काठमाडौँ । नेपाल बैंकर्स संघको अध्यक्षमा ग्लोबल आइएमई बैंकका प्रमुख कार्यकारी अधिकृत (सिइओ) सुरेन्द्रराज रेग्मी निर्वाचित भएका छन् । संघमा अघिल्लो कार्यकालका उपाध्यक्षलाई नै अध्यक्षमा निर्विरोध निर्वाचित गर्ने प्रचलन छ । सोही अनुसार रेग्मी संघको अध्यक्षमा निर्वाचित भएका हुन् । उनलाई संघको शुक्रबार साँझको साधारण सभाले औपचारिक रुपमा अध्यक्षमा निर्विरोध निर्वाच",
-      "imageUrl": "https://media.arthasarokar.com/uploads/2026/11/Surendra-Ramchandra.jpg",
-      "sourceLogo": "https://arthasarokar.com/favicon.ico",
-      "sourceName": "अर्थ सरोकार",
-      "publishedTime": "2026-11-27T09:44:54+00:00",
-      "articleUrl": "https://arthasarokar.com/2026/11/regmi-became-ceo-of-global-ime-as-president-of-the-bankers-association-and-kumari-ceo-khanal-was-elected-unopposed-as-vice-president.html",
-      "category": "business"
-    },
-    {
-      "title": "भोटेकोशी बाढीमा क्षतिग्रस्त सवारी फेला नपर्दा बीमा भुक्तानी प्रक्रिया जटिल",
-      "description": "१० भदौमा आएको विनाशकारी रसुवा-भोटेकोशी बाढीका कारण ४ सय ९ सवारीसाधन क्षतिग्रस्त भएको पाइएको छ ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/09/trishuli-pari_badhi-pidit-18.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T09:39:02+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066358/insurance-payment-process-complicated-as-vehicles-damaged-in-bhotekoshi-flood-not-found",
-      "category": "business"
-    },
-    {
-      "title": "बैंकर्स संघमा नयाँ नेतृत्व अध्यक्षमा सुरेन्द्रराज रेग्मी रेग्मी, उपाध्यक्षमा रामचन्द्र खनाल !",
-      "description": "बैंकिङ खबर / नेपाल बैंकर्स संघको अध्यक्षमा ग्लोबल आइएमई बैंकका प्रमुख कार्यकारी अधिकृत (सीईओ) सुरेन्द्रराज रेग्मी निर्विरोध निर्वाचित भएका छन् । संघको आज शुक्रबार सम्पन्न ४०औँ वार्षिक साधारणसभाले रेग्मीलाई आगामी कार्यकालका लागि अध्यक्ष चयन गरेको हो । त्यस्तै, संघको उपाध्यक्षमा कुमारी बैंकका प्रमुख कार्यकारी अधिकृत (सीईओ) रामचन्द्र खनाल निर्विरोध निर्वाचित भए",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-11-27T09:37:42+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/170658",
-      "category": "business"
-    },
-    {
-      "title": "पूर्वमुख्यसचिव अर्याललाई ४ दिन थुनामा राखेर अनुसन्धान गर्न अदालतको अनुमति",
-      "description": "काठमाडौं । काठमाडौं जिल्ला अदालतले पूर्वमुख्यसचिव एकनारायण अर्याललाई अनुसन्धानका लागि चार दिन प्रहरी हिरासतमा राख्न अनुमति दिएको छ । नेपाल प्रहरीको केन्द्रीय अनुसन्धान ब्युरो (सीआईबी) ले अनुसन्धानका लागि म्याद थपको माग गर्दै शुक्रबार अदालतमा पेस गरेपछि अदालतले ४ दिनको समय दिएको हो । सीआईबीको टोलीले अर्याललाई बिहीबार मोरङको विराटनगरस्थित नेपाल–भारत सीमा क्षेत",
-      "imageUrl": "",
-      "sourceLogo": "https://clickmandu.com/favicon.ico",
-      "sourceName": "क्लिकमाण्डु",
-      "publishedTime": "2026-11-27T09:34:38+00:00",
-      "articleUrl": "https://clickmandu.com/2026/11/508269.html",
-      "category": "business"
-    },
-    {
-      "title": "राष्ट्रपति पौडेललाई भेट्न पुगे प्रधानमन्त्री बालेन, के भयो छलफल ?",
-      "description": "काठमाडौं । राष्ट्रपति रामचन्द्र पौडेलसँग भेटवार्ताका लागि प्रधानमन्त्री बालेन्द्र शाह शीतल निवास पुगेका छन् । राष्ट्रपति पौडेलसँग भेटका लागि प्रधानमन्त्री बालेन करिब आधा घण्टाअघि सिंहदरबारबाट शीतल निवासका लागि प्रस्थान गरेका थिए । भेटवार्तामा राष्ट्रपति पौडेललाई आफ्नो हालै सम्पन्न भारत भ्रमणका बारेमा प्रधानमन्त्री शाहले जानकारी गराएका थिए । साथै, सो अवसरमा र",
-      "imageUrl": "",
-      "sourceLogo": "https://clickmandu.com/favicon.ico",
-      "sourceName": "क्लिकमाण्डु",
-      "publishedTime": "2026-11-27T09:31:49+00:00",
-      "articleUrl": "https://clickmandu.com/2026/11/508265.html",
-      "category": "business"
-    },
-    {
-      "title": "घटेको सेयर बजारमा बढे बैंकिङ र निर्जीवन बीमा",
-      "description": "११ मंसिर, काठमाडौं । शुक्रबार सेयर बजार परिसूचक नेप्से ८.५७ अंक घटेको छ । यो कमीसँगै नेप्से परिसूचक २६२८ अंकमा कायम भएको छ । अघिल्लो दिन पनि नेप्से १०.८९ अंक घटेको थियो । नेप्से परिसूचक मात्रै नभइ कारोबार रकममा कमी आएको छ । अघिल्लो दिन ५ अर्ब ४८ करोडको कारोबार भएकोमा आज ४ अर्ब ८२ […]",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T09:30:31+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066351/banking-and-non-life-insurance-rise-amid-falling-stock-market",
-      "category": "business"
-    },
-    {
-      "title": "नेप्से ८.५७ अंकले घट्यो, ४ अर्ब ८२ करोडको कारोबार",
-      "description": "काठमाडौं । सेयर बजारमा ८.५७ अंकको गिरावट आएको छ । साताको कारोबारको अन्तिम दिन शुक्रबार सेयर बजार परिसूचक नेपाल स्टक एक्सचेञ्ज (नेप्से) ८.५७ अंकले घटेर २६२८.१७ बिन्दुमा खुम्चिएको छ । अघिल्लो कारोबार दिन बिहीबार भने नेप्से १०.८९ अंकले घटेर २६३६.७५ बिन्दुमा कायम भएको थियो । आज नेप्सेमा कुल ४ अर्ब ८२ करोड रुपैयाँ बराबरको कारोबार […]",
-      "imageUrl": "",
-      "sourceLogo": "https://clickmandu.com/favicon.ico",
-      "sourceName": "क्लिकमाण्डु",
-      "publishedTime": "2026-11-27T09:29:27+00:00",
-      "articleUrl": "https://clickmandu.com/2026/11/508262.html",
-      "category": "business"
-    },
-    {
-      "title": "कौसी थिएटर बौद्ध जातक कथामा आधारित नाटक ‘विश्वन्तर’ मञ्चन हुँदै",
-      "description": "काठमाडौ । टेकुस्थित कौसी थिएटरमा आजबाट नाटक विश्वन्तरको मञ्चन हुने भएको छ । चन्द्रमान मुनिकारले निर्देशन गरेको यो नाटक बौद्ध जातक कथामा आधारित रहेको छ । यसलाई इँगिहोपो कोँइच सुनुवारले नाट्य रुपान्तरण गरेका हुन् । बज्रकला कुञ्जको प्रस्तुती रहेको नाटकमा काठमाडौं महानगरपालिकाले सहकार्य गरेको छ । मंसिर २० गतेसम्म चल्ने यो हरेक साँझ ५:१५ सुरु […]",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/bishwantar.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T09:24:55+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066348/kausi-theater-is-staging-a-play-vishwantar-based-on-a-buddhist-jataka-story",
-      "category": "entertainment"
-    },
-    {
-      "title": "उद्योग र निर्यातकर्तालाई ८० लाखसम्म प्रोत्साहन",
-      "description": "कार्यविधि अनुसार निश्चित २२ प्रकारका वस्तु उत्पादन र तेस्रो मुलुकमा निर्यात गर्ने उद्योग वा निर्यातकर्ताले अधिकतम १० प्रतिशत वा ८० लाख रुपैयाँसम्म प्रोत्साहन पाउनेछन् ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2025/08/Udhyog-Banijya-Aapurti-Mantralaya-768x440-1.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T09:22:26+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066341/up-to-8-million-rupees-in-incentives-for-industries-and-exporters",
-      "category": "business"
-    },
-    {
-      "title": "अमिताभ बच्चनको घरमा पाचौँ पटक बम विस्फोट गराउने धम्की",
-      "description": "मुम्बईमा आतंकवादी हमलाको १८औँ वार्षिकीका दिन अभिनेता अमिताभ बच्चनको घर ‘जलसा’ र गायक दिलजीत दोसाँझको कन्सर्टमा बम विस्फोट गराउने धम्की आएको छ । मुम्बईकी मेयर ऋतु तावडेलाई धम्कीपूर्ण इमेल प्राप्त भएको हो । उक्त इमेलमा बृहन्मुम्बई महानगरपालिका मुख्यालयस्थित मेयरको कार्यालय, मुम्बई मेट्रो सञ्जालसहित विभिन्न महत्त्वपूर्ण स्थानमा विस्फोट गराउने चेतावनी दिइएको छ ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2020/10/amitabh-bachhan.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T09:14:25+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066276/amitabh-bachchans-house-receives-fifth-bomb-threat",
-      "category": "entertainment"
-    },
-    {
-      "title": "मृत्युदण्ड सुनाइएकी शेख हसिनाको बाङ्ग्लादेश 'फर्किने' योजनाले ढाका तनावमा, भारत अप्ठ्यारोमा",
-      "description": "शेख हसिनाको घोषणा विद्यमान सरकारको अधिकार जाँच्न, आफूलाई पुनः राजनीतिक बहसको केन्द्रमा ल्याउन र आफूलाई हटाउन एकजुट भएका दलहरूबीचका मतभेदको फाइदा उठाउने उनको प्रयास रहेको धेरैले ठानेका छन्।",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/abe2/live/2889ac70-ea3a-11f1-99a1-253766e7ad8b.jpg",
-      "sourceLogo": "http://feeds.bbci.co.uk/favicon.ico",
-      "sourceName": "feeds.bbci.co.uk",
-      "publishedTime": "2026-11-27T09:13:32+00:00",
-      "articleUrl": "https://www.bbc.com/nepali/articles/cm15el7y59yko?at_medium=RSS&at_campaign=rss",
-      "category": "national"
-    },
-    {
-      "title": "बैंकर्स संघ अध्यक्षमा ग्लोबल आईएमई सीईओ सुरेन्द्र रेग्मी",
-      "description": "उपाध्यक्ष रहेका रेग्मीले शुक्रबारदेखि अध्यक्षको जिम्मेवारी सम्हालेका हुन् ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Surendra-Raj-Regmi.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T09:09:53+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066306/global-ime-ceo-surendra-regmi-elected-as-bankers-association-president",
-      "category": "business"
-    },
-    {
-      "title": "ओटीटीमा धमाकेदार वीकएन्ड : ‘दृश्यम ३’देखि ‘हनुमान अंश’सम्म",
-      "description": "जाडो बढ्दै जाँदा घरमै बसेर फिल्म र सिरिज हेर्ने योजना छ भने यो वीकएन्डका लागि ओटीटीमा थुप्रै विकल्प छन् । नयाँ फिल्मदेखि चर्चित सिरिजसम्म विभिन्न विधाका सामग्री स्ट्रिमिङमा आएका छन् । सिनेमाघरमा राम्रो चर्चा र कमाइ गरेका ‘दृश्यम ३’ र ‘हनुमान अंश’ देखि नयाँ सिरिज ‘ढाई चाल’ र ‘ब्लेड रनर २०९९’सम्म ओटीटीमा उपलब्ध छन् । […]",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Cinematic-Indian-Portrait-Quartet.png",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T09:01:08+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066278/a-banging-weekend-on-ott-from-drishyam-3-to-hanuman-ansh",
-      "category": "entertainment"
-    },
-    {
-      "title": "रास्वपा सभापति लामिछानेले किन भेटे राष्ट्रपति पौडेललाई",
-      "description": "काठमाडौँ । राष्ट्रपति रामचन्द्र पौडेल र राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा)का सभापति रवि लामिछानेबीच शुक्रबार भेटवार्ता भएको छ । राष्ट्रपति भवन शीतल निवासमा भएको भेटमा सरकार तथा संसद्सँग सम्बन्धित विषयका साथै अध्यादेश’bout छलफल भएको हो । भेटवार्तामा राष्ट्रपति पौडेल र सभापति लामिछानेबीच मुलुकको समसामयिक राजनीतिक अवस्था’bout समेत कुराकानी भएको छ । The post र",
-      "imageUrl": "",
-      "sourceLogo": "https://rajdhanidaily.com/favicon.ico",
-      "sourceName": "राजधानी",
-      "publishedTime": "2026-11-27T08:30:17+00:00",
-      "articleUrl": "https://rajdhanidaily.com/id/152176/",
-      "category": "politics"
-    },
-    {
-      "title": "१५० मेगावाट विद्युत् किन्न प्राधिकरणले माग्यो भारतीय कम्पनीसँग प्रस्ताव",
-      "description": "प्रस्ताव पेस गर्ने अन्तिम मिति २८ डिसेम्बर २०२६ (१३ पुस २०८३) दिउँसो १२ बजेसम्म तोकिएको छ ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T07:59:10+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066258/nea-seeks-proposals-from-indian-company-to-purchase-150-mw-of-electricity",
-      "category": "business"
-    },
-    {
-      "title": "आन्तरिक टर्मिनलमा दुईवटा ढोका र स्क्यानर हुँदाहुँदै एउटा मात्रै सञ्चालनमा, यात्रुलाई सास्ती ! (तस्वीरहरु)",
-      "description": "काठमाडौँ । काठमाडौँस्थित त्रिभुवन अन्तराष्ट्रिय विमानस्थलको आन्तरिक टर्मिनलमा यात्रु प्रवेश गर्ने दुईवटा ढोका र दुईवटै स्क्यानर व्यवस्था भए पनि अधिकांश समय एउटा मात्रै ढोका सञ्चालनमा रहने गरेको यात्रुहरूले गुनासो गरेका छन् । दुईवटा ढोका र स्क्यानर उपलब्ध हुँदाहुँदै पनि अर्को ढोका प्रायः बन्द गरिँदा विमानस्थल प्रवेश गर्ने यात्रुहरूले अनावश्यक सास्ती खेप्नुपरे",
-      "imageUrl": "https://media.arthasarokar.com/uploads/2026/11/entry-Gate-2.jpg",
-      "sourceLogo": "https://arthasarokar.com/favicon.ico",
-      "sourceName": "अर्थ सरोकार",
-      "publishedTime": "2026-11-27T07:57:28+00:00",
-      "articleUrl": "https://arthasarokar.com/2026/11/despite-having-two-doors-and-a-scanner-in-the-internal-terminal-only-one-is-operational-causing-trouble-for-passengers-photos.html",
-      "category": "business"
-    },
-    {
-      "title": "स्रोत नखुलेको १७ लाख बढी रकमसहित दुई चिनियाँ नागरिक पक्राउ",
-      "description": "काठमाडौँ । स्रोत नखुलेको रकमसहित दुई जना चिनियाँ नागरिक पक्राउ परेका छन् । सिन्धुपाल्चोकको भोटेकोशी गाउँपालिका-२ बाट दुई जना चिनियाँ नागरिक पक्राउ परेका हुन् । पक्राउ पर्नेमा ५१ वर्षीय सिरेनौ ओजी र ४३ वर्षीय वुजियान्दुओजी रहेका छन् । उनीहरुको साथबाट १६ लाख ६ हजार ८ सय नेपाली रुपैयाँ र ६६ हजार ९ सय ५० युआन Continue reading \"स्रोत नखुलेको १७ लाख बढी रकमसहित दु",
-      "imageUrl": "https://media.arthasarokar.com/uploads/2024/07/Pakrau-3.jpg",
-      "sourceLogo": "https://arthasarokar.com/favicon.ico",
-      "sourceName": "अर्थ सरोकार",
-      "publishedTime": "2026-11-27T07:25:54+00:00",
-      "articleUrl": "https://arthasarokar.com/2026/11/two-chinese-nationals-arrested-with-over-1-7-million-rupees-undisclosed.html",
-      "category": "business"
-    },
-    {
-      "title": "काशवीलाई फरारी भन्दै लभलाई सस्तो गाडीसँग दाँजेपछि ट्रोल भए स्काउट",
-      "description": "‘बिग बोस २०’ का प्रतिस्पर्धी स्काउट ओपी र लभ गिलबीचको सम्बन्ध यसअघि सामाजिक सञ्जालमा चर्चाको विषय बनेको थियो । त्यसपछि स्काउटले लभसँग दूरी बनाएका थिए । तर, बिहीबार प्रसारित एपिसोडमा स्काउटले अर्का प्रतिस्पर्धी गुल्लूसँग लभबारे केही यस्ता कुरा खुलाए, जुन यसअघि दर्शकले देखेका थिएनन् । लभसँगको सम्बन्धबारे निजी कुरा सार्वजनिक गरेपछि अहिले स्काउट सामाजिक सञ्जालमा",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/Reality-Show-Portrait-Trio.png",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T07:17:45+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066234/scout-gets-trolled-after-calling-kashvi-a-fugitive-and-comparing-love-to-a-cheap-car",
-      "category": "entertainment"
-    },
-    {
-      "title": "ढोरपाटन उपत्यका पुग्यो राष्ट्रिय प्रसारण प्रणालीको विद्युत्",
-      "description": "प्राधिकरणले प्रसारण तथा वितरण संरचना निर्माण गरी ढोरपाटन उपत्यकासम्म राष्ट्रिय ग्रिडको विद्युत पुर्‍याएको हो ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/dhorpatan.jpeg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T07:17:26+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066244/national-transmission-system-electricity-reaches-dhorpatan-valley",
-      "category": "business"
-    },
-    {
-      "title": "नेपथ्यको मञ्चबाट बालबालिकालाई हिमाल चिनाउन आग्रह",
-      "description": "गायक अमृत गुरुङ शनिबार हुनीकोट डाँडा उक्लिएका थिए । त्यहाँबाट उत्तरतर्फ पश्चिम कुनाको धौलागिरिदेखि पूर्वी कुनातिर मनास्लुसम्मै झलमल्ल हिमाल देखिन्थ्यो । दृश्यले लोभिएपछि अमृतले बाटाभरि भेटिएका बालबालिकासँग ती हिमालको परिचय सोधे । तर बीचतिर देखिने माछापुच्छ्रेबाहेक अन्य हिमालको नाम कसैले लिन सकेनन् । भोलिपल्ट आयोजित कन्सर्टमा अमृतले यही प्रसङ्ग निकाले । ‘जुन ",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T06:55:47+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066218/nepathyas-platform-urges-children-to-introduce-the-mountains",
-      "category": "entertainment"
-    },
-    {
-      "title": "मिथिला लघुवित्तको १० प्रतिशत लाभांश घोषणा, नगद र बोनस सेयर कति ?",
-      "description": "काठमाडौँ । मिथिला लघुवित्त वित्तीय संस्था लिमिटेडले १० प्रतिशत लाभांश वितरण गर्ने घोषणा गरेको छ । लघुवित्तले गत आर्थिक वर्षको मुनाफाबाट सो लाभांश वितरण गर्ने घोषणा गरेको हो । कम्पनीले घोषणा गरेको सो लाभांशमध्ये ९.५ प्रतिशत बोनस सेयर र ०.५ प्रतिशत नगद लाभांश (कर प्रयोजनार्थ) रहेको छ । कम्पनीले प्रस्ताव गरेको लाभांश अनुसार २ करोड Continue reading \"मिथिला लघुवि",
-      "imageUrl": "https://media.arthasarokar.com/uploads/2026/11/mithila-Laghubitta.jpg",
-      "sourceLogo": "https://arthasarokar.com/favicon.ico",
-      "sourceName": "अर्थ सरोकार",
-      "publishedTime": "2026-11-27T06:54:11+00:00",
-      "articleUrl": "https://arthasarokar.com/2026/11/declaration-of-10-percent-dividend-of-mithila-laghu-finance-cash-and-bonus-shares.html",
-      "category": "business"
-    },
-    {
-      "title": "बजार अनुगमनमा तोकिएको जरिबाना एक महिनाभित्र नतिरे सम्पत्ति रोक्कासम्मको कारबाही",
-      "description": "व्यवसायीले जरिबाना रकम सरकारी राजस्व खातामा दाखिला गरी त्यसको सक्कल भौचर (रसिद) सहित वाणिज्य विभागमा अनिवार्य जानकारी गराउनुपर्ने छ ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T06:51:31+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066227/action-up-to-and-including-seizure-of-assets-if-fines-imposed-in-market-monitoring-are-not-paid-within-one-month",
-      "category": "business"
-    },
-    {
-      "title": "भोटेकोशी बाढीः पीडित बालबालिकालाई मासिक १७ हजार ५०० दिइने",
-      "description": "काठमाडौँ । सरकारले भोटेकोशी बाढीबाट प्रभावित बालबालिकाको दीर्घकालीन संरक्षण, हेरचाह तथा स्याहार योजना रसुवाको आमाछोदिङ्मो गाउँपालिका-५ गोल्जुङबेसीबाट सुरु गरेको छ ।बाढीमा श्रीमान् गुमाएकी २९ वर्षीया सुत्केरी र उनकी नवजात छोरीलाई आर्थिक सहायता प्रदान गर्दै बिहीबारदेखि योजना सुरु भएको हो । महिला, बालबालिका, लैङ्गिक तथा यौनिक अल्पसङ्ख्यक र सामाजिक सुरक्षामन्त्र",
-      "imageUrl": "https://media.arthasarokar.com/uploads/2024/07/Note.jpg",
-      "sourceLogo": "https://arthasarokar.com/favicon.ico",
-      "sourceName": "अर्थ सरोकार",
-      "publishedTime": "2026-11-27T06:45:41+00:00",
-      "articleUrl": "https://arthasarokar.com/2026/11/bhote-koshi-flood-affected-children-to-receive-17500-rupees-monthly.html",
-      "category": "business"
-    },
-    {
-      "title": "लगानीको वातावरण सुधार्न सरकारको नयाँ पहल, आयकर ऐनका ३० व्यवस्था फेरिँदै",
-      "description": "बैंकिङ खबर / लामो समयदेखि लगानीको वातावरण, नीतिगत अनिश्चितता र कर प्रशासनका जटिलताका कारण अपेक्षित रूपमा विस्तार हुन नसकेको निजी लगानीलाई प्रोत्साहन गर्ने उद्देश्यसहित सरकारले कानुनी तथा नीतिगत सुधारको तयारी गरेको छ । लगानी प्रवर्द्धन, व्यवसाय सञ्चालनमा सहजता र कर प्रणालीलाई थप पारदर्शी बनाउने लक्ष्यसहित सरकारले आयकर ऐन, २०५८ का ३० वटा दफा तथा व्यवस्थामा […]",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-11-27T06:35:48+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/170655",
-      "category": "business"
-    },
-    {
-      "title": "लुम्बिनी विकास कोषबाट निषेधित क्षेत्रका पसल हटाउन २४ घण्टे अल्टिमेटम",
-      "description": "११ मंसिर, काठमाडौं । लुम्बिनी विकास कोषले गुरुयोजना क्षेत्रभित्रका निषेधित स्थानमा राखिएका पसलहरू २४ घण्टाभित्र हटाउन निर्देशन दिएको छ । कोषले सार्वजनिक सूचना जारी गर्दै भगवान् गौतम बुद्धको पवित्र जन्मस्थल लुम्बिनीस्थित पवित्र उद्यान क्षेत्र, शान्ति द्वीप तथा अन्तर्राष्ट्रिय विहार क्षेत्रलगायत निषेधित स्थानमा कोषको स्वीकृतिबिना पसल सञ्चालन तथा राखिएकोप्रति ध",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/02/Lumbini-temple.png",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T06:29:30+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066209/24-hour-ultimatum-from-lumbini-development-fund-to-remove-shops-in-prohibited-areas",
-      "category": "business"
-    },
-    {
-      "title": "बैंकिङ क्षेत्रमा कर सुधारको तयारी : २ वर्षमै ऋण अपलेखन गर्न सकिने प्रस्ताव",
-      "description": "बैंकिङ खबर / सरकारले बैंकिङ क्षेत्रको कर प्रशासनलाई थप व्यवस्थित र व्यावहारिक बनाउने उद्देश्यसहित आयकर ऐन, २०५८ मा संशोधन गर्ने तयारी गरेको छ । आयकर ऐन संशोधनसम्बन्धी अध्यादेशको प्रारम्भिक मस्यौदामा बैंकिङ व्यवसायको लेखाङ्कनलाई कर निर्धारणको आधार बनाउने तथा दुई वर्षसम्म असुल हुन नसकेको ऋण अपलेखन गर्न सकिने व्यवस्थासहितका प्रावधान प्रस्ताव गरिएका छन् । सरकारल",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-11-27T06:29:29+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/170652",
-      "category": "business"
-    },
-    {
-      "title": "बैंकमा पैसाको थुप्रो : पाँच वर्षमा तरलता अभावदेखि १३ खर्बभन्दा बढी प्रशोचनसम्मको यात्रा",
-      "description": "बैंकिङ खबर / नेपालको बैंकिङ प्रणालीमा पाँच वर्षअघि पैसाको अभाव थियो। बैंकहरू कर्जा दिन स्रोत खोजिरहेका थिए। निक्षेपको तुलनामा कर्जा विस्तार तीव्र हुँदा बैंकिङ प्रणाली तरलता दबाबमा थियो । अन्तरबैंक ब्याजदर उच्च थियो र राष्ट्र बैंकले बैंकहरूलाई तरलता उपलब्ध गराउन विभिन्न सुविधा प्रयोग गरिरहेको थियो । तर पाँच वर्षपछि बैंकिङ प्रणालीको अवस्था ठीक उल्टो दिशामा […]",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-11-27T06:19:15+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/170648",
-      "category": "business"
-    },
-    {
-      "title": "नेपाल पुनर्बीमा कम्पनीले १६.९१ प्रतिशत हकप्रद सेयर निष्कासन गर्दै",
-      "description": "११ मंसिर, काठमाडौं । नेपाल पुनर्बीमा कम्पनीले १६.९१७६ प्रतिशत हकप्रद सेयर निष्कासन गर्ने भएको छ । कम्पनीले चुक्ता पूँजी २० अर्ब पुर्‍याउनका लागि सो हकप्रद सेयर निष्कासन गर्न लागेको हो । आज बसेको सञ्चालक समिति बैठकले हकप्रद निष्कासन गरी चुक्ता पूँजी वृद्धि गर्नेगरी स्वीकृतिका लागि साधारणसभामा लैजाने निर्णय गरेको हो । एक सूचना जारी गर्दै […]",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2023/06/Right-Shares.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T06:07:54+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066201/nepal-reinsurance-company-is-issuing-16-91-percent-rights-shares",
-      "category": "business"
-    },
-    {
-      "title": "नबिल एसएसई : पाँच वर्षमा १५८० जना प्रशिक्षित, ३१८ उद्यम स्थापना",
-      "description": "११ मंसिर, काठमाडौं । सामाजिक उद्यमशीलताको माध्यमबाट आर्थिक तथा सामाजिक रूपान्तरणलाई प्रवद्र्धन गर्दै आएको नबिल बैंक लिमिटेडको प्रमुख संस्थागत सामाजिक उत्तरदायित्व कार्यक्रम ‘नबिल स्कुल अफ सोसल इन्टरप्रेन्योरसिप’ (नबिल एसएसई) ले स्थापनाको पाँच वर्ष पूरा गरेको छ। सन् २०२१ नोभेम्बर २६ मा सुरु भएको नबिल एसएसईले पाँच वर्षमा एक हजार ५८० जनालाई उद्यमशीलतासम्बन्धी ज",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/sse_nabil4.jpeg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T05:41:53+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066175/nabil-sse-1580-people-trained-318-enterprises-established-in-five-years",
-      "category": "business"
-    },
-    {
-      "title": "मुक्तिनाथ विकास बैंकको ७.२५ प्रतिशत नगद लाभांश प्रस्ताव",
-      "description": "बैंकिङ खबर / मुक्तिनाथ विकास बैंक लिमिटेडले सेयरधनीलाई ७.२५ प्रतिशत नगद लाभांश वितरण गर्ने प्रस्ताव गरेको छ । बैंकले गत आर्थिक वर्ष २०८२/८३ को सञ्चित मुनाफाबाट उक्त लाभांश वितरण गर्ने निर्णय गरेको हो । बैंकको मंसिर १० गते बसेको सञ्चालक समितिको ३९२औँ बैठकले कायम चुक्ता पुँजीको ७.२५ प्रतिशतका दरले नगद लाभांश वितरण गर्ने प्रस्ताव पारित […] The post मुक्तिनाथ वि",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-11-27T05:26:57+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/170645",
-      "category": "business"
-    },
-    {
-      "title": "प्रतितोला ३३ सय रुपैयाँ बढ्यो सुन",
-      "description": "११ मंसिर, काठमाडौं । शुक्रबार सुनको भाउ तोलामा ३३ रुपैयाँ बढेको छ । नेपाल सुनचाँदी व्यवसायी महासंघले यस दिनका लागि सुनको मूल्य प्रतितोला २ लाख ४६ हजार १ सय रुपैयाँ तोकेको छ । अघिल्लो दिन प्रतितोला २ लाख ४२ हजार ८ सय रुपैयाँमा कारोबार भएको थियो । चाँदीको मूल्य पनि आज बढेको छ । अघिल्लो […]",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2025/06/gold-image-generatad-by-ai.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T05:22:12+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066169/gold-price-increases-by-rs-3300-per-tola",
-      "category": "business"
-    },
-    {
-      "title": "किलोमै १६५ रुपैयाँ बढ्यो अम्बाको मूल्य",
-      "description": "११ मंसिर, काठमाडौं । स्थानीय बजारमा अम्बाको भाउ बढेको छ । कालीमाटी फलफूल तथा तरकारी बजार विकास समितिको तथ्यांकले शुक्रबार अम्बाको भाउ बढेको देखाएको हो । आज शुक्रबार कालीमाटी बजारमा अम्बा थोकमा प्रतिकिलो औसत १ सय ६५ रुपैयाँ बढेको छ । हिजो बिहीबार अम्बा थोकमा प्रतिकिलो न्यूनतम ८० देखि अधिकतम ९० र औसत ८५ रुपैयाँमा […]",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2022/12/amba_guava1.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-11-27T05:21:08+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/11/2066172/mango-price-increases-by-rs-165-per-kilo",
-      "category": "business"
-    },
-    {
-      "title": "३३ सय रुपैयाँले बढ्यो सुनको भाउ, मूल्य कति ?",
-      "description": "काठमाडौं । नेपाली बजारमा शुक्रबार सुनको मूल्य बढेको छ । शुक्रबार सुनको मूल्य प्रतितोला २ लाख ४६ हजार १ सय रुपैयाँ कायम भएको नेपाल सुनचाँदी व्यवसायी महासंघले जनाएको छ । बिहीबार सुनको मूल्य प्रतितोला २ लाख ४२ हजार ८ सय रुपैयाँ थियो । बिहीबारको तुलनामा शुक्रबार सुनको मूल्य ३ हजार ३ सय रुपैयाँले बढेको हो […]",
-      "imageUrl": "",
-      "sourceLogo": "https://clickmandu.com/favicon.ico",
-      "sourceName": "क्लिकमाण्डु",
-      "publishedTime": "2026-11-27T05:18:22+00:00",
-      "articleUrl": "https://clickmandu.com/2026/11/508161.html",
-      "category": "business"
-    },
-    {
-      "title": "‘६५ प्रतिशत वाचा पूरा गरेँ, अधुरा योजना सक्न फेरि चुनाव लड्छु’",
-      "description": "विराटनगर । नेपालको ऐतिहासिक, औद्योगिक र राजनीतिक चेतनाको केन्द्र मानिने विराटनगर महानगरपालिकाको नेतृत्व सम्हालेको झन्डै पाँच वर्ष पूरा हुन लाग्दा नगर प्रमुख (मेयर) नागेश कोइरालाको कार्यकालको समीक्षा भइरहेको छ। २०७९ को स्थानीय तह निर्वाचनमा विजयी भएर महानगरको",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/nagesh-koirala_hqSFik5q8D.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-11-27T05:18:12+00:00",
-      "articleUrl": "https://www.ratopati.com/story/607902/i-have-fulfilled-65-percent-of-my-promises-i-will-contest-again-to-complete-the-unfinished-plans",
-      "category": "politics"
-    },
-    {
-      "title": "ट्रान्जिट गन्तव्य बन्दै इटहरी, होटल व्यवसायमा लगानी विस्तार",
-      "description": "सुनसरी, मङ्सिर ११ गते । पूर्वी पहाडी जिल्लाको आवागमन होस वा पूर्व–पश्चिम यात्रा, इटहरी धेरैका लागि विश्राम र बासको सहज गन्तव्य बन्दै गएको छ । यातायातको सहज पहुँच, बढ्दो व्यापारिक ग...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/393584/conversions/itahari-original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-11-27T05:16:54+00:00",
-      "articleUrl": "https://gorkhapatraonline.com/news/230555",
-      "category": "national"
-    },
-    {
-      "title": "युरोप रोजगारीमा आकर्षण, तर सरकारी नीतिले नै बढाउँदैछ जोखिम",
-      "description": "काठमाडौं । पछिल्लो समय युरोपेली मुलुक नेपाली श्रमिकको आकर्षक श्रम गन्तव्य बन्दै गएको छ । तर सरकारी अपरिपक्वताले युरोपमा संस्थागत रूपमा श्रमिक पठाउन सहज भने छैन । सीमित बाहेकका देशमा संस्थागत रूपमा श्रमिक जान नपाए पनि",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/europe_BAHayU5s7N.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-11-27T05:15:35+00:00",
-      "articleUrl": "https://www.ratopati.com/story/607901/europe-is-attractive-for-employment-but-government-policies-are-increasing-the-risk",
-      "category": "politics"
-    },
-    {
-      "title": "बागलुङको पर्यटकीय क्षेत्र ढोरपाटन उपत्यकामा पुग्यो राष्ट्रिय प्रसारण प्रणालीको विद्युत",
-      "description": "काठमाडौं । नेपाल विद्युत् प्राधिकरणले बागलुङ जिल्लाको पश्चिममा अवस्थित पर्यटकीय क्षेत्र ढोरपाटन उपत्यकामा राष्ट्रिय प्रसारण प्रणालीको विद्युत् सेवा विस्तार गरेको छ । प्राधिकरणले प्रसारण तथा वितरण संरचना निर्माण गरी ढोरपाटन उपत्यकासम्म राष्ट्रिय ग्रिडको विद्युत् पुर्‍याएको हो । कपिलवस्तुको मोतीपुरबाट अर्घाखाँचीको सन्धिखर्क, गुल्मीको तम्घास र पौंदीअमराई हुँदै ",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-11-27T05:13:05+00:00",
-      "articleUrl": "https://www.dainiknepal.com/2026/11/852467.html",
-      "category": "national"
-    },
-    {
-      "title": "दुई दिनमा ४७ सय रूपैयाँ बढ्यो सुनको भाउ, आज कतिमा हुँदैछ किनबेच?",
-      "description": "नेपाल सुनचाँदी व्यवसायी महासंघका अनुसार आज सुन प्रतितोला दुई लाख ४६ हजार एक सय रूपैयाँमा किनबेच भइरहेको छ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.setopati.com/favicon.ico",
-      "sourceName": "सेतोपाटी",
-      "publishedTime": "2026-11-27T05:11:30+00:00",
-      "articleUrl": "https://www.setopati.com/kinmel/jewellery/403490",
-      "category": "national"
-    },
-    {
-      "title": "शैलुङ जेभीसहित सात निर्माण व्यवसायी तथा आपूर्तिकर्ता कालोसूचीमा",
-      "description": "काठमाडौं । सार्वजनिक खरिद अनुगमन कार्यालयले सम्झौताबमोजिम काम नगर्ने तथा लापरबाही गर्ने सातवटा निर्माण व्यवसायी र आपूर्तिकर्ता कम्पनीहरूलाई कालोसूचीमा राखेको छ । कार्यालयको मंसिर १० गतेको निर्णयानुसार सार्वजनिक खरिद ऐन, २०६३ को दफा ६३ को उपदफा (१) बमोजिम ती कम्पनीहरूलाई १ वर्षदेखि २ वर्ष ६ महिनासम्मका लागि कालोसूचीमा राखिएको हो । यो प्रतिबन्ध सूचना प्रकाशित ",
-      "imageUrl": "",
-      "sourceLogo": "https://clickmandu.com/favicon.ico",
-      "sourceName": "क्लिकमाण्डु",
-      "publishedTime": "2026-11-27T05:11:16+00:00",
-      "articleUrl": "https://clickmandu.com/2026/11/508145.html",
-      "category": "business"
-    },
-    {
-      "title": "प्याराग्लाइडिङमा रमाउँदै पर्यटक",
-      "description": "गण्डकी । हिजोआज पर्यटकीय सहर पोखराको मौसम सफा छ । हिमाल, तालतलैया र हरिया डाँडापाखा नियाल्दै पोखराको आकाशमा प्याराग्लाइडिङ गर्न यतिबेला पर्यटक लालयित छन् । नेपाल हवाई खेलकुद संस्थाका अनुसार अहिले दैनिक दुई सयबढी स्वदेशी तथा विदेशी पर्यटकले प्याराग्लाइडिङ उडानको साहसिक अनुभव लिइरहेका छन् । दसैँ-तिहारको बिदाका बेला यो सङ्ख्या दैनिक चार सयसम्म पुगेको थियो […]",
-      "imageUrl": "",
-      "sourceLogo": "https://nepalnews.com/favicon.ico",
-      "sourceName": "नेपालन्युज",
-      "publishedTime": "2026-11-27T05:10:55+00:00",
-      "articleUrl": "https://nepalnews.com/2026/11/27/tourists-enjoying-paragliding/",
-      "category": "business"
-    },
-    {
-      "title": "दसौं राष्ट्रिय खेलकुद: पौडीमा पाँच नयाँ राष्ट्रिय कीर्तिमान",
-      "description": "सिराज खानबाँके, मङ्सिर ११ गते । दसौं राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत नेपालगन्जमा जारी २३औँ राष्ट्रिय पौडी च्याम्पियनसिपको तेस्रो दिन पनि पाँच नयाँ राष्ट्रिय कीर्तिमान कायम भएक...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/393620/conversions/padak-bijeta-kheladiharu-original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-11-27T05:08:56+00:00",
-      "articleUrl": "https://gorkhapatraonline.com/news/230578",
-      "category": "national"
-    },
-    {
-      "title": "सुनचाँदीको मूल्य बढ्यो, आज कतिमा हुँदैछ कारोबार ?",
-      "description": "काठमाडौं। नेपाली बजारमा आज (शुक्रबार) सुनचाँदीको मूल्य बढेको छ। नेपाल सुनचाँदी व्यवसायी महासंघका अनुसार आज सुनको मूल्य प्रतितोला ३ हजार ३०० रुपैयाँले बढेर २ लाख ४६ हजार १०० रुपैयाँ कायम भएको छ। यसअघि बिहीबार सुनको मूल्य प्रतितोला २ लाख ४२ हजार ८०० रुपैयाँमा कारोबार भएको थियो। त्यस्तै, आज चाँदीको मूल्य पनि बढेको छ। महासंघका अनुसार […]",
-      "imageUrl": "",
-      "sourceLogo": "https://nepalnews.com/favicon.ico",
-      "sourceName": "नेपालन्युज",
-      "publishedTime": "2026-11-27T05:06:45+00:00",
-      "articleUrl": "https://nepalnews.com/2026/11/27/the-price-of-gold-and-silver-has-increased-what-is-the-trading-price-today/",
-      "category": "business"
-    },
-    {
-      "title": "सुनको मूल्य प्रतितोला ३ हजार ३ सय रुपैयाँले बढ्यो",
-      "description": "काठमाडौँ । साताको कारोबारको छैठौ दिन शुक्रबार सुनको मूल्य बढेको छ । कारोबारको अघिल्लो दिनको तुलनामा आज सुनको मूल्य प्रतितोला ३ हजार ३ सय रुपैयाँले बढेको हो । कारोबारको अघिल्लो दिन प्रतितोला २ लाख ४२ हजार ८ सय रुपैयाँमा कारोबार भईरहेको छापावाला सुन, आज ३ हजार ३ सय रुपैयाँले बढेर २ लाख ४६ हजार १ Continue reading \"सुनको मूल्य प्रतितोला ३ हजार ३ सय रुपैयाँले बढ्",
-      "imageUrl": "https://media.arthasarokar.com/uploads/2025/07/gold.jpg",
-      "sourceLogo": "https://arthasarokar.com/favicon.ico",
-      "sourceName": "अर्थ सरोकार",
-      "publishedTime": "2026-11-27T05:05:08+00:00",
-      "articleUrl": "https://arthasarokar.com/2026/11/the-price-of-gold-rose-by-3300-rupees-per-tola.html",
-      "category": "business"
-    },
-    {
-      "title": "वीरगञ्जको क्यासिनोमा जुवा खेल्दै गरेका ९ नेपालीसहित १२ जना पक्राउ",
-      "description": "जनकपुरधाम । वीरगञ्जस्थित एक क्यासिनोमा नेपाली नागरिकलाई प्रवेश गराएर जुवा खेलाएको आरोपमा प्रहरीले १२ जनालाई पक्राउ गरेको छ । जिल्ला प्रहरी कार्यालय पर्साका अनुसार वीरगञ्ज महानगरपालिका–१० लोहारपट्टी चोकस्थित फर्च्युन सिटी गेमिङ क्लब प्रालि (क्यासिनो) मा नेपाली",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/large-group-arrest-jail_rtGCODXQ5L.jpg",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-11-27T05:05:05+00:00",
-      "articleUrl": "https://www.ratopati.com/story/607900/twelve-people-including-9-nepalis-arrested-for-gambling-at-birgunj-casino",
-      "category": "national"
-    },
-    {
-      "title": "फुटकर गतिविधि छाडेर राष्ट्रिय दायित्व निर्वाह गर्न डा. पराजुलीको जोड",
-      "description": "काठमाडौँ । नेपाली कांग्रेस केन्द्रीय कार्यसमितिको जारी बैठकमा केन्द्रीय सदस्य डा. शोभाकर पराजुलीले देश गम्भीर मोडमा पुगेको भन्दै पार्टीलाई फुटकर कार्यक्रममा मात्र सीमित नराखी राष्ट्रिय दायित्व निर्वाह हुने गरी प्रस्तुत हुनुपर्ने धारणा राखेका छन् । लोकतन्त्रको",
-      "imageUrl": "https://rpcdn.ratopati.com/archived-media/shovakar-parajuli.jpg",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-11-27T05:02:10+00:00",
-      "articleUrl": "https://www.ratopati.com/story/607899/dr-parajulis-emphasis-on-fulfilling-national-responsibilities-by-leaving-petty-activities-behind",
-      "category": "national"
-    },
-    {
-      "title": "वीरगञ्जको क्यासिनोमा नेपालीलाई जुवा खेलाउने र खेल्ने १२ जना पक्राउ",
-      "description": "जिल्ला प्रहरी कार्यालय पर्साका अनुसार बिहीबार राति उक्त क्यासिनोमा नेपालीहरूलाई प्रवेश गराई जुवा खेलाइरहेको सूचना प्राप्त भएपछि प्रहरी टोली खटिएको थियो । प्रहरी टोलीले जुवा खेल्ने र खेलाउने कार्यमा संलग्न व्यक्तिहरूलाई नियन्त्रणमा लिई जिल्ला प्रहरी कार्यालयमा ल्याएको र थप अनुसन्धान भइरहेको जनाएको छ ।",
-      "imageUrl": "",
-      "sourceLogo": "https://nepallive.com/favicon.ico",
-      "sourceName": "नेपाल लाइभ",
-      "publishedTime": "2026-11-27T04:59:40+00:00",
-      "articleUrl": "https://nepallive.com/story/353483",
-      "category": "national"
-    },
-    {
-      "title": "मेरो शीरमा थरीथरीका टोपी!",
-      "description": "मेरो जीवनमा पहिलो पटक र बाल्यकालमा खिचिएको श्याम-श्वेत फोटो मैसँग सुरक्षित छ। टोपी लगाएको सो फोटो म दश वर्षको हुँदाका बखतको हो। हाम्रा फुवाजु (फुपाजु) चोपनिधि सुवेदी त्यतिबेला नै क्यामेरा साथमा लिएर रोल्पा-दाङ यात्रा गर्नुहुन्थ्यो।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.setopati.com/favicon.ico",
-      "sourceName": "सेतोपाटी",
-      "publishedTime": "2026-11-27T04:58:55+00:00",
-      "articleUrl": "https://www.setopati.com/blog/403470",
-      "category": "national"
-    },
-    {
-      "title": "एकानब्बे वर्षमा नागरिकता",
-      "description": "बैतडी, मङ्सिर ११ गते । बैतडीको पाटन नगरपालिका–३, गुजरकी ९१ वर्षीया धिङडी भट्टले जीवनको उत्तरार्धमा नेपाली नागरिकताको प्रमाणपत्र प्राप्त गर्नुभएको छ । शारीरिक अशक्तताका कारण जिल्ला...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/393616/conversions/Citizenship-original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-11-27T04:58:25+00:00",
-      "articleUrl": "https://gorkhapatraonline.com/news/230575",
-      "category": "national"
-    },
-    {
-      "title": "सुकुम्बासी होल्डिङ सेन्टरको समन्वय र सहजीकरणका लागि कांग्रेसले बनायो समिति",
-      "description": "नेपाली कांग्रेसले वैकल्पिक आवासको व्यवस्था नगरी होल्डिङ सेन्टरमा राखिएका सुकुम्बासी परिवारलाई हटाउने सरकारको निर्णयप्रति आपत्ति जनाएको छ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.setopati.com/favicon.ico",
-      "sourceName": "सेतोपाटी",
-      "publishedTime": "2026-11-27T04:58:00+00:00",
-      "articleUrl": "https://www.setopati.com/politics/403493",
-      "category": "politics"
-    },
-    {
-      "title": "क्रुस्पुले र जयवर्द्धनेको शतकमा भारत ‘ए’ लाई हराउँदै श्रीलंका ‘ए’ फाइनलमा",
-      "description": "दोहा । ओपनरद्वय लासिथ क्रुस्पुले र सिनेथ जयवर्द्धनेको शतकको मद्दतमा श्रीलंका ‘ए’ ले भारत ‘ए’ लाई आठ विकेटले पराजित गर्दै एसिया कप राइजिङ स्टार्सको फाइनलमा स्थान बनाएको छ । बिहीबार भएको खेलमा अन्तर्राष्ट्रिय क्रिकेटको अनुभव भएका",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/sri-lankaa-vs-india-a-asiacuprisingstars-20261126-1280x720_kxDd57zGTm.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-11-27T04:57:33+00:00",
-      "articleUrl": "https://www.ratopati.com/story/607898/sri-lanka-a-enters-final-after-defeating-india-a-on-centuries-from-kruspule-and-jayawardene",
-      "category": "national"
-    },
-    {
-      "title": "रासायनिक हतियारमुक्त विश्व निर्माणमा नेपालको जोड",
-      "description": "काठमाडौँ। नेपालले रासायनिक हतियारमुक्त विश्व निर्माण गर्ने र रासायनिक हतियार निषेध महासन्धिका उद्देश्य तथा सिद्धान्त कार्यान्वयन गर्ने प्रतिबद्धता दोहोर्‍याएको छ । नेदरल्यान्ड्सको हेगमा जारी रासायनिक हतियार निषेध संगठन (ओपीसीडब्ल्यू) को सदस्य राष्ट्रहरूको सम्मेलनको ३१औँ अधिवेशनमा बेनेलक्स मुलुकका लागि नेपाली राजदूत तथा ओपीसीडब्ल्यूका लागि नेपालका स्थायी प्रत",
-      "imageUrl": "",
-      "sourceLogo": "https://nepalnews.com/favicon.ico",
-      "sourceName": "नेपालन्युज",
-      "publishedTime": "2026-11-27T04:57:00+00:00",
-      "articleUrl": "https://nepalnews.com/2026/11/27/nepals-focus-on-building-a-world-free-of-chemical-weapons/",
-      "category": "business"
-    },
-    {
-      "title": "हिटलरको अधुरो इच्छा",
-      "description": "हिटलरले लाखौँ यहुदीलाई ग्यास च्याम्बरमा राखेर मारेका थिए । उनी युरोपबाट सम्पूर्ण यहुदीलाई खतम गर्न चाहन्थे । उनका तीन उद्देश्य थिए । पहिलो, जातीय सर्वोच्चता, दोस्रो, सीमा विस्तार र...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/393617/conversions/444-original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-11-27T04:56:29+00:00",
-      "articleUrl": "https://gorkhapatraonline.com/news/230574",
-      "category": "national"
-    },
-    {
-      "title": "कस्तो रह्यो पछिल्लो वर्षको उत्पादन स्थिति?",
-      "description": "नेपाल राष्ट्र बैंकको आर्थिक गतिविधि अध्ययन वार्षिक प्रतिवेदन २०८२/८३ अनुसार कुल गार्हस्थ्य उत्पादनमा उद्योग, विद्युत्, ग्यास, पानी तथा निर्माण क्षेत्रको योगदान १३.७३ प्रतिशत पुगेको छ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.setopati.com/favicon.ico",
-      "sourceName": "सेतोपाटी",
-      "publishedTime": "2026-11-27T04:56:15+00:00",
-      "articleUrl": "https://www.setopati.com/kinmel/economy/403492",
-      "category": "national"
     }
   ]
 }
