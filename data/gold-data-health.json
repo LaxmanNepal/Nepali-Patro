@@ -1,13 +1,13 @@
 {
   "schema": "gold-data-health/v1",
-  "generatedAt": "2026-11-30T00:45:21.959913+05:45",
-  "recordCount": 64,
-  "uniqueDates": 64,
+  "generatedAt": "2026-12-01T05:16:41.201747+05:45",
+  "recordCount": 65,
+  "uniqueDates": 65,
   "dateRange": {
     "start": "2026-08-21",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
-  "coveragePercent": 62.75,
+  "coveragePercent": 63.11,
   "missingCalendarDates": [
     "2026-08-22",
     "2026-08-23",
