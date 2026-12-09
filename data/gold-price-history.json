@@ -2,8 +2,8 @@
   "schema": "gold-price-history/v1",
   "source": "Nepal Gold and Silver Dealers Association (NEGOSIDA)",
   "sourceUrl": "https://negosida.org/",
-  "generatedAt": "2026-12-09T05:18:08.106194+05:45",
-  "recordCount": 69,
+  "generatedAt": "2026-12-10T05:01:58.894283+05:45",
+  "recordCount": 70,
   "fields": [
     "fine_gold_tola",
     "gold_22k_tola",
@@ -1444,6 +1444,27 @@
     {
       "date_ad": "2026-12-09",
       "date_bs": "मंसिर २३, २०८३",
+      "prices": {
+        "fine_gold_tola": 254600.0,
+        "gold_22k_tola": 233215.0,
+        "silver_tola": 3335.0,
+        "fine_gold_10g": 218280.0,
+        "gold_22k_10g": 199945.0,
+        "silver_10g": 2859.5
+      },
+      "availability": {
+        "fine_gold_tola": true,
+        "gold_22k_tola": true,
+        "silver_tola": true,
+        "fine_gold_10g": true,
+        "gold_22k_10g": true,
+        "silver_10g": true
+      },
+      "source": "NEGOSIDA"
+    },
+    {
+      "date_ad": "2026-12-10",
+      "date_bs": "मंसिर २४, २०८३",
       "prices": {
         "fine_gold_tola": 254600.0,
         "gold_22k_tola": 233215.0,
