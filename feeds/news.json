@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T23:10:47.687602+00:00",
-  "lastSuccessfulUpdate": "2026-12-16T23:10:47.687602+00:00",
-  "newestPublishedTime": "2026-12-16T19:51:03+00:00",
+  "updatedAt": "2026-12-17T03:13:18.087917+00:00",
+  "lastSuccessfulUpdate": "2026-12-17T03:13:18.087917+00:00",
+  "newestPublishedTime": "2026-12-17T03:10:46+00:00",
   "status": "fresh",
   "source": "feeds/feeds.js",
   "feedCount": 34,
@@ -10,7 +10,7 @@
   "failedFeedDetails": [
     {
       "url": "https://rajdhanidaily.com/feed",
-      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "url": "https://www.lokaantar.com/feed",
@@ -26,6 +26,976 @@
     }
   ],
   "items": [
+    {
+      "title": "अनलाइन न्युज पोर्टलका लागि गोरखापत्र संस्थानले खोल्यो आवेदन",
+      "description": "काठमाडौँ । गोरखापत्र संस्थानले आफ्नो अनलाइन न्युज पोर्टलका लागि जनशक्ति माग गरेको छ। संस्थानले बिहीबार सूचना प्रकाशन गर्दै डिजिटल सामग्री उत्पादन, सम्पादन तथा प्रस्तुतीकरणसम्बन्धी काम गर्न योग्य उम्मेदवारबाट दरखास्त आह्वान गरेको हो। सूचना प्रकाशित भएको मितिले",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/gorkhapatra-photo_bZlyTekCQX.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T03:10:46+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612272/gorkhapatra-institute-opens-applications-for-online-news-portal",
+      "category": "national"
+    },
+    {
+      "title": "जनकपुरधाममा धमाधम विद्युत् तार भूमिगत गरिँदै",
+      "description": "धनुषा, २ पुसः मधेस प्रदेशको राजधानी जनकपुरधामको सहरी सौन्दर्य प्रवद्र्धन गर्ने उद्देश्यका साथ विद्युत् प्रसारण लाइन भूमिगत गर्ने कामलाई तीव्र गतिमा अघि बढाइएको छ । नेपाल विद्युत् प्राधिकरणले एसियाली विकास बैंक र नर्वे सरकारको सहयोगमा सञ्चालन",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/tar_apyoBwTzhN.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T03:06:40+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612271/electricity-wires-are-being-buried-underground-in-janakpurdham",
+      "category": "national"
+    },
+    {
+      "title": "‘१५औँ नेपाल अफ्रिका अन्तर्राष्ट्रिय चलचित्र महोत्सव २०२७’ मा नेपालसहित विश्वका ३३ देशका चलचित्र",
+      "description": "काठमाडौँ । कलेज अफ जर्नालिज्म एन्ड मास कम्युनिकेसन र विलक्षण क्रियसन प्रा.लि.को आयोजना तथा चलचित्र विकास बोर्डको सहकार्यमा हुन लागेको ‘१५औँ नेपाल अफ्रिका अन्तर्राष्ट्रिय चलचित्र महोत्सव २०२७’ मा नेपालसहित विश्वका ३३ देशका चलचित्र चयन भएका",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/film-f_6l5klbyX6m.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T03:03:59+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612270/films-from-33-countries-around-the-world-including-nepal-will-be-screened-at-the-15th-nepal-africa-international-film-festival-2027",
+      "category": "national"
+    },
+    {
+      "title": "डिजिटल कर्जा प्रवाहलाई प्रवर्द्धन गर्न सिद्धार्थ बैंकले ल्यायो ‘सिद्धार्थ स्मार्ट बिज कर्जा’",
+      "description": "काठमाडौं । सिद्धार्थ बैंक लिमिटेडले व्यवसायीहरुलाई वित्तिय सुविधा सहज रुपमा उपलब्ध गराउने उद्देश्यले ‘सिद्धार्थ स्मार्ट बिज कर्जा’ सञ्चालनमा ल्याएको छ । बैंकमा व्यावसायिक खाता सञ्चालन गरिरहेका तथा आईएमएसको ईआरपी प्लेटफर्म प्रयोग गरिरहेका योग्य ग्राहकहरूले शाखामा भौतिक रूपमा उपस्थित नभईकनै तुरुन्तै कर्जा आवेदन, स्वीकृति र रकम प्राप्त गर्न सक्नेछन् । बैंकका अन",
+      "imageUrl": "",
+      "sourceLogo": "https://dainiknepal.com/favicon.ico",
+      "sourceName": "दैनिक नेपाल",
+      "publishedTime": "2026-12-17T03:03:40+00:00",
+      "articleUrl": "https://www.dainiknepal.com/details/siddhartha-bank-introduces-siddhartha-smart-biz-loan-to-promote-digital-credit-disbursement",
+      "category": "national"
+    },
+    {
+      "title": "सिरियामा इजरायली गोलाबारी : ४ नेपाली सैनिकको मृत्यु, १२ घाइते",
+      "description": "काठमाडौं । सिरियाको गोलान हाइट्सस्थित संयुक्त राष्ट्रसंघीय शान्ति मिसनको शिविरमा इजरायली सेनाले गरेको गोलाबारीमा चार नेपाली शान्ति सैनिकको मृत्यु भएको छ भने अन्य १२ जना घाइते भएका छन्। संयुक्त राष्ट्रसंघीय शान्ति मिसनमा खटिएका नेपाली सैनिकमाथि भएको यस घटनालाई इजरायलले गल्तीवश भएको आक्रमण भन्दै स्वीकार गरेको छ। संयुक्त राष्ट्रसंघका एक अधिकारीले बुधबार माउन्ट ",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-12-17T03:02:25+00:00",
+      "articleUrl": "https://nepalnews.com/2026/12/17/israeli-shelling-in-syria-4-nepali-soldiers-killed-12-injured/",
+      "category": "business"
+    },
+    {
+      "title": "सिरियामा नेपाली शान्ति सैनिकमाथिको आक्रमण निन्दनीय, दोषीलाई जवाफदेही बनाउनुपर्छ : रवि लामिछाने",
+      "description": "२ पुस, काठमाडौं । सिरियामा संयुक्त राष्ट्रसंघीय शान्ति मिसन (यूएनडीओएफ) अन्तर्गत कार्यरत नेपाली शान्ति सैनिकहरूमाथि भएको आक्रमणको रास्वपा सभापति रवि लामिछानेले भर्त्सना गरेका छन् । बिहीबार सामाजिक सञ्जालमार्फत धारणा सार्वजनिक गर्दै सभापति लामिछानेले घटनाप्रति गहिरो दुःख व्यक्त गरेका हुन् । अन्तर्राष्ट्रिय शान्ति र सुरक्षाका लागि समर्पित नेपाली शान्ति सैनिकमा",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/08/Rabi-Lamichhane-2.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T03:01:38+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078855/attack-on-nepali-peacekeepers-in-syria-is-condemnable-perpetrators-must-be-held-accountable-ravi-lamichhane",
+      "category": "national"
+    },
+    {
+      "title": "खाद्य व्यवस्थाले धान खरिद नगर्दा किसान अन्योलमा",
+      "description": "खाद्य व्यवस्था तथा व्यापार कम्पनी लिमिटेडले यो वर्ष बाँकेमा धान खरिद गर्न ढिलाइ गर्दा किसान अन्योलमा परेका छन्।",
+      "imageUrl": "",
+      "sourceLogo": "https://www.setopati.com/favicon.ico",
+      "sourceName": "सेतोपाटी",
+      "publishedTime": "2026-12-17T03:00:19+00:00",
+      "articleUrl": "https://www.setopati.com/social/405015",
+      "category": "national"
+    },
+    {
+      "title": "त्रिवेणी नगरपालिकामा सूचना प्रविधि अधिकृत माग",
+      "description": "बाजुरा । बाजुराको त्रिवेणी नगरपालिकाले सूचना प्रविधि अधिकृत पदका लागि दरखास्त आह्वान गरेको छ। नगर कार्यपालिकाको कार्यालयले बिहीबार सूचना प्रकाशन गर्दै प्रतिस्पर्धात्मक प्रणालीमार्फत एक जना उम्मेदवार छनोट गरी नियुक्त गरिने जानकारी दिएको हो। इच्छुक तथा योग्य",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/tribeni_BT1eRJfWJx.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T02:59:31+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612269/information-technology-officer-wanted-in-triveni-municipality",
+      "category": "national"
+    },
+    {
+      "title": "नेपाली शान्ति सैनिकमाथि आक्रमणको भारतद्वारा निन्दा",
+      "description": "२ पुस, काठमाडौं । दक्षिणी सिरियामा संयुक्त राष्ट्रसंघको शान्ति मिसनअन्तर्गत खटिएका नेपाली शान्ति सैनिकमाथि भएको आक्रमणको भारतले कडा निन्दा गरेको छ । भारतको विदेश मन्त्रालयले विज्ञप्ति जारी गरी आक्रमणको निन्दा गरेको हो । सिरियाको दक्षिणी क्षेत्रमा पर्ने गोलान हाइट्सस्थित संयुक्त राष्ट्रसंघीय शान्ति मिसनको शिविरमा इजरायली सेनाले गरेको गोलाबारीमा चार नेपाली शान",
+      "imageUrl": "",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T02:58:13+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078853/india-strongly-condemns-attack-on-nepali-peacekeepers",
+      "category": "national"
+    },
+    {
+      "title": "चाँदीको गैरकानुनी कारोबार गर्ने हिमालयन बुलियन कम्पनीविरुद्ध ठगी मुद्दा, चाँदी र पैसा दुवै नदिएको आरोप !",
+      "description": "काठमाडौँ । चाँदीको गैरकानुनी कारोबार गरिरहेको हिमालयन बुलियन कम्पनीविरुद्ध अदालतमा ठगी मुद्दा दायर भएको छ । हिमालयन बुलियन कम्पनीसँगको कारोबारमा ठगिएको भन्दै कम्पनीका ग्राहक कौशल फुयालले उपभोक्ता अदालतमा मुद्दा दायर गरेका हुन् । फुयालले कम्पनीविरुद्ध करिब ४ महिनाअघि मुद्दा दायर गरेका थिए । फुयालका अनुसार उनले हिमालयन बुलियन कम्पनीसँग १ करोड भन्दा धेरैको चाँद",
+      "imageUrl": "https://media.arthasarokar.com/uploads/2026/12/Himalayan-Bullion.jpg",
+      "sourceLogo": "https://arthasarokar.com/favicon.ico",
+      "sourceName": "अर्थ सरोकार",
+      "publishedTime": "2026-12-17T02:54:21+00:00",
+      "articleUrl": "https://arthasarokar.com/2026/12/fraud-case-against-himalayan-bullion-company-involved-in-illegal-silver-trade-accused-of-not-providing-both-silver-and-money.html",
+      "category": "business"
+    },
+    {
+      "title": "के ट्रम्प क्यूबामाथि आक्रमण गर्नेवाला छन्?",
+      "description": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्पले क्यूबाको शासनसत्ता ढल्ने समय 'चाँडै आइरहेको\" घोषणा गरेका बेला बीबीसी न्यूज विश्व सेवासँग कुरा गर्दै विज्ञहरूले आगामी तीन साता हबानाका लागि 'विशेष रूपमा खतरनाक' हुन सक्ने बताएका छन्।",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f09/live/be81c890-f898-11f1-bf9a-b5a2f62eb40e.jpg",
+      "sourceLogo": "http://feeds.bbci.co.uk/favicon.ico",
+      "sourceName": "feeds.bbci.co.uk",
+      "publishedTime": "2026-12-17T02:53:46+00:00",
+      "articleUrl": "https://www.bbc.com/nepali/articles/crx2031x3zplo?at_medium=RSS&at_campaign=rss",
+      "category": "national"
+    },
+    {
+      "title": "विद्युत् लाइनमुनि घर बनाउँदै हुनुहुन्छ ? प्राधिकरणले तोक्यो सुरक्षित दूरी र मार्गाधिकार",
+      "description": "काठमाडौँ । नेपाल विद्युत् प्राधिकरणले सम्भावित दुर्घटनाबाट जनधनको क्षति न्यूनीकरण गर्न तथा विद्युत् संरचनाको सुरक्षित सञ्चालनका लागि प्रसारण र वितरण लाइनको मार्गाधिकार ‘राइट अफ वे’ र सुरक्षित दूरी पालना गरेर मात्र संरचना निर्माण गर्न आग्रह",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/bijuli_imuKEiQbxj.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T02:53:07+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612268/are-you-building-a-house-under-a-power-line-nea-sets-safe-distance-and-right-of-way",
+      "category": "national"
+    },
+    {
+      "title": "नेपाली शान्ति सैनिकको मृत्युमा सिरिया र टर्कीद्वारा निन्दा, नेपालले माग्यो जबाफदेहिता",
+      "description": "सिरिया । दक्षिणी सिरियामा संयुक्त राष्ट्रसंघीय शान्ति सैनिकको शिविरमा इजरायली सेनाले गरेको तोप आक्रमणमा चार नेपाली शान्ति सैनिकको मृत्यु भएको छ । घटनामा अन्य १२ जना घाइते भएका छन् । घाइतेमध्ये केहीको अवस्था गम्भीर रहेको",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/afp__20261216__e2pt37q__v2__highres__israelsyriaconflictunnepal-1-1797441854_BAbFBcjNlZ.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T02:49:13+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612267/syria-and-turkey-condemn-death-of-nepali-peacekeeper-nepal-demands-accountability",
+      "category": "national"
+    },
+    {
+      "title": "लिभरपुल र क्रिस्टल प्यालेस लिग कपको सेमिफाइनलमा",
+      "description": "",
+      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/IMG_5994-1797475758.jpeg",
+      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
+      "sourceName": "हाम्रो खेलकुद",
+      "publishedTime": "2026-12-17T02:49:00+00:00",
+      "articleUrl": "https://www.hamrokhelkud.com/detail/175813",
+      "category": "sports"
+    },
+    {
+      "title": "बेथिति रोक्न प्रविधि प्रयोग",
+      "description": "नेपालमा तीन तहका सरकार जनसेवामा केन्द्रित छन् । सरकारले राम्रा काम गरे आमनागरिकले राहत पाउँछन् । सरकारलाई सफल बनाउने मुख्य हात निजामती प्रशासनको हुन्छ । निजामती प्रशासनलाई स्थायी स...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/396785/conversions/sampadakiya-nnew-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-17T02:48:17+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/232955",
+      "category": "national"
+    },
+    {
+      "title": "आज पाँच संसदीय समितिको बैठक बस्दै, यस्तो छ कार्यसूची",
+      "description": "काठमाडौं । संघीय संसद्का विभिन्न संसदीय समितिका पाँचवटा बैठक आज बस्दैछ । बिहीबार अन्तर्राष्ट्रिय सम्बन्ध र पर्यटन समिति, कानुन, न्याय तथा मानव अधिकार समिति, कृषि तथा प्राकृतिक स्रोत समिति, संघीयता सबलीकरण तथा राष्ट्रिय सरोकार समिति र भोटेकोशी एवम् कालीगण्डकी करिडोर विपद्सम्बन्धी अध्ययन तथा अनुगमन संसदीय विशेष समितिको बैठक बस्न लागेको हो । प्रतिनिधि सभाअन्तर्",
+      "imageUrl": "",
+      "sourceLogo": "https://dainiknepal.com/favicon.ico",
+      "sourceName": "दैनिक नेपाल",
+      "publishedTime": "2026-12-17T02:48:07+00:00",
+      "articleUrl": "https://www.dainiknepal.com/details/five-parliamentary-committees-are-meeting-today",
+      "category": "politics"
+    },
+    {
+      "title": "संसदीय समितिका पाँच बैठक बस्दै",
+      "description": "",
+      "imageUrl": "",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-12-17T02:47:23+00:00",
+      "articleUrl": "https://nepallive.com/story/354409",
+      "category": "politics"
+    },
+    {
+      "title": "कालीमाटी बजारमा तरकारी र फलफूलको थोक मूल्य सार्वजनिक",
+      "description": "काठमाडौं। कालीमाटी फलफूल तथा तरकारी बजार विकास समितिले आजका लागि कृषि उपजको थोक मूल्य सार्वजनिक गरेको छ। समितिले जारी गरेको सूचीअनुसार विभिन्न तरकारी र फलफूलको मूल्य निर्धारण गरिएको हो। मूल्यसूचीअनुसार भारतीय ठूलो गोलभेँडाको थोक मूल्य प्रतिकिलो रु ७०, स्थानीय सानो गोलभेँडाको रु २५ र टनेलको गोलभेँडाको रु ५२ कायम गरिएको छ। त्यसैगरी, रातो आलुको मूल्य […]",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-12-17T02:47:20+00:00",
+      "articleUrl": "https://nepalnews.com/2026/12/17/wholesale-prices-of-vegetables-and-fruits-made-public-at-kalimati-market/",
+      "category": "business"
+    },
+    {
+      "title": "नेपालमा समाजवादी लोकतन्त्रका चार स्तम्भ",
+      "description": "जनताले प्रतिनिधि छान्ने मात्र होइन, शासनको दिशा र परिणाममा निरन्तर प्रभाव पार्न सक्ने व्यवस्था नै यसको मूल आधार हो। लोकतन्त्रलाई राजनीतिक अधिकारबाट उत्पादन, स्वामित्व, सार्वजनिक सेवा र सामाजिक सम्बन्धसम्म विस्तार गर्ने यही प्रक्रिया समाजवादी लोकतन्त्रको कार्यदिशा हो।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Janardan-Shama-banner.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T02:46:18+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078814/four-pillars-of-socialist-democracy-in-nepal",
+      "category": "national"
+    },
+    {
+      "title": "डोटीको सामुदायिक वनबाट हतियारसहित तीन जना पक्राउ",
+      "description": "२ पुस, डोटी । डोटीको सामुदायिक वनबाट हतियारसहित तीन जना पक्राउ परेका छन् । पक्राउ पर्नेमा दिपायल सिलगढी नगरपालिका–७ रातोलीका ३७ वर्षीय जगत सिंह बिष्ट, ४९ वर्षीय लक्ष्मण सिंह बिष्ट र पूर्वीचौकी गाउँपालिका–५ चैकोटका ४५ वर्षीय केशव सिंह कठायत रहेका जिल्ला प्रहरी कार्यालयका प्रवक्ता प्रहरी नायब उपरीक्षक(डीएसपी) रणबहादुर चन्दले जानकारी दिए । उनका अनुसार दिपायल […",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/banduk.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T02:45:19+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078845/three-arrested-with-weapons-from-dotis-community-forest",
+      "category": "national"
+    },
+    {
+      "title": "विगतको समीक्षा, आगतको आँकलन",
+      "description": "ईसवीय संवत् अनुसारको कार्यतालिका पछ्याउनेहरूका लागि चालू वर्ष २०२६ सकिन दुई साता जति बाँकी छ । त्यसैले अचेल कतिपय पश्चिमा पर्यवेक्षकहरू बितेको वर्षको समीक्षा गर्न र आउँदो वर्ष सन्...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/396784/conversions/556-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-17T02:44:14+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/232954",
+      "category": "national"
+    },
+    {
+      "title": "मालीमा अपहरणमा परेका १८ चिनियाँ नागरिकलाई सेनाद्वारा उद्धार",
+      "description": "माली । पश्चिम अफ्रिकी मुलुक मालीमा खानी क्षेत्रबाट अपहरणमा परेका १८ चिनियाँ नागरिकलाई त्यहाँको सेनाले उद्धार गरेको छ। सशस्त्र समूहले गत शुक्रबार खानी क्षेत्रमा कार्यरत चिनियाँ नागरिकलाई अपहरण गरेको दुई दिनपछि विशेष सैन्य कारबाहीमार्फत उद्धार",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/ap_6b23081788b97-1797457943_TgJtiQCOBL.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T02:43:21+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612266/army-rescues-18-chinese-nationals-kidnapped-in-mali",
+      "category": "national"
+    },
+    {
+      "title": "संसदीय समितिका पाँच बैठक बिहीबार बस्दै, विभिन्न विधेयकमाथि छलफल हुने",
+      "description": "",
+      "imageUrl": "https://nepalsamaya.com/uploads/posts/photo-5_dfc170e0-1797475398.jpg",
+      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
+      "sourceName": "नेपाल समय",
+      "publishedTime": "2026-12-17T02:43:00+00:00",
+      "articleUrl": "https://nepalsamaya.com/detail/148577",
+      "category": "politics"
+    },
+    {
+      "title": "गोदावरी हस्पिटलमा भित्रियो नयाँ प्रविधि",
+      "description": "उर्लाबारी। उर्लाबारी ५ स्थित गोदावरी हस्पिटलले एकपछि अर्को प्रविधि भित्र्याउँदै आएको छ । यसैक्रममा हस्पिटलले अत्याधुनिक ‘डायोड लेजर’ प्रविधि सञ्चालनमा ल्याएको छ । हस्पिटलले कम दुखाइ र कम रक्तस्रावमै शल्यक्रिया सम्भव बनाउने यो प्रविधि भित्र्याएसँगै यस क्षेत्रका बिरामीलाई ठूलो राहत मिलेको छ । यस प्रविधिको प्रयोगबाट मलद्वारसम्बन्धी जटिल रोगहरु (पाइल्स, फिसर र फ",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-12-17T02:41:15+00:00",
+      "articleUrl": "https://nepalnews.com/2026/12/17/new-technology-introduced-at-godavari-hospital/",
+      "category": "business"
+    },
+    {
+      "title": "नेपाल अफ्रिका चलचित्र महोत्सवमा ३३ देशका फिल्म छनोट",
+      "description": "",
+      "imageUrl": "",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-12-17T02:40:16+00:00",
+      "articleUrl": "https://nepallive.com/story/354408",
+      "category": "national"
+    },
+    {
+      "title": "बालबालिकाको डेटा दुरूपयोग गरेकोमा गुगलले तिर्ने भयो एक अर्ब डलर",
+      "description": "अभिभावकले पनि गुगलको 'फ्यामिली लिंक' एपमार्फत आफ्ना बालबालिकाका खातामा यस्ता सुविधा नियन्त्रण गर्न सक्नेछन्।",
+      "imageUrl": "",
+      "sourceLogo": "https://www.setopati.com/favicon.ico",
+      "sourceName": "सेतोपाटी",
+      "publishedTime": "2026-12-17T02:40:07+00:00",
+      "articleUrl": "https://www.setopati.com/social/405014",
+      "category": "national"
+    },
+    {
+      "title": "पेसाले साइकल मिस्त्रीको काम गर्ने क्षेत्री विद्यावारिधि गर्ने सपना बुन्दै",
+      "description": "धनगढी । धेरै पढेपछि ठुलै काम गर्नुपर्छ भन्ने हाम्रो सामाजिक मान्यता छ । पढेलेखेको मान्छेले सामान्य काम गर्दा इज्जत जान्छ कि, समाजले केही भन्छ कि भन्ने चिन्ता धेरैमा हुन्छ । शैक्षिक योग्यताअनुसारको जागिर खोज्दाखोज्दै वर्षौं",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/1-img20261211134231_TxUXAeLhS6.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T02:37:03+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612264/a-young-man-who-works-as-a-bicycle-mechanic-by-profession-is-dreaming-of-pursuing-a-doctorate",
+      "category": "national"
+    },
+    {
+      "title": "आत्मनिर्भर अर्थतन्त्रबाटै समृद्धि",
+      "description": "नेपालको विकास बहसमा वैदेशिक सहायता र बाह्य लगानीलाई लामो समयदेखि महत्वपूर्ण स्थान दिइँदै आएको छ । विदेशी अनुदान, ऋण र सहयोगबाट राष्ट्रिय अर्थतन्त्र सबल बन्ने अपेक्षा गरिन्छ तर विका...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/396786/conversions/tom-nath-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-17T02:32:47+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/232953",
+      "category": "national"
+    },
+    {
+      "title": "ठगी तथा आपराधिक विश्वासघात कसुरमा कांग्रेसका सहमहामन्त्री रामहरि खतिवडा पक्राउ",
+      "description": "",
+      "imageUrl": "https://nepalsamaya.com/uploads/posts/ramhari_k_nc8qsI3BN0-1756221937.jpg",
+      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
+      "sourceName": "नेपाल समय",
+      "publishedTime": "2026-12-17T02:32:34+00:00",
+      "articleUrl": "https://nepalsamaya.com/detail/148576",
+      "category": "politics"
+    },
+    {
+      "title": "संसद्‍मा महिलालाई आरक्षण दिनमा छिमेकीभन्दा ढिला किन भयो भारत ?",
+      "description": "भारतले अपनाएको मोडेलमा भने महिलाहरूले प्रत्यक्ष निर्वाचनमार्फत आरक्षित निर्वाचन क्षेत्रबाट निर्वाचित हुने अवसर पाउँछन्। यसले महिलाको प्रतिनिधित्व समानुपातिक प्रणालीमा मात्र निर्भर हुने छैन।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Indian-parliament.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T02:31:25+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078833/why-was-india-slower-than-its-neighbors-in-granting-reservation-to-women-in-parliament",
+      "category": "politics"
+    },
+    {
+      "title": "यस्तो छ आज तरकारी र फलफूलको थोक मूल्य",
+      "description": "",
+      "imageUrl": "",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-12-17T02:31:13+00:00",
+      "articleUrl": "https://nepallive.com/story/354407",
+      "category": "national"
+    },
+    {
+      "title": "कालीमाटी बजारमा यस्तो छ तरकारीको बजारभाउ",
+      "description": "काठमाडौं । कालीमाटी बजारमा तरकारी र फलफूलको मूल्यमा ठूलो अन्तर देखिएको छ। सिताके च्याउ प्रतिकिलो १ हजार रुपैयाँ र पार्सले २ हजार रुपैयाँ पुगेको छ। अर्कोतर्फ इस्कुस प्रतिकिलो २५ रुपैयाँ र स्थानीय सानो गोलभेँडा २५ रुपैयाँमै उपलब्ध छ। कालीमाटी फलफूल तथा तरकारी बजार विकास समितिले आजका लागि कृषिउपजको थोक मूल्य सार्वजनिक गरेको हो। मूल्यसूचीअनुसार सामान्य […]",
+      "imageUrl": "",
+      "sourceLogo": "https://clickmandu.com/favicon.ico",
+      "sourceName": "क्लिकमाण्डु",
+      "publishedTime": "2026-12-17T02:28:23+00:00",
+      "articleUrl": "https://clickmandu.com/2026/12/512937.html",
+      "category": "business"
+    },
+    {
+      "title": "युवा खेलाडीको दमदार प्रदर्शनमा लिभरपुल सेमिफाइनलमा",
+      "description": "लिभरपुलले युवा खेलाडीहरूलाई मैदानमा उतार्दै उत्कृष्ट प्रदर्शन गरेको छ। भिक्टर मुनोजले दुई गोल गरेपछि लिभरपुलले बोर्नमाउथलाई हराउँदै काराबाओ कप (इङ्लिस लिग कप) को सेमिफाइनलमा स्थान बनाएको छ।",
+      "imageUrl": "",
+      "sourceLogo": "https://www.setopati.com/favicon.ico",
+      "sourceName": "सेतोपाटी",
+      "publishedTime": "2026-12-17T02:27:00+00:00",
+      "articleUrl": "https://www.setopati.com/sports/football/405013",
+      "category": "national"
+    },
+    {
+      "title": "'एउटा दूध डेरी चलाएर त साँझबिहान दालभात खान पनि पुग्दैन'",
+      "description": "आन्दोलन भएको १५ महिना बितिसकेको छ, तर अहिलेसम्म त्यसको औचित्य पुष्टि हुन सकेको छैन। एउटालाई सरकारबाट हटाएर अर्कोलाई बसाल्नकै लागि मात्र युवाहरूले पक्कै पनि त्यसरी आन्दोलन गरेका थिएनन्।",
+      "imageUrl": "",
+      "sourceLogo": "https://www.setopati.com/favicon.ico",
+      "sourceName": "सेतोपाटी",
+      "publishedTime": "2026-12-17T02:26:30+00:00",
+      "articleUrl": "https://www.setopati.com/special-stories/we-people/405004",
+      "category": "national"
+    },
+    {
+      "title": "कक्षा १२ काे परीक्षाका लागि आवेदन फाराम खुल्यो",
+      "description": "काठमाडौँ । राष्ट्रिय परीक्षा बोर्ड, परीक्षा नियन्त्रण कार्यालयले २०८४ सालमा सञ्चालन हुने कक्षा १२ को वार्षिक परीक्षाका लागि आवेदन फाराम खुला गरेको छ। बोर्डले शैक्षिक सत्र २०८३/०८४ को परीक्षासम्बन्धी वार्षिक कार्यतालिका अनुसार नियमित तथा आंशिक परीक्षार्थीहरूका",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/rastriya-pariksha-board_buvqxznjxs_XiYjstEc4r.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T02:26:25+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612262/application-form-for-class-12-exam-opens",
+      "category": "national"
+    },
+    {
+      "title": "यही व्यवस्था रहँदासम्म हजार बालेन आए पनि बदलाव सम्भव छैन : प्रभु साह",
+      "description": "काठमाडौं । आम जनता पार्टीका अध्यक्ष तथा पूर्वमन्त्री प्रभु साहले अहिलेको राजनीतिक व्यवस्था कायम रहेसम्म हजार जना बालेन्द्र शाह (बालेन) नेतृत्वमा आए पनि देशमा परिवर्तन सम्भव नहुने बताएका छन् । महोत्तरीको जलेश्वरमा अग्रगामी मोर्चाको खबरदारी कार्यक्रमलाई",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/prabhu-saha_p8eHexyfnF.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T02:25:28+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612261/as-long-as-this-system-remains-in-place-change-is-not-possible-even-if-thousands-of-rupees-are-received-prabhu-sah",
+      "category": "politics"
+    },
+    {
+      "title": "विराटनगर कार्गो रेल यार्ड: ३० करोड बजेट हुँदा पनि मर्मत सम्भार भएन, भाडा लगाउने तयारी",
+      "description": "काठमाडौं । विराटनगरको कार्गो रेल सञ्चालन गर्ने यार्ड भत्किएको छ, तर मर्मत र पुनर्निर्माण गर्ने निकायबीच जिम्मेवारी टुंगिएको छैन् । यार्ड मर्मतका लागि ३० करोड रुपैयाँ स्रोत सुनिश्चित भए पनि बजेट खर्च गर्न नसकेपछि नेपाल गोदाम तथा पारवहन कम्पनीले २५ वर्षका लागि भाडामा लिन प्रस्ताव गरेको छ। नेपाल रेलवे कम्पनी लिमिटेडको स्वामित्वमा रहेको नेपाल कस्टम […]",
+      "imageUrl": "",
+      "sourceLogo": "https://clickmandu.com/favicon.ico",
+      "sourceName": "क्लिकमाण्डु",
+      "publishedTime": "2026-12-17T02:22:58+00:00",
+      "articleUrl": "https://clickmandu.com/2026/12/512934.html",
+      "category": "business"
+    },
+    {
+      "title": "बागमती नदी किनारमा फोहोर र निर्माणजन्य सामग्री फाल्ने प्रवृत्ति बढेपछि कारबाहीको चेतावनी",
+      "description": "काठमाडौं । बागमती नदी तथा यसका सहायक नदी किनारमा फोहोरमैला र निर्माणजन्य सामग्री फाल्नेलाई कारबाही गरिने भएको छ । अधिकार सम्पन्न वागमती सभ्यता एकीकृत विकास समितिले नदी किनार तथा निर्माणाधीन पार्क र हरियाली उद्यान क्षेत्रमा घरटहराका",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/bagmati-sabhyata-samiti_xJjdtYHpHS.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T02:22:57+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612260/warning-of-action-after-increasing-trend-of-dumping-garbage-and-construction-materials-on-the-banks-of-bagmati-river",
+      "category": "national"
+    },
+    {
+      "title": "हुलाकमार्फत घरमै राहदानी",
+      "description": "तिलाचन पाण्डेगुल्मी, पुस २ गते । पहिले राहदानी बनाउन र राहदानी लिन गुल्मी सदरमुकाम तम्घास जाँदा समय र पैसा खर्च हुने गर्दथ्यो । यसका साथै टाढाबाट जाँदा अबेर हुने र गएको दिन काम सम्...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/396782/conversions/radani-gharmai-pcc-(10)-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-17T02:22:32+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/232952",
+      "category": "national"
+    },
+    {
+      "title": "डेनिस भन्छन्–रोबर्ट ‘रक स्टार जेम्स बन्ड’",
+      "description": "",
+      "imageUrl": "",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-12-17T02:21:00+00:00",
+      "articleUrl": "https://nepallive.com/story/354406",
+      "category": "national"
+    },
+    {
+      "title": "१२ कक्षाको वार्षिक परीक्षा आवेदन खुल्यो",
+      "description": "२ पुस, काठमाडौं । राष्ट्रिय परीक्षा बोर्डले १२ कक्षाको नियमित तथा आंशिक परीक्षामा सहभागी हुने विद्यार्थीका लागि परीक्षा आवेदन फाराम खुलाएको छ । २०८४ सालमा सञ्चालन हुने १२ कक्षाको वार्षिक परीक्षामा सहभागी हुने विद्यार्थीलाई निर्धारित समयभित्र परीक्षा शुल्क बुझाई आवेदन प्रक्रिया पूरा गर्न आग्रह गरेको हो । बोर्डको परीक्षा नियन्त्रण कार्यालय (कक्षा ११ र १२), […]",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2024/12/NEB-Sanothimi.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T02:18:16+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078826/class-12-annual-exam-applications-open",
+      "category": "national"
+    },
+    {
+      "title": "प्रतिबद्धताबाट परिणामतर्फको यात्रा",
+      "description": "राजनीति सत्ता प्राप्त गर्ने माध्यम मात्र होइन । जनताको जीवनमा सकारात्मक परिवर्तन ल्याउने जिम्मेवारी पनि हो । जनताले राजनीतिक दल र नेतृत्वलाई विश्वास गरेर मत दिनुको मूल उद्देश्य सुश...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/396781/conversions/2334-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-17T02:18:06+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/232951",
+      "category": "national"
+    },
+    {
+      "title": "राष्ट्रिय परिचयपत्र विभागले माग्यो कम्प्युटर इन्जिनियर",
+      "description": "काठमाडौं । राष्ट्रिय परिचयपत्र तथा पञ्जीकरण विभागले करार सेवामा ६ जना कम्प्युटर इन्जिनियर माग गरेको छ । विभागले बिहिबार आर्थिक वर्ष २०८३/८४ का लागि राजपत्राङ्कित तृतीय श्रेणी वा सो सरहका ६ जना कम्प्युटर इन्जिनियर पदपूर्ति गर्न",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/nid_mxqljag5m0_iqsbanc0vd_axGmdPl0FC.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T02:16:26+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612259/national-identity-card-department-seeks-computer-engineer",
+      "category": "national"
+    },
+    {
+      "title": "६ महिनासम्म टुंगिएन वैदेशिक रोजगारी सेवा शुल्क निर्धारण, प्रतिवेदन नै रोकियो",
+      "description": "ऐन संशोधनको बहानामा अध्ययन समितिको प्रतिवेदन अलपत्र परेको छ भने म्यानपावरले श्रमिकबाट लिन पाउने शुल्क कति भन्ने अझै अनिश्चित बनेको छ ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/06/Sram-Mantralaya-scaled.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T02:15:18+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078716/foreign-employment-service-fee-determination-not-finalized-for-6-months-report-stopped",
+      "category": "national"
+    },
+    {
+      "title": "पाल्पाका गाउँबाट हराउँदै कुँडुले घर",
+      "description": "बान्की मिलाएर छाएको छानो। ढुङ्गा र माटोको गारो, काठले टमक्क मिलाएका घरले कुनै समय पाल्पाका ग्रामीण बस्तीको पहिचान दिलाउँथे।",
+      "imageUrl": "",
+      "sourceLogo": "https://www.setopati.com/favicon.ico",
+      "sourceName": "सेतोपाटी",
+      "publishedTime": "2026-12-17T02:12:29+00:00",
+      "articleUrl": "https://www.setopati.com/social/405012",
+      "category": "national"
+    },
+    {
+      "title": "भक्तपुरबाट सडकमा आश्रित सात बालकको उद्धार",
+      "description": "",
+      "imageUrl": "https://nepalsamaya.com/themes/nepalsamaya/images/default.png",
+      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
+      "sourceName": "नेपाल समय",
+      "publishedTime": "2026-12-17T02:11:51+00:00",
+      "articleUrl": "https://nepalsamaya.com/detail/148575",
+      "category": "national"
+    },
+    {
+      "title": "बुढीगण्डकी बनाउन अधिकारसम्पन्न प्राधिकरण स्थापना गरिने, सर्वसाधारणलाई १०% सेयर",
+      "description": "काठमाडौं । सरकारले बुढीगण्डकी जलविद्युत आयोजना र त्यस वरपरको नदी बेसिन क्षेत्रको एकीकृत विकास गर्न छुट्टै अधिकारसम्पन्न प्राधिकरण गठन गर्ने तयारी गरेको छ । यसका लागि ऊर्जा, जलस्रोत तथा सिँचाइ मन्त्रालयले ‘बुढीगण्डकी विकास प्राधिकरण ऐन, २०८३’ को मस्यौदा विधेयक तयार पारेको छ । सरकारको योजनाअनुसार यो ऐन लागू भएपछि बुढीगण्डकी आयोजना केवल बिजुली निकाल्ने परियोजना",
+      "imageUrl": "",
+      "sourceLogo": "https://clickmandu.com/favicon.ico",
+      "sourceName": "क्लिकमाण्डु",
+      "publishedTime": "2026-12-17T02:08:44+00:00",
+      "articleUrl": "https://clickmandu.com/2026/12/512928.html",
+      "category": "business"
+    },
+    {
+      "title": "विकासमा नेपाली प्रतिभा",
+      "description": "नेपालबाट युवा, विद्यार्थी, अनुसन्धानकर्ता र दक्ष जनशक्ति बिदेसिने क्रमलाई हामीले लामो समयदेखि ‘ब्रेन ड्रेन’ अर्थात् प्रतिभा पलायनका रूपमा बुझ्दै आएका छौँ । देशका शिक्षित र दक्ष नाग...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/396780/conversions/345-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-17T02:08:22+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/232950",
+      "category": "national"
+    },
+    {
+      "title": "मौसम विभागका दुई कर्मचारीलाई सेवाबाट हटाउने तयारी, स्पष्टीकरण माग",
+      "description": "काठमाडौं । नेपाल मौसम विज्ञान विभागले लामो समयदेखि कार्यालयमा अनुपस्थित रहेका दुई कर्मचारीलाई सेवाबाट हटाउने तयारी गरेको छ । जसअनुसार विभागले नायब मौसम विज्ञान सहायक अभियान पौडेल र मौसम विज्ञान सहायक सुजन कोइरालालाई ३० दिनभित्र स्पष्टीकरण",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/mausam-bivag_61btcy1gq1_egxpRdrl0U.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T02:07:00+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612258/preparations-to-remove-two-meteorological-department-employees-from-service-explanation-demanded",
+      "category": "national"
+    },
+    {
+      "title": "आज पाँच संसदीय समितिमा छलफल",
+      "description": "काठमाडौं । राहदानी संशोधनदेखि पशुरोग नियन्त्रण र विपद् व्यवस्थापनसम्मका विषयमा आज संसद्का पाँच समितिमा छलफल हुँदैछ। पाँचवटै समितिले फरक–फरक विधेयक, संघीयता कार्यान्वयन र विपद्का विषयलाई प्राथमिकतामा राखेका छन्। संसद् सचिवालयका अनुसार बिहीबार अन्तर्राष्ट्रिय सम्बन्ध तथा पर्यटन समिति, कानुन, न्याय तथा मानव अधिकार समिति र कृषि तथा प्राकृतिक स्रोत समितिको बैठक ब",
+      "imageUrl": "",
+      "sourceLogo": "https://clickmandu.com/favicon.ico",
+      "sourceName": "क्लिकमाण्डु",
+      "publishedTime": "2026-12-17T02:05:39+00:00",
+      "articleUrl": "https://clickmandu.com/2026/12/512930.html",
+      "category": "business"
+    },
+    {
+      "title": "मङ्सिरमा लक्ष्यभन्दा १९ अर्ब बढी राजस्व सङ्कलन",
+      "description": "काठमाडौं। चालु आर्थिक वर्ष २०८३/८४ को मङ्सिर महिनामा सरकारले लक्ष्यभन्दा बढी राजस्व सङ्कलन गरेको छ। राजस्व व्यवस्थापन सूचना प्रणालीका अनुसार मङ्सिर महिनामा मात्र एक खर्ब आठ अर्ब ८४ करोड रुपियाँ राजस्व सङ्कलन भएको छ। यो रकम मन्त्रालयले तोकेको ९० अर्ब छ करोड रुपियाँको लक्ष्यभन्दा १८ अर्ब ७८ करोड रुपियाँ अर्थात् २०.९ प्रतिशतले बढी हो। मङ्सिरको […]",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-12-17T02:03:49+00:00",
+      "articleUrl": "https://nepalnews.com/2026/12/17/revenue-collection-exceeds-target-by-rs-19-billion-in-mangsir/",
+      "category": "business"
+    },
+    {
+      "title": "गोलानमा नेपाली शान्ति सैनिकको निधनप्रति आरजु राणाको दुःख व्यक्त, निष्पक्ष छानबिनको माग",
+      "description": "काठमाडौँ । पूर्वपरराष्ट्रमन्त्री तथा कांग्रेस कोइराला समूहकी उपाध्यक्ष डा. आरजु राणा देउवाले संयुक्त राष्ट्रसंघको शान्ति स्थापनार्थ गोलान क्षेत्रमा खटिएका नेपाली शान्ति सैनिकको दुःखद निधनप्रति गहिरो दुःख व्यक्त गरेकी छन् । सामाजिक सञ्जाल/वक्तव्यमार्फत शोक सन्देश जारी गर्दै",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/arjun-rana_dftmSF56oT.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T02:02:42+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612257/arju-rana-expresses-grief-over-death-of-nepali-peacekeeper-in-golan-demands-impartial-investigation",
+      "category": "national"
+    },
+    {
+      "title": "वर्षा र हिमपातको सम्भावना",
+      "description": "काठमाडौँ, पुस २ गते । पश्चिमी वायुको आंशिक प्रभावका कारण आज देशका हिमाली क्षेत्रमा साधारणतया बादल लाग्ने र केही स्थानमा वर्षा तथा हिमपातको सम्भावना रहेको छ ।नेपाल मौसम विज्ञान विभा...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/396779/conversions/warning-map-day-2-1797421472820-(1)-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-17T02:02:18+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/232949",
+      "category": "national"
+    },
+    {
+      "title": "विदेशी नियोगमा काम गर्ने नेपालीलाई कर तिर्न थप ४ महिना, पुरानो करसमेत मिनाहा",
+      "description": "काठमाडौं । संयुक्त राष्ट्र संघ र विदेशी कूटनीतिक नियोगमा काम गरेर पारिश्रमिक लिएका नेपालीलाई सरकारले कर तिर्न थप चार महिना समय दिएको छ। विगतमा आय विवरण नबुझाएका र आयकर नतिरेका व्यक्तिले अब २०८३ चैत मसान्तसम्म कर दाखिला गर्न पाउने भएका छन्। अर्थ मन्त्रालयले आर्थिक ऐन, २०८३ को व्यवस्था कार्यान्वयनका लागि यस्तो म्याद थप गरेको हो। […]",
+      "imageUrl": "",
+      "sourceLogo": "https://clickmandu.com/favicon.ico",
+      "sourceName": "क्लिकमाण्डु",
+      "publishedTime": "2026-12-17T01:59:33+00:00",
+      "articleUrl": "https://clickmandu.com/2026/12/512926.html",
+      "category": "business"
+    },
+    {
+      "title": "हिमाली भेगमा हिमपात र वर्षाको सम्भावना, तराईमा हुस्सु-कुहिरो",
+      "description": "काठमाडौं। पश्चिमी वायुको आंशिक प्रभावका कारण बिहीबार देशका हिमाली क्षेत्रमा बादल लाग्ने तथा केही स्थानमा वर्षा र हिमपात हुने सम्भावना रहेको मौसम पूर्वानुमान महाशाखाले जनाएको छ। तराईका धेरै स्थानमा बिहानपख हुस्सु तथा कुहिरो लाग्नेछ। महाशाखाको बुलेटिनअनुसार कोशी, गण्डकी र कर्णाली प्रदेशका हिमाली भूभागका थोरै स्थानमा मध्यम वर्षा तथा हिमपात हुन सक्नेछ। बागमती र ",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-12-17T01:57:40+00:00",
+      "articleUrl": "https://nepalnews.com/2026/12/17/chance-of-snowfall-and-rain-in-the-mountainous-regions-mist-and-fog-in-the-terai/",
+      "category": "business"
+    },
+    {
+      "title": "करदातालाई राहत: जरिवाना र ब्याज मिनाहाको म्याद थपियो",
+      "description": "काठमाडौँ । अर्थ मन्त्रालयले करदातालाई उपलब्ध गराउँदै आएको कर छुट तथा सहुलियतको समयसीमा थप गरेको छ । मन्त्रालयको नयाँ निर्णयसँगै बक्यौता करमा लाग्ने जरिवाना र ब्याज मिनाहा गराउनेदेखि आयकर तथा आय विवरण बुझाउनेसम्मको सुविधा थप समयका लागि खुला भएको हो । मन्त्रालयले मंसिर २९ गते आर्थिक ऐन, २०८३ को दफा १९ ले दिएको अधिकार प्रयोग Continue reading \"करदातालाई राहत: जर",
+      "imageUrl": "https://media.arthasarokar.com/uploads/2024/10/Artha-Mantralaya.jpg",
+      "sourceLogo": "https://arthasarokar.com/favicon.ico",
+      "sourceName": "अर्थ सरोकार",
+      "publishedTime": "2026-12-17T01:57:38+00:00",
+      "articleUrl": "https://arthasarokar.com/2026/12/the-deadline-for-relief-for-taxpayers-fines-and-interest-waivers-has-been-extended.html",
+      "category": "business"
+    },
+    {
+      "title": "महाकाली करिडोर निर्माणमा तीव्रताको खोजी",
+      "description": "",
+      "imageUrl": "https://nepalsamaya.com/uploads/posts/sadak465456-1715681190.jpg",
+      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
+      "sourceName": "नेपाल समय",
+      "publishedTime": "2026-12-17T01:57:00+00:00",
+      "articleUrl": "https://nepalsamaya.com/detail/148574",
+      "category": "national"
+    },
+    {
+      "title": "सुनकोशी र देउमाई खोला पुल निर्माण अलपत्र: दुई कम्पनीलाई १५ दिने स्पष्टीकरण",
+      "description": "काठमाडौं। सडक विभागअन्तर्गतको पुल सेक्टर धरानले सुनकोशी र देउमाई खोलामा निर्माणाधीन पुलको काम अलपत्र पार्ने दुई निर्माण कम्पनीसँग स्पष्टीकरण माग गरेको छ। कार्यालयले काममा ढिलासुस्ती गर्ने कम्पनीहरूलाई १५ दिनभित्र चित्तबुझ्दो जवाफसहित उपस्थित हुन निर्देशन दिएको हो। उदयपुर र खोटाङ जोड्ने सुनकोशी नदीको पुल निर्माणको जिम्मा पाएको महावीर/प्रधान जेभी र इलामको देउम",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-12-17T01:56:50+00:00",
+      "articleUrl": "https://nepalnews.com/2026/12/17/construction-of-sunkoshi-and-deumai-khola-bridges-stalled-two-companies-given-15-days-to-clarify/",
+      "category": "business"
+    },
+    {
+      "title": "सिरियामा इजरायली आक्रमण : ४ नेपाली सैनिकको मृत्यु, १५ जना घाइते",
+      "description": "काठमाडौं । सिरियामा माउन्ट हर्मोन नजिकै संयुक्त राष्ट्रसंघको बफर जोनमा इजरायली गोलाबारीमा बुधबार चार जना नेपाली शान्ति सैनिकको मृत्यु भएको छ भने १५ जना घाइते भएका छन् । उनीहरू सबै युनाइटेड नेसन्स डिसइन्गेजमेन्ट अब्जर्भर फोर्सको टुकडीका रूपमा खटिएका थिए । आक्रमणमा परेको उक्त टुकडीमा नेपालसहित भारत, फिजी र उरुग्वेका सैनिकहरू छन् । यसैबीच, आक्रमणप्रति नेपाल ...",
+      "imageUrl": "",
+      "sourceLogo": "https://dainiknepal.com/favicon.ico",
+      "sourceName": "दैनिक नेपाल",
+      "publishedTime": "2026-12-17T01:56:32+00:00",
+      "articleUrl": "https://www.dainiknepal.com/details/israeli-attack-in-syria-4-nepali-soldiers-killed-15-injured",
+      "category": "national"
+    },
+    {
+      "title": "पहिलो पटक घर किन्नेलाई ४० वर्षसम्मको आवासीय कर्जा सुविधा, राष्ट्र बैंकद्वारा एकीकृत निर्देशन संशोधन",
+      "description": "काठमाडौँ । नेपाल राष्ट्र बैंकले पहिलो पटक घर खरिद वा निर्माण गर्ने सर्वसाधारणलाई अधिकतम ४० वर्षसम्मको अवधिका लागि आवासीय कर्जा उपलब्ध गराउन सकिने व्यवस्था गरेको छ। साथै, १० करोड रुपैयाँभन्दा बढी ऋण लिने संस्थागत ऋणीहरूको",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/nepal-rastra-bank_5Iq3N0kckB.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T01:55:15+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612256/housing-loan-facility-of-up-to-40-years-for-first-time-home-buyers-nrb-revises-integrated-directive",
+      "category": "national"
+    },
+    {
+      "title": "आजको राशिफल",
+      "description": "",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/396778/conversions/rasiphal-(4)-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-17T01:53:17+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/232948",
+      "category": "national"
+    },
+    {
+      "title": "एकैपटक ७६ जना चिनियाँ र जापानी नागरिक नेपालबाट निष्कासन गर्दै सरकार, कारण के",
+      "description": "अध्यागमन विभागकी प्रवक्ता गीता घिमिरेले पछिल्लो प्रकरणमा नेपाल प्रहरी र अध्यागमन विभागका अधिकारीहरूले समानान्तर अनुसन्धान गरेको बीबीसीलाई जानकारी दिइन्।",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a69f/live/48fd6a20-f960-11f1-a177-cdd300155b36.jpg",
+      "sourceLogo": "http://feeds.bbci.co.uk/favicon.ico",
+      "sourceName": "feeds.bbci.co.uk",
+      "publishedTime": "2026-12-17T01:50:51+00:00",
+      "articleUrl": "https://www.bbc.com/nepali/articles/cje39661k4k2o?at_medium=RSS&at_campaign=rss",
+      "category": "politics"
+    },
+    {
+      "title": "१०० वर्ष अघिको गोर्खापत्र",
+      "description": "",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/396777/conversions/7777-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-17T01:50:32+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/232947",
+      "category": "national"
+    },
+    {
+      "title": "दुई पुलको ठेक्का तोड्ने तयारी, १५ दिनभित्र काममा फर्कन निर्माण कम्पनीलाई चेतावनी",
+      "description": "काठमाडौं। वर्षौंसम्म पुल निर्माण अलपत्र पारेका दुई निर्माण कम्पनीलाई सडक विभागले ठेक्का तोड्ने चेतावनी दिएको छ। पटक–पटक ताकेता गर्दा पनि काम अघि नबढेपछि विभागले अन्तिम अवसर दिँदै १५ दिनभित्र विश्वसनीय कार्ययोजना पेस गर्न निर्देशन दिएको हो। भौतिक पूर्वाधार तथा यातायात मन्त्रालयअन्तर्गत सडक विभागको पुल सेक्टर धरानले २०८३ पुस ३ गते अत्यन्त जरुरी सूचना जारी गरेक",
+      "imageUrl": "",
+      "sourceLogo": "https://clickmandu.com/favicon.ico",
+      "sourceName": "क्लिकमाण्डु",
+      "publishedTime": "2026-12-17T01:45:14+00:00",
+      "articleUrl": "https://clickmandu.com/2026/12/512923.html",
+      "category": "business"
+    },
+    {
+      "title": "सिरहामा कार र मिक्सर गाडी ठोक्किँदा २ जनाको मृत्यु, ३ घाइते",
+      "description": "सिराहाको कर्जनहा नगरपालिका-११ बगाहा नजिक मिक्सर गाडी र कार एकआपसमा ठोक्किँदा कारमा सवार दुई जनाको मृत्यु भएको छ भने अन्य तीन जना घाइते भएका छन् ।",
+      "imageUrl": "",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T01:42:59+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078815/2-killed-3-injured-in-collision-between-car-and-mixer-truck-in-siraha",
+      "category": "national"
+    },
+    {
+      "title": "देउडा संरक्षणमा जुटे पाका पुस्ता",
+      "description": "दैलेख समाचारदातादैलेख, पुस २ गते । कर्णाली र सुदूरपश्चिमको मौलिक लोकसंस्कृतिको पहिचान बनेको देउडा गीत पछिल्लो समय नयाँ पुस्तामा हस्तान्तरण हुन नसक्दा यसको मौलिकता सङ्कटमा पर्न थाले...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/396776/conversions/deuda-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-17T01:41:16+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/232946",
+      "category": "national"
+    },
+    {
+      "title": "७ सय ४४ प्रहरी निरीक्षकको सरुवा, को कहाँ पुगे?",
+      "description": "काठमाडौँ । नेपाल प्रहरी प्रधान कार्यालयले ७ सय ४४ जना प्रहरी निरीक्षकको सरुवा गरेको छ। मानवश्रोत विकास विभाग अन्तर्गतको कर्मचारी प्रशासन शाखाले बिहीबार जारी गरेको पत्रअनुसार प्रहरी महानिरीक्षकको २०८३ पुस १ गतेको निर्णयबमोजिम ती प्रहरी निरीक्षकको",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/police-naxal_xzNSE02CGI.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T01:41:12+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612255/transfer-of-744-police-inspectors-who-went-where",
+      "category": "national"
+    },
+    {
+      "title": "अलैँची बेचेर लमजुङले कमायो ३४ करोड",
+      "description": "",
+      "imageUrl": "https://nepalsamaya.com/uploads/posts/alaiche876781681041747.jpg",
+      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
+      "sourceName": "नेपाल समय",
+      "publishedTime": "2026-12-17T01:40:00+00:00",
+      "articleUrl": "https://nepalsamaya.com/detail/148573",
+      "category": "national"
+    },
+    {
+      "title": "यस्तो छ आजको विदेशी मुद्राको विनिमयदर",
+      "description": "काठमाडौं । नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैंकका अनुसार अमेरिकी डलर एकको खरिददर १४७ रुपैयाँ ०५ पैसा र बिक्रीदर १४७ रुपैयाँ ६५ पैसा निर्धारण गरिएको छ । युरोपियन युरो एकको खरिददर १५७ रुपैयाँ ७१ पैसा र बिक्रीदर १५८ रुपैयाँ ३५ पैसा, युके पाउन्ड स्ट्रलिङ एकको खरिददर १८८ ...",
+      "imageUrl": "",
+      "sourceLogo": "https://dainiknepal.com/favicon.ico",
+      "sourceName": "दैनिक नेपाल",
+      "publishedTime": "2026-12-17T01:37:06+00:00",
+      "articleUrl": "https://www.dainiknepal.com/details/here-are-todays-foreign-currency-exchange-rates",
+      "category": "national"
+    },
+    {
+      "title": "सिरिया हमलामा ज्यान गुमाउने नेपाली शान्ति सैनिकको सङ्ख्या चार पुग्यो, इजरेलद्वारा नेपालसमक्ष क्षमायाचना",
+      "description": "सिरियामा इजरेलले 'भुलवश' भएको भनेको आक्रमणमा त्यहाँ कार्यरत नेपाली शान्ति सैनिकको मृत्यु भएको अधिकारीहरूले बताएका छन्।",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ea9/live/309592c0-f9bd-11f1-b462-6bbda1ac84cb.jpg",
+      "sourceLogo": "http://feeds.bbci.co.uk/favicon.ico",
+      "sourceName": "feeds.bbci.co.uk",
+      "publishedTime": "2026-12-17T01:36:30+00:00",
+      "articleUrl": "https://www.bbc.com/nepali/articles/c65y1nn4dgedo?at_medium=RSS&at_campaign=rss",
+      "category": "national"
+    },
+    {
+      "title": "ठेक्का मिलाइदिने आश्वासनमा ३ करोड असुलीको आरोप, रामहरि खतिवडा पक्राउ",
+      "description": "काठमाडौं। ठूला सरकारी ठेक्का मिलाइदिने आश्वासन दिएर तीन करोड रुपैयाँ लिएको आरोपमा नेपाली कांग्रेसका सहमहामन्त्री रामहरि खतिवडा पक्राउ परेका छन्। काठमाडौंको निर्माण कम्पनीका सञ्चालकले रकम दिए पनि ठेक्का नपाएको र पैसा फिर्ता माग्दा धम्की खेप्नुपरेको भन्दै जाहेरी दिएका छन्। भक्तपुर जिल्ला प्रहरी परिसरका अनुसार ठगी तथा आपराधिक विश्वासघातसम्बन्धी कसुरमा अनुसन्धान",
+      "imageUrl": "",
+      "sourceLogo": "https://clickmandu.com/favicon.ico",
+      "sourceName": "क्लिकमाण्डु",
+      "publishedTime": "2026-12-17T01:35:45+00:00",
+      "articleUrl": "https://clickmandu.com/2026/12/512920.html",
+      "category": "business"
+    },
+    {
+      "title": "सुनकोशी र देउमाई खोला पुल निर्माण अलपत्र : निर्माण व्यवसायीलाई १५ दिने अल्टिमेटम",
+      "description": "काठमाडौँ । सडक विभागअन्तर्गतको पुल सेक्टर धरानले लामो समयदेखि काम अलपत्र छाड्ने दुईवटा पुलका निर्माण कम्पनीसँग ठेक्का सम्झौता किन नतोड्ने भन्दै १५ दिने स्पष्टीकरण माग गरेको छ। पटक–पटक ताकेता गर्दा समेत निर्माण कार्य अघि नबढाएको तथा सम्झौताका",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/daumai_1AwChEK0n5.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T01:34:16+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612254/sunkoshi-and-deumai-khola-bridge-construction-stalled-15-day-ultimatum-to-construction-entrepreneurs",
+      "category": "national"
+    },
+    {
+      "title": "टियू गेट अगाडि कार र मोटरसाइकल ठोक्किँदा एकजनाको मृत्यु",
+      "description": "२ पुस, काठमाडौं । काठमाडौंको कीर्तिपुरमा कार र मोटरसाइकल ठोक्किँदा एक जनाको मृत्यु भएको छ भने एक जना घाइते भएका छन् । कीर्तिपुर नगरपालिका–१० टियू गेट अगाडि भएको दुर्घटनामा डडेलधुराको परशुराम नगरपालिका–९ घर भई हाल कीर्तिपुरको पाँगा बस्दै आएका २७ वर्षीय मुकेश बोहोराको मृत्यु भएको कीर्तिपुर प्रहरीले जनाएको छ । बल्खुबाट सल्यानफाँटतर्फ गइरहेको बा १८ […]",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2017/11/Accident.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T01:33:15+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078784/one-person-dies-after-car-and-motorcycle-collide-in-front-of-tu-gate",
+      "category": "national"
+    },
+    {
+      "title": "विवादित अडिओपछि मोडलसँग देखिए सांसद खगेन्द्र सुनार",
+      "description": "काठमाडौं । विवादित अडिओ सार्वजनिक भएपछि सार्वजनिक गतिविधिमा कम देखिएका राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा)का सांसद खगेन्द्र सुनार अभिनेत्री तथा मोडल सरिस्मा मगरसँग देखिएका छन् । मगरले बुधबार सामाजिक सञ्जालमा सांसद सुनारसँग खिचिएका तस्वीर राखेकी हुन् । उनले तस्वीरसँगै फेसबुकमा लेखेकी छन्, ‘सांसद खगेन्द्र सुनारज्यूसँग ।’ सुनारले एक महिलालाई धम्की दिँदै गाली ग",
+      "imageUrl": "",
+      "sourceLogo": "https://dainiknepal.com/favicon.ico",
+      "sourceName": "दैनिक नेपाल",
+      "publishedTime": "2026-12-17T01:31:35+00:00",
+      "articleUrl": "https://www.dainiknepal.com/details/mp-khagendra-sunar-seen-with-model-after-controversial-audio",
+      "category": "politics"
+    },
+    {
+      "title": "अध्यादेशले खुल्यो प्राधिकरणमा ‘अनबन्डलिङ’को बाटो : सुधारको बाटो कि अनिश्चयको जोखिम ?",
+      "description": "काठमाडौँ । नेपाल विद्युत् प्राधिकरणको पुनःसंरचना प्रक्रियाले अन्ततः कानुनी बाटो समातेको छ । साढे दुई दशकदेखि नीतिगत दस्तावेज, दातृ निकायका प्रतिवेदन र संसदीय बहसमा मात्रै सीमित हुँदै आएको थियो । सरकारले अध्यादेशमार्फत विद्युत् प्राधिकरण ऐन, २०४१",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/bidur_kwmsXYqUg7.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T01:29:11+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612253/ordinance-paves-the-way-for-unbundling-in-the-electricity-authority-path-to-reform-or-risk-of-uncertainty",
+      "category": "national"
+    },
+    {
+      "title": "सरकारी मूल्य कुर्दाकुर्दै किसानको धान घरमै थन्कियो, खरिद कोटा आधा कटौती",
+      "description": "नेपालगञ्ज । सरकारी समर्थन मूल्यमा धान बेच्ने आशामा बसेका बाँकेका किसान यस वर्ष दोहोरो मारमा परेका छन्। खाद्य व्यवस्था तथा व्यापार कम्पनीले खरिद प्रक्रिया सुरु गरेको छैन। त्यसमाथि गत वर्षको तुलनामा खरिद कोटा आधा घटाइएको छ। सरकारी मूल्य पाउने प्रतीक्षामा किसानको धान घरमै थन्किएको छ। कम्पनीले यस वर्ष बाँकेमा १० हजार क्विन्टल धान खरिद गर्ने […]",
+      "imageUrl": "",
+      "sourceLogo": "https://clickmandu.com/favicon.ico",
+      "sourceName": "क्लिकमाण्डु",
+      "publishedTime": "2026-12-17T01:27:18+00:00",
+      "articleUrl": "https://clickmandu.com/2026/12/512917.html",
+      "category": "business"
+    },
+    {
+      "title": "खाद्य व्यवस्थाबाट धान खरिद नहुँदा किसान अन्योलमा",
+      "description": "बाँके । खाद्य व्यवस्था तथा व्यापार कम्पनी लिमिटेडले यो वर्ष बाँकेमा धान खरिद गर्न ढिलाइ गर्दा यहाँका किसान अन्योलमा परेका छन् । कम्पनीको केन्द्रीय कार्यालयले गत वर्षको तुलनामा आधा मात्र धान खरिद गर्ने कोटा निर्धारण गरेपछि",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/khadya-byapar_mGBBl1ypKQ.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T01:21:54+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612252/farmers-in-confusion-as-rice-is-not-purchased-from-the-food-system",
+      "category": "national"
+    },
+    {
+      "title": "मौसम विज्ञान विभागका दुई कर्मचारीलाई सेवाबाट हटाउने चेतावनी, ३० दिने स्पष्टीकरण माग",
+      "description": "२ पुस, काठमाडौं । नेपाल मौसम विज्ञान विभागले लामो समयदेखि कार्यालयमा अनुपस्थित रहेको तथा वैदेशिक अध्ययनपछि अनिवार्य सेवा अवधि पूरा नगरेको भन्दै दुई कर्मचारीलाई स्पष्टीकरण सोधेको छ । मौसम विज्ञान सहायक सुजन कोइराला र मौसम विज्ञान नायब अभियान पौडेललाई विभागले ३० दिनभित्र स्पष्टीकरण पेस गर्न भनेको हो । कोइराला नेपाल इन्जिनियरिङ सेवा, मेटेरियोलोजी समूहको राजपत्र",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/09/DHM-Building.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T01:17:42+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078808/two-meteorological-department-employees-warned-of-dismissal-30-day-explanation-demanded",
+      "category": "national"
+    },
+    {
+      "title": "म्यानपावरको मनपरी रोक्न कडा कानुन, श्रमिक छनोट हुनुअघि राहदानी लिए एक लाख जरिबाना",
+      "description": "काठमाडौं । वैदेशिक रोजगारीमा जाने श्रमिकमाथि हुने ठगी, आर्थिक शोषण र म्यानपावरको मनपरी नियन्त्रण गर्न सरकारले कानुनी व्यवस्था कसिलो बनाउने भएको छ। श्रमिक छनोट हुनुअघि नै राहदानी सङ्कलन गर्ने म्यानपावर कम्पनीलाई एक लाख रुपैयाँसम्म जरिबाना गर्ने प्रस्तावसहित वैदेशिक रोजगार ऐन संशोधनको विधेयक संसद्मा पेस हुने भएको छ। बुधबार बसेको मन्त्रिपरिषद् बैठकले वैदेशिक रो",
+      "imageUrl": "",
+      "sourceLogo": "https://clickmandu.com/favicon.ico",
+      "sourceName": "क्लिकमाण्डु",
+      "publishedTime": "2026-12-17T01:16:47+00:00",
+      "articleUrl": "https://clickmandu.com/2026/12/512915.html",
+      "category": "business"
+    },
+    {
+      "title": "हसिनाको घरफिर्ती घोषणा : बङ्गलादेशमा राजनीतिक तनाव",
+      "description": "करिब साढे दुई वर्षदेखि भारतमा बस्दै आएकी पूर्वप्रधानमन्त्री शेख हसिनाले डिसेम्बर ३१ भित्र बङ्गलादेश फर्किने घोषणा गरेपछि मुलुकको राजनीतिक वातावरण फेरि तातेको छ। उनी फर्किने दिन, मार्ग र त्यसपछिको राजनीतिक परिस्थितिबारे अनेक अड्कलबाजी भइरहेका छन्। सरकारले भने उनको सम्भावित आगमनलाई सामान्य राजनीतिक गतिविधिका रूपमा लिएको छैन। सुरक्षा निकायलाई उच्च सतर्कतामा राख",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-12-17T01:15:24+00:00",
+      "articleUrl": "https://nepalnews.com/2026/12/17/hasinas-return-announcement-political-tension-in-bangladesh/",
+      "category": "business"
+    },
+    {
+      "title": "डोटीको पुरानो सामुदायिक विद्यालयमा पूर्वाधार अभाव, चिसो भुइँमै बसेर पढ्न बाध्य छन् विद्यार्थी",
+      "description": "डोटी । शिखर नगरपालिका–७ स्थित लाटामाण्डौ माध्यमिक विद्यालय डोटी जिल्लाकै पुरानो सामुदायिक विद्यालय हो । २६० जना विद्यार्थी अध्ययनरत यो विद्यालयमा फर्निचर व्यवस्थापन हुन नसक्दा कतिपय विद्यार्थी भुइँमै बसेर पढ्न र परीक्षा दिन बाध्य छन्",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/student_zBVklqRHaN.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T01:14:42+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612251/lack-of-infrastructure-in-dotis-old-community-school-students-are-forced-to-study-sitting-on-the-cold-floor",
+      "category": "national"
+    },
+    {
+      "title": "आजको मौसम : हिमाली क्षेत्रमा हल्का वर्षा र हिमपातको सम्भावना",
+      "description": "काठमाडौं । हाल नेपालमा पश्चिमी वायुको आंशिक प्रभाव रहेको छ । मौसम पूर्वानुमान महाशाखाका अनुसार कर्णाली र सुदूरपश्चिम प्रदेश लगायत देशको हिमाली क्षेत्र तथा कोशी र बागमती प्रदेशको पहाडी क्षेत्रमा आंशिक बादल लागेको छ भने पहाडी क्षेत्रमा मौसम मुख्यतया सफा रहेको छ । उपत्यका र खोँचहरूका साथै तराई भू–भागका धेरै स्थानमा हुस्सुरकुहिरो लागेको छ । ...",
+      "imageUrl": "",
+      "sourceLogo": "https://dainiknepal.com/favicon.ico",
+      "sourceName": "दैनिक नेपाल",
+      "publishedTime": "2026-12-17T01:11:17+00:00",
+      "articleUrl": "https://www.dainiknepal.com/details/ajko-mausam-himali-kshetrama-halka-varsha-ra-himapatko-sambhavna",
+      "category": "national"
+    },
+    {
+      "title": "हिमाली भेगमा वर्षा र हिमपातको जोखिम, ६ प्रदेशको मौसम प्रभावित हुने",
+      "description": "काठमाडौं । पश्चिमी वायुको प्रभाव कायमै रहँदा आज देशका ६ प्रदेशका विभिन्न क्षेत्रमा वर्षा र हिमपात हुने सम्भावना छ। विशेषगरी हिमाली क्षेत्रमा मौसम बदलीसँगै मध्यमसम्मको वर्षा र हिमपात हुन सक्ने मौसम पूर्वानुमान महाशाखाले जनाएको छ। महाशाखाका अनुसार कोशी, गण्डकी र कर्णाली प्रदेशका हिमाली भूभागका थोरै स्थानमा मध्यमसम्मको वर्षा र हिमपात हुने सम्भावना छ। त्यस्तै, ब",
+      "imageUrl": "",
+      "sourceLogo": "https://clickmandu.com/favicon.ico",
+      "sourceName": "क्लिकमाण्डु",
+      "publishedTime": "2026-12-17T01:11:10+00:00",
+      "articleUrl": "https://clickmandu.com/2026/12/512913.html",
+      "category": "business"
+    },
+    {
+      "title": "युवा खेलाडीको उत्कृष्ट प्रदर्शनमा लिभरपुल काराबाओ कपको सेमिफाइनलमा",
+      "description": "लिभरपुल । युवा खेलाडीहरूको उत्कृष्ट प्रदर्शनमा लिभरपुल काराबाओ कप (इंग्लिस लिग कप) को सेमिफाइनलमा प्रवेश गरेको छ। क्वार्टरफाइनलमा लिभरपुलले बर्नमाउथलाई ४–२ गोलले पराजित गर्दै अन्तिम चारमा स्थान बनाएको हो। लिभरपुलको जितमा भिक्टर मुनोजले दुई गोल गरे।",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/f4d08440-f997-11f1-b8be-03f8355dbf57jpg_NTKejMhqHp.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T01:09:32+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612250/liverpool-into-carabao-cup-semi-finals-on-stellar-performances-from-young-players",
+      "category": "national"
+    },
+    {
+      "title": "चार पुल निर्माणसँगै बाँकेका ग्रामीण बस्तीमा बाह्रै महिना सहज आवागमन",
+      "description": "बाँके। वर्षायाममा उर्लिने खहरे खोलाका कारण आवतजावतमा सास्ती व्यहोर्दै आएका बाँकेका ग्रामीण बस्तीमा अब बाह्रै महिना सहज आवागमनको बाटो खुलेको छ। किरण नाला, जेठी नालाअन्तर्गतको गिजरा, बैरहवा र बनियाभार (सिमलघारी) गरी चारवटा पुलको निर्माण सम्पन्न भएसँगै स्थानीय बासिन्दाको वर्षौँदेखिको सास्ती हटेको हो। आधुनिक आरसिसी टी–बिम प्रविधिमा निर्माण गरिएका यी पुलले बाँकेक",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-12-17T01:08:08+00:00",
+      "articleUrl": "https://nepalnews.com/2026/12/17/with-the-construction-of-four-bridges-ease-of-movement-in-rural-settlements-of-banke-all-year-round/",
+      "category": "business"
+    },
+    {
+      "title": "५ महिनामा कर्णाली सरकारको आम्दानी ३१ करोड ४४ लाख",
+      "description": "सुर्खेत । चालु आर्थिक वर्ष (२०८३/०८४) को ५ महिनामा कर्णाली प्रदेश सरकारले ३१ करोड रुपैयाँ आन्तरिक आम्दानी गरेको छ । प्रदेश लेखा नियन्त्रक कार्यालयको तथ्याङ्क अनुसार, मङ्सिर मसान्तसम्म ३१ करोड ४४ लाख ६३ हजार २१२",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/karnali-pradesh_6xqWgQBQ2Y.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T01:05:11+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612249/karnali-governments-income-in-5-months-is-3144-million",
+      "category": "politics"
+    },
+    {
+      "title": "आज पाँच वटा संसदीय समितिको बैठक बस्दै",
+      "description": "२ पुस, काठमाडौं । आज विभिन्न पाँच वटा संसदीय समितिको बैठक बस्दै छ । संसद् सचिवालयका अनुसार बिहीबार अन्तर्राष्ट्रिय सम्बन्ध र पर्यटन समिति, कानुन, न्याय तथा मानव अधिकार समिति, कृषि तथा प्राकृतिक स्रोत समिति, संघीयता सबलीकरण तथा राष्ट्रिय सरोकार समिति र भोटेकोशी एवं कालीगण्डकी करिडोर विपद् सम्बन्धी अध्ययन तथा अनुगमन संसदीय विशेष समितिको बैठक बस्ने […]",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2025/09/sanghiya-samsad-sachibalaya.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T01:04:47+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078806/five-parliamentary-committees-are-meeting-today-2",
+      "category": "politics"
+    },
+    {
+      "title": "लमजुङमा अलैँचीको व्यावसायिक विस्तार : ३४ करोड २० लाखको कारोबार",
+      "description": "२ पुस, लमजुङ । पर्यटनमा नाम कमाएको लमजुङ अब क्रमशः अलैँची बिक्री गरेर मनग्य आम्दानी गर्ने जिल्लाका रूपमा स्थापित हुन थालेको छ । यस वर्ष अलैँची बिक्री गरेर जिल्लाले ३४ करोड २० लाख रुपैयाँ आम्दानी गर्न सफल भएको छ । जिल्लामा उत्पादित १८० मेट्रिकटन अलैँचीको दाना बिक्री भएको राष्ट्रिय कृषि आधुनिकीकरण परियोजना, परियोजना कार्यान्वयन एकाइ […]",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/alachi-kheti.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T01:03:10+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078803/cardamom-commercial-expansion-in-lamjung-turnover-of-rs-342-million",
+      "category": "national"
+    },
+    {
+      "title": "कैलालीका भन्सार नाकाबाट एक वर्षमा ४३१ जनाको उद्धार",
+      "description": "कैलाली । कैलालीका विभिन्न भन्सार नाका तथा सीमा क्षेत्रबाट एक वर्षमा मानव बेचबिखनको जोखिममा परेका ४३१ जनाको उद्धार गरिएको छ । शान्ति पुनःस्थापना गृह, कैलालीले आर्थिक वर्ष २०८२÷८३ मा धनगढीको त्रिनगर, टीकापुरको खक्रौला, हसुलियाको खोनपुरघाट र",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/e183SN5okG.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T01:00:36+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612248/431-people-rescued-from-kailali-customs-checkpoint-in-one-year",
+      "category": "national"
+    },
+    {
+      "title": "आजका लागि तोकियो विदेशी मुद्राको विनिमयदर",
+      "description": "काठमाडौँ। नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ। राष्ट्र बैंकका अनुसार अमेरिकी डलर एकको खरिददर १४७ रुपैयाँ ०५ पैसा र बिक्रीदर १४७ रुपैयाँ ६५ पैसा निर्धारण गरिएको छ । युरोपियन युरो एकको खरिददर १५७ रुपैयाँ ७१ पैसा र बिक्रीदर १५८ रुपैयाँ ३५ पैसा, युके पाउन्ड स्ट्रलिङ एकको खरिददर १८८ रुपैयाँ ०४ […]",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-12-17T01:00:00+00:00",
+      "articleUrl": "https://nepalnews.com/2026/12/17/foreign-currency-exchange-rates-set-for-today/",
+      "category": "business"
+    },
+    {
+      "title": "पश्चिमी वायुको आंशिक प्रभाव : हिमाली क्षेत्रमा वर्षा र हिमपातको सम्भावना",
+      "description": "२ पुस, काठमाडौं । हाल नेपालमा पश्चिमी वायुको आंशिक प्रभाव रहेको छ । नेपाल मौसम विज्ञान विभाग मौसम पूर्वानुमान महाशाखाका अनुसार लुम्बिनी, कर्णाली र सुदूरपश्चिम प्रदेशका हिमाली क्षेत्रमा साधारणतया बादल लागेको छ । बाँकी देशको हिमाली तथा पहाडी क्षेत्रका साथै लुम्बिनी र सुदूरपश्चिम प्रदेशको तराई क्षेत्रमा आंशिक बादल लागेको छ । तराई भू-भागका थोरै स्थानमा […]",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Himpat_karnali3.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T00:50:17+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078801/partial-influence-of-westerly-winds-possibility-of-rain-and-snowfall-in-the-himalayan-region",
+      "category": "national"
+    },
+    {
+      "title": "पश्चिमी वायुको आंशिक प्रभाव कायमै, आज यी ६ प्रदेशमा वर्षा र हिमपातको सम्भावना",
+      "description": "काठमाडौँ । हाल नेपालमा पश्चिमी वायुको आंशिक प्रभाव रहेको मौसम पूर्वानुमान महाशाखाले जनाएको छ । जसको प्रभावले लुम्बिनी, कर्णाली र सुदूरपश्चिम प्रदेशका हिमाली क्षेत्रमा साधरणतया बादल लागेको छ । बाँकी देशको हिमाली तथा पहाडी क्षेत्रका",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/himpat-mustang-1_yFdLjlyqe1.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T00:47:23+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612246/partial-influence-of-westerly-winds-persists-possibility-of-rain-and-snowfall-in-these-6-provinces-today",
+      "category": "national"
+    },
+    {
+      "title": "सिरियामा इजरायली सेनाको आक्रमणमा ४ नेपाली शान्ति सैनिकको मृत्यु, १२ घाइते",
+      "description": "सिरियाको दक्षिणी क्षेत्रमा पर्ने गोलान हाइट्सस्थित संयुक्त राष्ट्रसंघीय शान्ति मिसनको शिविरमा इजरायली सेनाले गरेको गोलाबारीमा चार नेपाली शान्ति सैनिकको मृत्यु भएको छ । घटनामा अन्य १२ जना नेपाली शान्ति सैनिक घाइते भएका छन् ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/UN-peacekeepers.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T00:41:57+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078796/4-nepali-peacekeepers-killed-12-injured-in-israeli-military-attack-in-syria",
+      "category": "national"
+    },
+    {
+      "title": "कस्तो रहला तपाईँको आजको दिन ? हेर्नुहोस् राशिफल",
+      "description": "वि.सं.२०८३ साल पौष २ गते । बिहीबार । ईश्वी सन् २०२६ डिसेम्बर १७ तारिख । नेपाल संवत् ११४७ । रौद्र संवत्सर । दक्षिणायन । हेमन्त ऋतु । श्रीशाके १९४८ । मंसिर शुक्लपक्ष । तिथि–अष्टमी, बेलुकी",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/horoscope_wraKHnbZ5T.jpg",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T00:35:21+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612244/how-was-your-day-today-check-your-horoscope",
+      "category": "national"
+    },
+    {
+      "title": "सिरियामा इजरायली सेनाको आक्रमण, चार नेपाली शान्ति सेनाको मृत्यु",
+      "description": "सिरिया । दक्षिणी सिरियाको गोलान हाइट्सस्थित संयुक्त राष्ट्रसंघीय शान्ति सैनिकको शिविरमा इजरायली सेनाले गरेको तोप आक्रमणमा चार नेपाली शान्ति सैनिकको मृत्यु भएको छ। संयुक्त राष्ट्रसंघका अधिकारीले बुधबार भएको घटनामा चार नेपाली सैनिक मारिएको पुष्टि गरेका",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/c5bcdb40-f97e-11f1-857b-116d6e26972cjpg_i7vdP6GhYz.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-17T00:24:13+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612243/israeli-military-attack-in-syria-four-nepali-peacekeepers-killed",
+      "category": "national"
+    },
+    {
+      "title": "सरकारी सवारी अनावश्यक प्रयोग र इन्धन दुरुपयोग रोक्न कागजी कुपन बन्द, अब डिजिटल लगबुक अनिवार्य",
+      "description": "",
+      "imageUrl": "",
+      "sourceLogo": "https://www.techpana.com/favicon.ico",
+      "sourceName": "टेकपाना",
+      "publishedTime": "2026-12-17T00:00:00+00:00",
+      "articleUrl": "https://techpana.com/government-digital-record-system-implementation/",
+      "category": "technology"
+    },
+    {
+      "title": "जेनेरेटिभ एआईसम्बन्धी निःशुल्क अनलाइन ‘एआई वीक’ आयोजना गर्दै ब्रोडवे इन्फोसिस",
+      "description": "",
+      "imageUrl": "",
+      "sourceLogo": "https://www.techpana.com/favicon.ico",
+      "sourceName": "टेकपाना",
+      "publishedTime": "2026-12-17T00:00:00+00:00",
+      "articleUrl": "https://techpana.com/broadway-infosis-free-ai-week/",
+      "category": "technology"
+    },
     {
       "title": "पोखरा एयरपोर्ट पर 7.660 किलो सोने जैसा संदिग्ध पदार्थ बरामद, चार चीनी महिलाएं गिरफ्तार; दुबई से फ्लाइट के जरिए पहुंची थीं महिलाएं, 26 कैप्सूल बनाकर शरीर और सामान में छिपाया था पदार्थ; सीमा शुल्क कार्यालय को सौंपने की तैयारी",
       "description": "‘हाड़ा’ विकास सिंह पोखरा (नेपाल) : नेपाल के पोखरा अंतरराष्ट्रीय विमानस्थल पर सुरक्षा एजेंसियों ने तस्करी के संदेह में बड़ी कार्रवाई करते हुए चार चीनी महिलाओं को गिरफ्तार किया है। इनके कब्जे से कुल 7 किलो 660 ग्राम पीले रंग का सोने जैसा दिखने वाला अर्धठोस संदिग्ध पदार्थ बरामद हुआ है। प्रारंभिक जानकारी के अनुसार, ... Read more The post पोखरा एयरपोर्ट पर 7.660 ",
@@ -267,16 +1237,6 @@
       "category": "national"
     },
     {
-      "title": "सिरियामा 'भुलवश भएको' भनिएको इजरेली हमलामा कम्तीमा दुई नेपाली शान्ति सैनिकको मृत्यु १२ जना घाइते, इजरेलद्वारा नेपालसमक्ष क्षमायाचना",
-      "description": "सिरियामा इजरेलले 'भुलवश' भएको भनेको आक्रमणमा त्यहाँ कार्यरत नेपाली शान्ति सैनिकको मृत्यु भएको अधिकारीहरूले बताएका छन्।",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/03ae/live/0b1f6910-f96f-11f1-a177-cdd300155b36.jpg",
-      "sourceLogo": "http://feeds.bbci.co.uk/favicon.ico",
-      "sourceName": "feeds.bbci.co.uk",
-      "publishedTime": "2026-12-16T16:46:08+00:00",
-      "articleUrl": "https://www.bbc.com/nepali/articles/c65y1nn4dgedo?at_medium=RSS&at_campaign=rss",
-      "category": "national"
-    },
-    {
       "title": "१० हजार लगानीबाट करोडौँको व्यवसाय, ५२ जनालाई रोजगारी दिँदै डिल्लीराज",
       "description": "धनगढी । कैलालीको गोदावरी नगरपालिका–३, मालाखेतीका डिल्लीराज जोशी व्यावसायिक च्याउखेतीबाट सफल उद्यमी बनेका छन् । १७ वर्षअघि १० हजार रुपैयाँ लगानीबाट सुरु गरेको च्याउखेती विस्तार गर्दै उनले अहिले करोडौँ रुपैयाँको व्यवसाय सञ्चालन गरिरहेका छन् । जोशीले हाल मालाखेतीमा त्रिपुरा मसरुम एग्रो एण्ड हाउस फार्म सञ्चालन गरी च्याउ उत्पादन तथा बिक्री गर्दै आएका छन् । सामान्",
       "imageUrl": "",
@@ -427,7 +1387,7 @@
       "category": "national"
     },
     {
-      "title": "राष्ट्रिय खेलकुदमा नयाँभन्दा पुरानै स्टारको दबदबा",
+      "title": "दशौँ राष्ट्रिय खेलकुदमा नयाँभन्दा पुरानै स्टारको दबदबा",
       "description": "दशौं राष्ट्रिय खेलकुदमा पुरानै अनुहारले आफ्नो वर्चस्व कायम राखे । लामो समयदेखि राष्ट्रिय तथा अन्तर्राष्ट्रिय प्रतियोगितामा प्रतिस्पर्धा गर्दै आएका खेलाडीले पदक तालिकामा प्रभाव जमाए ।",
       "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/national-games-feat.jpeg",
       "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
@@ -614,16 +1574,6 @@
       "sourceName": "अनलाइनखबर",
       "publishedTime": "2026-12-16T15:49:17+00:00",
       "articleUrl": "https://www.onlinekhabar.com/2026/12/2078749/sosify-receives-10-million-rupees-investment-from-shark-tank-nepal",
-      "category": "national"
-    },
-    {
-      "title": "भक्तपुरबाट सडकमा आश्रित सात बालकको उद्धार",
-      "description": "काठमाडौं, पुस १ गते । सडक बालबालिकामुक्त नेपाल निर्माण गर्ने सरकारको प्रतिबद्धताअनुरूप सडकमा आश्रित बालबालिकाको उद्धार, संरक्षण तथा पुनःस्थापनालाई उच्च प्राथमिकतामा राखेर काम भइरह...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/396741/conversions/3722ed7e-1ebb-4171-9e9b-dd36cf1b9978-original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-12-16T15:45:35+00:00",
-      "articleUrl": "https://gorkhapatraonline.com/news/232917",
       "category": "national"
     },
     {
@@ -1504,7 +2454,7 @@
       "sourceName": "अनलाइनखबर",
       "publishedTime": "2026-12-16T12:28:14+00:00",
       "articleUrl": "https://www.onlinekhabar.com/2026/12/2078605/49-percent-shares-of-budhi-gandaki-to-be-offered-to-the-public",
-      "category": "national"
+      "category": "business"
     },
     {
       "title": "प्रस्तावित डाटा सेन्टर: नेपालले थेग्न नसक्ने भार",
@@ -1564,7 +2514,7 @@
       "sourceName": "अनलाइनखबर",
       "publishedTime": "2026-12-16T12:17:01+00:00",
       "articleUrl": "https://www.onlinekhabar.com/2026/12/2078585/emphasis-on-private-sector-collaboration-to-expand-trade-and-investment-among-bimstec-member-countries",
-      "category": "national"
+      "category": "business"
     },
     {
       "title": "विशेष अधिवेशनको औचित्य पुष्टि गर्ने सरकारको चुनौती सामना गर्न तयार छौं : प्रचण्ड",
@@ -1594,7 +2544,7 @@
       "sourceName": "अनलाइनखबर",
       "publishedTime": "2026-12-16T12:06:56+00:00",
       "articleUrl": "https://www.onlinekhabar.com/2026/12/2078571/only-9-percent-development-expenditure-in-5-months-general-expenditure-exceeds-4-trillion",
-      "category": "national"
+      "category": "business"
     },
     {
       "title": "उमेर बढ्दैन बद्री पंगेनीको, पुगे ३१ वर्ष !",
@@ -1604,7 +2554,7 @@
       "sourceName": "अनलाइनखबर",
       "publishedTime": "2026-12-16T12:06:51+00:00",
       "articleUrl": "https://www.onlinekhabar.com/2026/12/2078568/badri-pangeni-is-not-getting-older-she-has-reached-31-years",
-      "category": "national"
+      "category": "entertainment"
     },
     {
       "title": "विधिसम्मत महाधिवेशन गरेका छौं, आधिकारिक कांग्रेस हामी नै हौं : डा. प्रकाशशरण महत",
@@ -1654,7 +2604,7 @@
       "sourceName": "अनलाइनखबर",
       "publishedTime": "2026-12-16T11:55:33+00:00",
       "articleUrl": "https://www.onlinekhabar.com/2026/12/2078566/borrowers-above-rs-100-million-can-open-a-current-account",
-      "category": "national"
+      "category": "business"
     },
     {
       "title": "४० वर्षे घर कर्जा सीमा ३ करोड",
@@ -1664,7 +2614,7 @@
       "sourceName": "अनलाइनखबर",
       "publishedTime": "2026-12-16T11:49:41+00:00",
       "articleUrl": "https://www.onlinekhabar.com/2026/12/2078563/40-year-home-loan-limit-of-rs-30-million",
-      "category": "national"
+      "category": "business"
     },
     {
       "title": "आईपीएल छाडेका मार्श, लिभिङस्टोन र जान्सनलाई आजीवन प्रतिबन्धको चेतावनी",
@@ -1684,7 +2634,7 @@
       "sourceName": "अनलाइनखबर",
       "publishedTime": "2026-12-16T11:46:21+00:00",
       "articleUrl": "https://www.onlinekhabar.com/2026/12/2078532/royal-enfields-hunterhood-in-kathmandu-a-gathering-from-music-to-art-and-sports",
-      "category": "national"
+      "category": "business"
     },
     {
       "title": "ऋणमाथि ऋण थपिँदैः एडिबीको ५० मिलियन डलर ऋण स्वीकार गर्ने सरकारको निर्णय, कहाँ प्रयोग हुन्छ ?",
@@ -1704,7 +2654,7 @@
       "sourceName": "अनलाइनखबर",
       "publishedTime": "2026-12-16T11:39:40+00:00",
       "articleUrl": "https://www.onlinekhabar.com/2026/12/2078548/bigg-boss-20-winner-will-get-5-million-rupees-grand-finale-on-december-20",
-      "category": "national"
+      "category": "entertainment"
     },
     {
       "title": "युनाइटेड सिमेन्ट्सको उपभोक्ता योजना सार्वजनिक, सिमेन्ट खरिदमा नगद फिर्तादेखि मोटरसाइकलसम्म जित्ने अवसर",
@@ -3707,16 +4657,6 @@
       "category": "national"
     },
     {
-      "title": "यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
-      "description": "काठमाडौं । नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैंकका अनुसार अमेरिकी डलर एकको खरिददर १४६ रुपैयाँ ८९ पैसा र बिक्रीदर १४७ रुपैयाँ ४९ पैसा निर्धारण गरिएको छ । युरोपियन युरो एकको खरिददर १५७ रुपैयाँ ७८ पैसा र बिक्रीदर १५८ रुपैयाँ ४३ पैसा, युके पाउन्ड स्ट्रलिङ एकको खरिददर १८८ ...",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-16T00:55:18+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/here-are-the-foreign-currency-exchange-rates-for-today",
-      "category": "national"
-    },
-    {
       "title": "समावेदनपछि राष्ट्रपतिद्वारा संसद् अधिवेशन आह्वान, २०७२ सालमा संविधान जारी भएपछि पहिलो अभ्यास",
       "description": "काठमाडौं । अध्यादेशमार्फत कानुन संशोधन गर्दै अघि बढेको सरकारलाई संसदीय परीक्षणको दायरामा ल्याउने विपक्षी दलहरूको प्रयासले संवैधानिक बाटो पाएको छ । संसद्को हिउँदे अधिवेशन बोलाउन आनाकानी गर्दै आएको सरकारलाई विपक्षी सांसदहरूले संवैधानिक प्रावधान प्रयोग गरेर दबाब दिएपछि राष्ट्रपति रामचन्द्र पौडेलले ८ पुसदेखि प्रतिनिधिसभाको अधिवेशन आह्वान गरेका छन् । विपक्षी सांस",
       "imageUrl": "",
@@ -3725,16 +4665,6 @@
       "publishedTime": "2026-12-16T00:50:54+00:00",
       "articleUrl": "https://rajdhanidaily.com/id/153133/",
       "category": "politics"
-    },
-    {
-      "title": "आजको मौसम : हिमाली क्षेत्रमा हल्का वर्षा र हिमपातको सम्भावना",
-      "description": "काठमाडौं । हाल नेपालमा पश्चिमी वायुको आंशिक प्रभाव रहेको छ । मौसम पूर्वानुमान महाशाखाका अनुसार देशका हिमाली तथा पहाडी क्षेत्रमा आंशिक बादल लागेको छ । उपत्यका र खोँचहरूका साथै तराई भू–भागका धेरै स्थानमा हुस्सु र कुहिरो लागेको छ । आज दिउँसो देशको हिमाली क्षेत्रमा साधारणतया बादल लाग्नेछ भने पहाडी क्षेत्रमा आंशिक बादल लाग्नेछ । सुदूरपश्चिम ...",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-16T00:48:04+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/todays-weather-light-rain-and-snowfall-likely-in-the-himalayan-region",
-      "category": "national"
     },
     {
       "title": "आज हिमाली क्षेत्रमा वर्षा र हिमपातको सम्भावना",
@@ -4095,936 +5025,6 @@
       "publishedTime": "2026-12-15T15:51:05+00:00",
       "articleUrl": "https://www.onlinekhabar.com/2026/12/2077707/speaker-secretary-general-clash-on-the-stage-of-parliament",
       "category": "politics"
-    },
-    {
-      "title": "टेकु अस्पतालमा इएमआर प्रणाली विस्तार",
-      "description": "२९ मंसिर, काठमाडौं । सार्वजनिक स्वास्थ्य सेवालाई प्रविधिमैत्री बनाउने प्रयासअन्तर्गत टेकुस्थित शुक्रराज ट्रपिकल तथा सरुवा रोग अस्पतालमा विद्युतीय स्वास्थ्य अभिलेख (इएमआर) प्रणाली विस्तार गरिएको छ । अस्पतालका अधिकांश शाखालाई एउटै डिजिटल प्रणालीमा आबद्ध गर्दै हालसम्म एक लाखभन्दा बढी बिरामीको स्वास्थ्य विवरण डिजिटल रूपमा सुरक्षित गरिएको छ । प्रधानमन्त्री तथा मन",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2021/05/Teku-Hospital.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T15:50:30+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078008/expansion-of-emr-system-in-teku-hospital",
-      "category": "national"
-    },
-    {
-      "title": "सूचकहरू सबल भएको अर्थतन्त्र किन सुस्त ?",
-      "description": "वित्तीय प्रणालीमा अधिक तरलतासँगै न्यून ब्याजदर हुँदासमेत आर्थिक गतिविधि नबढ्दा कर्जा मागमा अपेक्षित सुधार आउन सकेको छैन ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T15:49:47+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077977/why-is-the-economy-sluggish-despite-strong-indicators",
-      "category": "business"
-    },
-    {
-      "title": "काठमाडौं महानगरको लक्ष्य शून्य बेरुजु हो : कार्यवाहक मेयर डंगोल",
-      "description": "महानगरले सुक्खा फोहोर बिक्री तथा पुन: प्राप्तिबाट गत आर्थिक वर्ष ७० लाख रुपैयाँ आम्दानी गरेको डंगोलले बताइन् ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Sunita-Dangol.jpeg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T14:44:47+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077969/kathmandu-metropolitan-citys-goal-is-zero-waste-acting-mayor-dangol",
-      "category": "business"
-    },
-    {
-      "title": "एक्सट्रिम अर्जुन ट्रफीको मुख्य प्रायोजक",
-      "description": "",
-      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/c4cc40f2-db71-4d0c-850f-1f6e9640e622-1797345708.jpeg",
-      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
-      "sourceName": "हाम्रो खेलकुद",
-      "publishedTime": "2026-12-15T14:41:57+00:00",
-      "articleUrl": "https://www.hamrokhelkud.com/detail/175806",
-      "category": "sports"
-    },
-    {
-      "title": "तातोपानी नाका बुधबारदेखि ८ दिन खुल्ने",
-      "description": "परराष्ट्र मन्त्रालयले उद्योग, वाणिज्य तथा आपूर्ति मन्त्रालय र भन्सार विभागलाई यसबारे जानकारी गराएको छ ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T14:35:25+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077965/tatopani-border-crossing-to-open-for-8-days-from-wednesday",
-      "category": "business"
-    },
-    {
-      "title": "काम गर्न नसक्ने कर्मचारी लक्षित गर्दै ऊर्जामन्त्रीले भने- जिम्मेवारी छाड्नुस्",
-      "description": "ऊर्जामन्त्री श्रेष्ठले मन्त्रालयको कमजोर कार्यसम्पादनप्रति असन्तुष्टि जनाएका हुन् ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/0c3d7cc3-45d9-48d5-88f2-27ec26e40f75.jpeg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T14:23:04+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077958/energy-minister-targets-employees-who-are-unable-to-work-says-abandon-your-responsibilities",
-      "category": "business"
-    },
-    {
-      "title": "ट्रम्पले जी२० सम्मेलनमा भने- 'मलाई केही नेताहरू मन पर्दैनन्'",
-      "description": "अमेरिकामा जारी जी२० सम्मेलनमा बोल्दै राष्ट्रपति डोनल्ड ट्रम्पले आफूलाई जी२० राष्ट्रहरूका केही नेताहरू मन नपर्ने खुलासा गरेका छन्।",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/368f/live/0df6c050-f890-11f1-a11e-7d1d67700488.jpg",
-      "sourceLogo": "http://feeds.bbci.co.uk/favicon.ico",
-      "sourceName": "feeds.bbci.co.uk",
-      "publishedTime": "2026-12-15T14:08:10+00:00",
-      "articleUrl": "https://www.bbc.com/nepali/watch/c6pqrg7dpl14o?at_medium=RSS&at_campaign=rss",
-      "category": "national"
-    },
-    {
-      "title": "पुस १ देखि बिजुलीको बिलमा नयाँ व्यवस्था, १५० युनिटसम्म भ्याट नलाग्ने",
-      "description": "बैंकिङ खबर / घरायसी विद्युत् उपभोक्ताले पुस १ गतेदेखि बिजुलीको बिलमा तिर्दै आएको मूल्य अभिवृद्धि कर (भ्याट) मा राहत पाउने भएका छन्। सरकारले मासिक १५० युनिटसम्म विद्युत् खपत गर्ने घरायसी ग्राहकलाई भ्याट नलाग्ने र त्यसभन्दा बढी खपत गर्ने ग्राहकका लागि ५ प्रतिशतबाट घटाएर १ प्रतिशत मात्र भ्याट कायम गर्ने निर्णय गरेको छ। अर्थ मन्त्रालयले मंसिर […] The post पुस १ ",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-12-15T13:51:28+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/171397",
-      "category": "business"
-    },
-    {
-      "title": "विदेशी मुद्रा सञ्चितिमा उछाल, ४२ खर्ब नाघ्यो; १६.९ महिनाको आयात धान्ने",
-      "description": "बैंकिङ खबर / नेपालको विदेशी विनिमय सञ्चिति ४२ खर्ब रुपैयाँ नाघेको छ । नेपाल राष्ट्र बैंकले सार्वजनिक गरेको चालु आर्थिक वर्ष २०८३/८४ को पहिलो चार महिनाको आर्थिक तथा वित्तीय अवस्थासम्बन्धी प्रतिवेदनअनुसार कात्तिक मसान्तसम्म मुलुकको कुल विदेशी विनिमय सञ्चिति ४२ खर्ब १७ अर्ब ७ करोड रुपैयाँ पुगेको हो । गत असार मसान्तमा ३८ खर्ब ९७ अर्ब ६७ […] The post विदेशी मुद्र",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-12-15T13:42:51+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/171392",
-      "category": "business"
-    },
-    {
-      "title": "श्रम प्रशासनमा स्नातकोत्तर गर्नेलाई श्रम मन्त्रालयले छात्रवृत्ति दिने",
-      "description": "छात्रवृत्तिका लागि विद्यार्थी छनोट गर्दा प्राप्ताङ्कका आधारमा महिला तथा पुरुषको समानुपातिक प्रतिनिधित्व सुनिश्चित गरिने छ ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/06/Sram-Mantralaya-scaled.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T13:37:46+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077928/the-ministry-of-labor-will-provide-scholarships-to-those-pursuing-a-masters-degree-in-labor-administration",
-      "category": "business"
-    },
-    {
-      "title": "गरुडामा क्रेनको चपेटामा परेर १० वर्षीय बालकको मृत्यु, घटनास्थलमा तनाव",
-      "description": "रौतहट। रौतहटको गरुडामा भारी उपकरण सञ्चालनका क्रममा भएको दुर्घटनाले एक बालकको ज्यान लिएको छ। श्रीराम सुगर मिल्सको मुख्य गेटअगाडि मंगलबार अपराह्न लोडर क्रेनको चपेटामा परेर १० वर्षीय बालकको घटनास्थलमै मृत्यु भएपछि क्षेत्र शोक र तनावमा परिणत भएको हो । गरुडा नगरपालिका–४ स्थित गौर–चन्द्रनिगाहपुर सडकखण्डमा रहेको सुगर मिलको गेटअगाडि अपराह्न करिब ४ बजे दुर्घटना भएको ",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-15T13:37:12+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/garudama-krenko-chapetama-parer-10-varshiy-balakko-mrityu-ghatanasthalma-tanav",
-      "category": "national"
-    },
-    {
-      "title": "डीडीसीका निमित्त उपमहाप्रबन्धकसहित ६ जना पक्राउ",
-      "description": "काठमाडौं । दुग्ध विकास संस्थान (डीडीसी) का निमित्त उपमहाप्रबन्धकसहित ६ जना पक्राउ परेका छन् । नेपाल प्रहरीको केन्द्रीय अनुसन्धान ब्यूरो (सीआईबी) ले गैरकानुनी रूपमा आर्थिक लाभ लिई संस्थालाई गम्भीर हानिनोक्सानी पुर्‍याएको आरोपमा डीडीसीका निमित्त उपमहाप्रबन्धक चितवनको भरतपुर महानगरपालिका–६ स्थायी घर भई हाल ५७ वर्षीय राजेन्द्र प्रसाद अधिकारी, सिराहाको साबिक राजप",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-15T13:19:39+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/didisika-nimitta-upamahaprabandhakasahit-6-jana-pakrau",
-      "category": "national"
-    },
-    {
-      "title": "हाम्रो खेलकुदकर्मी वाईबा बागमती गोल्डकपमा सम्मानित",
-      "description": "",
-      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/9dfc9d8c-e40d-47cf-843e-53296db3c25c-1797339677.jpeg",
-      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
-      "sourceName": "हाम्रो खेलकुद",
-      "publishedTime": "2026-12-15T13:02:24+00:00",
-      "articleUrl": "https://www.hamrokhelkud.com/detail/175805",
-      "category": "sports"
-    },
-    {
-      "title": "नेपाल एसबीआईका सेयरधनीलाई ८.२५% लाभांश, बोनस र नगद कति ?",
-      "description": "बैंकिङ खबर / नेपाल एसबीआई बैंकका सेयरधनीले चुक्ता पुँजीको ८.२५ प्रतिशत लाभांश पाउने भएका छन् । बैंकको ३३औँ वार्षिक साधारणसभाले आर्थिक वर्ष २०८२/८३ को मुनाफाबाट ३.४० प्रतिशत बोनस सेयर र ४.८५ प्रतिशत नगद लाभांश वितरण गर्ने प्रस्ताव पारित गरेको हो । मंगलबार काठमाडौंको भद्रकालीस्थित त्रिभुवन आर्मी अफिसर्स क्लबमा सम्पन्न साधारणसभाले सञ्चालक समितिको प्रतिवेदनसहित ",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-12-15T13:00:38+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/171389",
-      "category": "business"
-    },
-    {
-      "title": "बैंकहरूको कर्जा ब्याजदर घट्यो १ प्रतिशत विन्दु",
-      "description": "कर्जाको न्यून माग र वित्तीय प्रणालीमा अधिक तरलता भएसँगै कर्जाको ब्याजदर पनि घटेको हो ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T12:57:22+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077908/bank-lending-interest-rates-reduced-by-1-percentage-point",
-      "category": "business"
-    },
-    {
-      "title": "चार महिनामै बैंकबाट २ खर्ब कर्जा प्रवाह, प्राथमिक पुँजी ९.५३ प्रतिशत",
-      "description": "बैंकिङ खबर / चालु आर्थिक वर्ष २०८३/८४ को पहिलो चार महिनामा बैंक तथा वित्तीय संस्थाहरूबाट निजी क्षेत्रमा करिब २ खर्ब रुपैयाँ कर्जा प्रवाह भएको छ । नेपाल राष्ट्र बैंकले सार्वजनिक गरेको कात्तिक मसान्तसम्मको तथ्याङ्कअनुसार समीक्षा अवधिमा निजी क्षेत्रतर्फको कर्जा १ खर्ब ९६ अर्ब ७४ करोड रुपैयाँले बढेको हो । राष्ट्र बैंकका अनुसार चार महिनामा निजी क्षेत्रतर्फको […] ",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-12-15T12:49:40+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/171384",
-      "category": "business"
-    },
-    {
-      "title": "राष्ट्रपतिले आह्वान गरे संसद्को हिउँदे अधिवेशन",
-      "description": "काठमाडौं । राष्ट्रपति रामचन्द्र पौडेलले आगामी पुस ८ गते बुधबारका लागि प्रतिनिधि सभाको अधिवेशन आह्वान गरेका छन् । राष्ट्रपतिको कार्यालयले मंगलबार विज्ञप्ति जारी गर्दै पुस ८ गते दिउँसो २ बजे संघीय संसद् भवनमा बस्नेगरी अधिवेशन आह्वान गरिएको जानकारी दिएको हो । प्रतिनिधि सभाका सम्पूर्ण सदस्य संख्याको एक चौथाइभन्दा बढी सदस्यहरूले मंसिर २८ गते अधिवेशन आह्वानका ...",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-15T12:42:19+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/president-calls-for-winter-session-of-parliament",
-      "category": "politics"
-    },
-    {
-      "title": "बीमा ऐन संशोधनपछि जोखिम व्यवस्थापनमा नयाँ बाटो, पुनर्बीमाको विकल्प खुला",
-      "description": "बैंकिङ खबर / बीमा कम्पनीहरूले जोखिम व्यवस्थापनका लागि परम्परागत पुनर्बीमामा मात्रै निर्भर रहनुपर्ने अवस्थालाई परिवर्तन गर्ने गरी सरकारले बीमा ऐनमा नयाँ व्यवस्था थप गरेको छ । बीमा ऐन, २०७९ संशोधन गर्दै बीमकलाई पुनर्बीमाबाहेक वैकल्पिक वित्तीय उपकरणमार्फत जोखिम हस्तान्तरण गर्न सक्ने व्यवस्था गरिएको हो । ‘अर्थ सम्बन्धी केही नेपाल ऐनलाई संशोधन गर्ने अध्यादेश, २०८",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-12-15T12:34:19+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/171381",
-      "category": "business"
-    },
-    {
-      "title": "विदेशमा ‘लगइन’ नभएकोबारे बोल्यो इसेवा, सेवा सुचारु गर्ने प्रयास भईरहेको दाबी !",
-      "description": "काठमाडौँ । इसेवाले विदेशमा लगइन नहुने समस्या समाधानका लागि प्रयास भइरहेको दाबी गरेको छ । मंगलबार ग्राहकका लागि एक सन्देश जारी गर्दै इसेवाले यस्तो जनाएको हो । इसेवाले विदेशमा रहेका प्रयोगकर्ताका लागि रोकिएको सेवा छिट्टै सूचना गर्ने गरी काम भइरहेको जनाएको छ । त्यस्तै, इसेवाले सिस्टमको सुरक्षा र विश्वसनियता थप सुनिश्चित गर्न अन्तराष्ट्रिय स्तरका साइबर Continue ",
-      "imageUrl": "https://media.arthasarokar.com/uploads/2025/01/esewa-1.jpg",
-      "sourceLogo": "https://arthasarokar.com/favicon.ico",
-      "sourceName": "अर्थ सरोकार",
-      "publishedTime": "2026-12-15T12:33:46+00:00",
-      "articleUrl": "https://arthasarokar.com/2026/12/eisewa-spoke-about-not-being-login-abroad-claiming-efforts-are-underway-to-streamline-the-service.html",
-      "category": "business"
-    },
-    {
-      "title": "विपक्षीको मागबमोजिम संसद् अधिवेशन बोलाइयो, छलफलका विषय केके",
-      "description": "प्रमुख विपक्षीसहित प्रतिनिधिसभामा प्रतिनिधित्व गर्ने विभिन्न दलका सांसदहरूले नेपालको संविधानको धारा ९३ को उपधारा ३ बमोजिम संसद्को अधिवेशन माग गर्दै समावेदन दर्ता गराएका थिए।",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3974/live/eb5acf30-f882-11f1-9aef-8f395e25563d.jpg",
-      "sourceLogo": "http://feeds.bbci.co.uk/favicon.ico",
-      "sourceName": "feeds.bbci.co.uk",
-      "publishedTime": "2026-12-15T12:32:52+00:00",
-      "articleUrl": "https://www.bbc.com/nepali/articles/cmn80w9vz247o?at_medium=RSS&at_campaign=rss",
-      "category": "politics"
-    },
-    {
-      "title": "तीन तहको सरकारका खातामा ४ खर्ब नगद मौज्दात",
-      "description": "२९ मंसिर, काठमाडौं । नेपाल सरकारका विभिन्न खातामा ३ खर्ब ९९ अर्ब ६० करोड रुपैयाँ बराबर नगद मौज्दात रहेको पाइएको छ । यो रकम प्रदेश र स्थानीय सरकारका खातामा रहेको समेत जोडेर हो । नेपाल राष्ट्र बैंकले मंगलबार सार्वजनिक गरेको देशको वर्तमान आर्थिक तथा वित्तीय स्थिति प्रतिवेदन अनुसार २०८३ असार मसान्तसम्म यस्तो मौज्दात २ खर्ब […]",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T12:23:12+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077863/4-trillion-cash-balance-in-the-accounts-of-the-three-levels-of-government",
-      "category": "business"
-    },
-    {
-      "title": "गण्डकी प्रदेशले माग्यो मासु निरीक्षक",
-      "description": "इच्छुक पशु चिकित्सकले आवश्यक कागजात सहित सम्बन्धित जिल्लास्थित भेटेरिनरी अस्पताल तथा पशु सेवा कार्यालय वा कृषि तथा पशु विकास कार्यालयमा निवेदन बुझाउन सक्नेछन् ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2016/07/meat_anugaman5.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T12:17:10+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077857/gandaki-province-seeks-meat-inspector-veterinarian",
-      "category": "business"
-    },
-    {
-      "title": "४ महिनामा नेपालमा ८ खर्ब ४७ अर्ब रेमिट्यान्स भित्रियो, विदेश जानेको संख्या २ लाख ७० हजार नाघ्यो",
-      "description": "काठमाडौँ । चालु आर्थिक वर्षको पहिलो ४ महिना (साउनदेखि कार्तिकसम्म)मा नेपालमा करिब ८ खर्ब रेमिट्यान्स भित्रिएको छ । यसअवधिमा नेपालमा ८ खर्ब ४७ अर्ब ५५ करोड रुपैयाँ रेमिट्यान्स नेपाल भित्रिएको हो । चालु आर्थिक वर्षको कात्तिक महिनामा मात्रै १ खर्ब ४३ अर्ब ८६ करोड रुपैयाँ रेमिट्यन्स नेपाल भित्रिएको छ । अघिल्लो वर्षको सोही महिनामा १ Continue reading \"४ महिनामा ने",
-      "imageUrl": "https://media.arthasarokar.com/uploads/2026/07/remittance.jpg",
-      "sourceLogo": "https://arthasarokar.com/favicon.ico",
-      "sourceName": "अर्थ सरोकार",
-      "publishedTime": "2026-12-15T12:16:24+00:00",
-      "articleUrl": "https://arthasarokar.com/2026/12/in-4-months-8-47-trillion-remittances-entered-nepal-and-the-number-of-people-going-abroad-exceeded-270000.html",
-      "category": "business"
-    },
-    {
-      "title": "विश्वभर सुन थुपार्ने होड, अस्ट्रेलियाले बेच्यो आधा भण्डार",
-      "description": "बैंकिङ खबर / विश्वका अधिकांश केन्द्रीय बैंकले सुनको मौज्दात बढाइरहेका बेला अस्ट्रेलियाको केन्द्रीय बैंकले भने आफ्नो सुन भण्डारको झन्डै आधा हिस्सा बिक्री गरेको छ । रिजर्भ बैंक अफ अस्ट्रेलिया (आरबीए) ले करिब ३६ मेट्रिक टन सुन बिक्री गरेर त्यसबाट प्राप्त ७ अर्ब २० करोड अस्ट्रेलियन डलर विदेशी मुद्रा सञ्चितिमा राखेको जनाएको छ । आरबीएका सहायक […] The post विश्वभर ",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-12-15T12:16:17+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/171378",
-      "category": "business"
-    },
-    {
-      "title": "'कोरिया-नेपाल जलवायु परिवर्तन तथा हरित प्रविधि सेमिनार २०२६' काठमाडौं सम्पन्न",
-      "description": "कार्यक्रममा कोरिया र नेपाल दुवै देशका सरकारी तथा निजी क्षेत्रका सरोकारवालाहरू भेला भई जलवायु परिवर्तनका मुद्दाहरूमा सहकार्यलाई अझ सुदृढ बनाउने उपायहरूबारे गहन छलफल गरिएको छ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.setopati.com/favicon.ico",
-      "sourceName": "सेतोपाटी",
-      "publishedTime": "2026-12-15T12:14:29+00:00",
-      "articleUrl": "https://www.setopati.com/kinmel/medical/404911",
-      "category": "national"
-    },
-    {
-      "title": "आगामी माघ २ र ३ गते ‘द होटल एक्स्पो २०२७’ आयोजना हुने",
-      "description": "",
-      "imageUrl": "https://www.news24nepal.com/uploads/posts/40052b23-b00a-4887-896b-7178eee6ed7f-1797336799.jpg",
-      "sourceLogo": "https://www.news24nepal.com/favicon.ico",
-      "sourceName": "न्यूज २४ नेपाल",
-      "publishedTime": "2026-12-15T12:13:43+00:00",
-      "articleUrl": "https://www.news24nepal.com/detail/14264",
-      "category": "national"
-    },
-    {
-      "title": "निर्यात ४३.५ प्रतिशतले बढ्दा व्यापार घाटा २९.७ प्रतिशतले वृद्धि",
-      "description": "काठमाडौं: चालु आर्थिक वर्ष २०८३/८४ को पहिलो चार महिनामा नेपालको कुल वस्तु निर्यात ४३.५ प्रतिशतले बढेको छ। नेपाल राष्ट्र बैंकले मंगलबार सार्वजनिक गरेको प्रतिवेदनअनुसार यस अवधिमा कुल १ खर्ब ३४ अर्ब १५ करोड रुपैयाँ बराबरको वस्तु निर्यात भएको छ। प्रतिवेदनका अनुसार भारततर्फ ४७.३ प्रतिशत, चीनतर्फ २३६.९ प्रतिशत र अन्य मुलुकतर्फ २२.७ प्रतिशतले निर्यात वृद्धि भएको […",
-      "imageUrl": "",
-      "sourceLogo": "https://nepalnews.com/favicon.ico",
-      "sourceName": "नेपालन्युज",
-      "publishedTime": "2026-12-15T12:13:33+00:00",
-      "articleUrl": "https://nepalnews.com/2026/12/15/exports-increase-by-43-5-percent-while-trade-deficit-increases-by-29-7-percent/",
-      "category": "business"
-    },
-    {
-      "title": "भरतपुर महानगरले तीन हजार बढी व्यक्तिलाई दिँदैछ सिपमूलक तालिम",
-      "description": "चितवनको भरतपुर महानगरपालिकाले चालु आर्थिक बर्षमा ३ हजार ३ सय ८८ जनलाई सिपमूलक निशुल्क तालिम दिने भएको छ ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/bharatpur-mahanagar.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T12:12:36+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077854/bharatpur-metropolitan-city-is-providing-skill-based-training-to-more-than-3000-people",
-      "category": "national"
-    },
-    {
-      "title": "४ महिनामा निजी क्षेत्रतर्फको कर्जा २ खर्ब बढ्यो",
-      "description": "२९ मंसिर, काठमाडौं । बैंक तथा वित्तीय संस्थाले चालु आर्थिक वर्षमा कात्तिकसम्म ४ महिनाको अवधिमा करिब २ खर्ब कर्जा विस्तार गरेका छन् । चाडबाडका कारणले आयातमा सुधार आएसँगै बैंक तथा वित्तीय संस्थाको कर्जा लगानी पनि बढेको हो । चालु आर्थिक वर्षको पहिलो ४ महिनामा कुल वस्तु आयात गत वर्षको सोही अवधिको तुलनामा ३१.८ प्रतिशतले बढेर ८ […]",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T12:12:25+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077852/private-sector-credit-increased-by-2-trillion-in-4-months",
-      "category": "business"
-    },
-    {
-      "title": "रास्वपाको ‘क्यान्डिडेट क्लब हेल्प डेस्क’ सञ्चालनमा आउने",
-      "description": "काठमाडौँ। राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) ले क्यान्डिडेट क्लबमा आवेदन दिनेहरूको सहायताका लागि ‘क्यान्डिडेट क्लब हेल्प डेस्क’ सञ्चालनमा ल्याउने भएको छ । आवेदन दिन नसक्दा, आवेदन दिएपछि भुक्तानीमा समस्या आउँदा वा आफ्नो आवेदनबारे थप काम गर्नुपर्ने अवस्था",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/rsp-office_qYgZcktPr9.png",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-15T12:12:25+00:00",
-      "articleUrl": "https://www.ratopati.com/story/611956/rsvps-candidate-club-help-desk-to-be-operational",
-      "category": "national"
-    },
-    {
-      "title": "देउवा समूहको अद्यावधिक निवेदनबारे के भन्छ निर्वाचन आयोग ?",
-      "description": "काठमाडौं । निर्वाचन आयोगले कांग्रेस देउवा समूहले नवनिर्वाचित कार्यसमिति अद्यावधिकका लागि दिएको निवेदन अध्ययनको क्रममा रहेको जनाएको छ । निवेदन लगायतका कागजात पेस भए पनि आयोगबाट हालसम्म कुनै निर्णय नभएको र प्रशासनिक तहबाट अध्ययन गर्ने काम भइरहेको आयोगले जनाएको हो । निर्वाचन आयुक्त गुरुप्रसाद वाग्लेले प्रशासनिक तहको अध्ययनपछि आयुक्त समक्ष निवेदन आउने र त्यसमाथि",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-15T12:09:47+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/what-the-election-commission-say-regarding-the-updated-application-from-the-deuba-faction",
-      "category": "politics"
-    },
-    {
-      "title": "अलपत्र छाडिएको धार्चे प्रशासनिक भवनको नयाँ ठेक्का प्रक्रिया अघि बढ्यो",
-      "description": "२९ मंसिर, गोरखा । ठेकेदारले अलपत्र छाडेको धार्चे गाउँपालिकाको प्रशासनिक भवनको नयाँ ठेक्का प्रक्रिया अघि बढेको छ । यसअघिको ठेक्का रद्द गरेर पालिकाले नयाँ ठेक्का खुलाउने तयारी गरेको हो । ठेक्का आह्वानको प्रक्रिया अन्तिम चरणमा पुगेको प्रमुख प्रशासकीय अधिकृत बुद्धिराम बस्नेतले बताए । उनका अनुसार यसअघि भवन निर्माणको जिम्मा बिकोइ–हेमन्त जेभीले पाएको थियो । ‘दुई […",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Dharche.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T12:09:23+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077850/new-contract-process-for-abandoned-dharche-administrative-building-moves-forward",
-      "category": "national"
-    },
-    {
-      "title": "कर्मचारीको मोबाइल जफत प्रकरण : सतर्कता केन्द्रका सचिवसँग मानव अधिकार आयोगले गर्‍यो सोधपुछ",
-      "description": "काठमाडौं । देशभरका निजामती कर्मचारीहरूको मोबाइल फोन नियन्त्रणमा लिएको विषयमा राष्ट्रिय मानव अधिकार आयोगले राष्ट्रिय सतर्कता केन्द्रका सचिव चक्रबहादुर बुढालाई बोलाएर सोधपुछ गरेको छ। अदालतको पूर्वअनुमतिबिना कर्मचारीहरूको मोबाइल नियन्त्रणमा लिएर वैयक्तिक गोपनीयता र मानव अधिकारको हनन् गरेको भन्दै चौतर्फी प्रश्न उठेपछि आयोगले सचिव बुढासँग स्पष्टीकरण माग गरेको हो।",
-      "imageUrl": "",
-      "sourceLogo": "https://clickmandu.com/favicon.ico",
-      "sourceName": "क्लिकमाण्डु",
-      "publishedTime": "2026-12-15T12:09:21+00:00",
-      "articleUrl": "https://clickmandu.com/2026/12/512557.html",
-      "category": "business"
-    },
-    {
-      "title": "चीनमा एआई चिप पठाउन एनभिडियाले लगायो रोक",
-      "description": "अमेरिकी चिप निर्माता कम्पनी एनभिडियाले चीनका ग्राहकलाई बिक्री गर्न अनुमति पाएका केही एआई चिपको आपूर्ति तत्कालका लागि स्थगित गरेको छ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.setopati.com/favicon.ico",
-      "sourceName": "सेतोपाटी",
-      "publishedTime": "2026-12-15T12:09:11+00:00",
-      "articleUrl": "https://www.setopati.com/kinmel/information-technology/404912",
-      "category": "national"
-    },
-    {
-      "title": "एनआईसी एसिया बैंकद्वारा तीन जिल्लाका विद्यालयलाई शैक्षिक सामग्री तथा कम्प्युटर सहयोग",
-      "description": "काठमाडौं । एनआईसी एसिया बैंकले संस्थागत सामाजिक उत्तरदायित्वअन्तर्गत तेह्रथुम, गोरखा र अछाम जिल्लाका तीन सरकारी तथा सामुदायिक विद्यालयलाई शैक्षिक सामग्री, ल्यापटप, डेस्कटप कम्प्युटर तथा पानी ट्यांकी सहयोग गरेको छ । गरिब तथा विपन्न वर्गका विद्यार्थीको बाहुल्यता रहेका क्षेत्रका विद्यालयमा गुणस्तरीय शैक्षिक वातावरण निर्माण गर्ने उद्देश्यले बैंकले उक्त सहयोग उपल",
-      "imageUrl": "",
-      "sourceLogo": "https://clickmandu.com/favicon.ico",
-      "sourceName": "क्लिकमाण्डु",
-      "publishedTime": "2026-12-15T12:05:16+00:00",
-      "articleUrl": "https://clickmandu.com/2026/12/512554.html",
-      "category": "business"
-    },
-    {
-      "title": "क्वान्टम साइबर जोखिमबाट बैंकिङ प्रणाली जोगाउन आरबीआईको २१ बुँदे योजना",
-      "description": "बैंकिङ खबर / भविष्यमा विकसित हुने क्वान्टम कम्प्युटिङ प्रविधिले बैंकिङ क्षेत्रमा प्रयोग भइरहेका विद्युतीय सुरक्षा प्रणालीलाई चुनौती दिन सक्ने जोखिम देखिएपछि भारतीय रिजर्भ बैंक (आरबीआई) ले वित्तीय क्षेत्रको साइबर सुरक्षा सुदृढीकरणका लागि नयाँ कार्ययोजना अघि सारेको छ । आरबीआईद्वारा गठित विशेषज्ञ समितिले बैंक तथा वित्तीय संस्थालाई क्वान्टम प्रविधिबाट उत्पन्न हु",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-12-15T12:05:10+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/171375",
-      "category": "business"
-    },
-    {
-      "title": "सुर्खेतमा दसौँ मिर्गौला प्रत्यारोपण सफल",
-      "description": "भक्तपुर, मङ्सिर २९ गते । कर्णाली प्रदेशका मिर्गौलाका बिरामीलाई आफ्नै प्रदेशमा प्रत्यारोपण सेवा उपलब्ध गराउने उद्देश्यले सुरु गरिएको प्रयासले निरन्तरता पाएको छ । भक्तपुरस्थित शहीद ध...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/396575/conversions/IMG-20261215-WA0083-original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-12-15T12:04:42+00:00",
-      "articleUrl": "https://gorkhapatraonline.com/news/232794",
-      "category": "national"
-    },
-    {
-      "title": "शोधनान्तर स्थिति साढे ३ खर्ब बचतमा",
-      "description": "२०८२/८३ कात्तिकमा शोधनान्तर स्थिति ३ खर्ब १८ अर्ब ४० करोड बचतमा थियो ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T12:03:51+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077847/balance-of-payments-situation-at-3-5-trillion-surplus",
-      "category": "business"
-    },
-    {
-      "title": "यस्तो छ सामसङको घरायसी उपकरणमा जाडोको अफर",
-      "description": "",
-      "imageUrl": "",
-      "sourceLogo": "https://www.setopati.com/favicon.ico",
-      "sourceName": "सेतोपाटी",
-      "publishedTime": "2026-12-15T12:03:04+00:00",
-      "articleUrl": "https://www.setopati.com/kinmel/information-technology/404906",
-      "category": "national"
-    },
-    {
-      "title": "विशेष अदालतको फैसला विरुद्ध सर्वोच्चमा पुनरावेदन",
-      "description": "काठमाडौँ। अख्तियार दुरुपयोग अनुसन्धान आयोगले उदयपुरस्थित जागृति महिला सामुदायिक वन उपभोक्ता समूहका पूर्वअध्यक्ष मीनाकुमारी चौधरीले वन उपभोक्ता समूहको रकम हिनामिना गरेको अभियोगमा विशेष अदालतले दिएको सफाइ विरुद्ध सर्वोच्च अदालतमा पुनरावेदन दर्ता गरेको छ। आयोगले आज विशेष",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/supreme-court_KO9WPWYDRm.jpg",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-15T12:02:44+00:00",
-      "articleUrl": "https://www.ratopati.com/story/611955/appeal-to-the-supreme-court-against-the-decision-of-the-special-court",
-      "category": "national"
-    },
-    {
-      "title": "कर्णालीको स्याउबारे अस्ट्रेलियाली राजदूतको चासो",
-      "description": "सुर्खेत। कर्णालीको जुम्ला लगायतका जिल्लामा उत्पादन हुने स्याउबारे अस्ट्रेलियाली राजदूतले चासो दिएका छन्। यहाँको स्याउको उत्पादन, भण्डारण लगायतका कुरामा अस्ट्रेलियाली राजदूत सिमोन अर्नेष्टले चासो देखाएका हुन्। मंगलबार कर्णालीका मुख्यमन्त्री मंगलबहादुर शाहीसँग भेटघाट गर्दै उनले कर्णालीको विकाससँगै",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/photo_JUGuAhqVvi.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-15T12:00:48+00:00",
-      "articleUrl": "https://www.ratopati.com/story/611954/australian-ambassadors-interest-in-karnali-apples",
-      "category": "politics"
-    },
-    {
-      "title": "हिउँमा मृत भेटिएका दुवै जनाको पहिचान खुल्यो",
-      "description": "सोलुखुम्बु । खुम्बु पासाङल्हामु गाउँपालिका-२ क्षेत्रमा पर्ने छेत्राला पासमा हिउँमाथि मृत अवस्थामा फेला परेका दुई जना पुरुषको पहिचान खुलेको छ। मृत्यु हुनेमा ओखलढुङ्गाको खिजिदेम्बा गाउँपालिका-९ का ३५ वर्षीय लाक्पा दोर्जी शेर्पा र खिजिदेम्बा-५ का ३४ वर्षीय",
-      "imageUrl": "https://rpcdn.ratopati.com/media/albums/solukhumbu_6ziGvmmiOg.jpg",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-15T11:58:05+00:00",
-      "articleUrl": "https://www.ratopati.com/story/611953/the-identities-of-the-two-people-found-dead-in-the-snow-have-been-revealed",
-      "category": "national"
-    },
-    {
-      "title": "विपक्षी दलको समावेदनबारे राष्ट्रपति– अध्ययन गरेर उपयुक्त निर्णय लिन्छु",
-      "description": "काठमाडौं । राष्ट्रपति रामचन्द्र पौडेलले संसद् अधिवेशनका लागि प्राप्त भएको समावेदनबारे अध्ययन गरेर उपयुक्त निर्णय लिने बताएका छन् । मंगलबार शीतल निवासमा विपक्षी दलका नेताहरूसँगको भेटका क्रममा राष्ट्रपति पौडेलले समावेदनबारे अध्ययन गर्ने र उपयुक्त निर्णय लिने बताएका हुन् । भेटका क्रममा राष्ट्रपति पौडेलले समावेदनको आवश्यकताबारे विपक्षी नेताहरुसँग जानकारी लिएको छ",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-15T11:57:45+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/president-on-the-opposition-parties-petition-i-will-study-it-and-take-an-appropriate-decision",
-      "category": "politics"
-    },
-    {
-      "title": "फ्लोरलदेखि डायमण्डसम्म, बेहुलीका लागि सुनका १० आकर्षक औँठी डिजाइन",
-      "description": "विवाहका लागि औँठी कस्तो रोज्ने ? डिजाइन मन परे पनि आफ्नो पहिरन र व्यक्तित्वसँग सुहाउँछ कि सुहाउँदैन भन्ने कुराले धेरैलाई अलमलमा पार्न सक्छ । कसैलाई परम्परागत डिजाइन मन पर्छ त कसैलाई सादा र आधुनिक । अझ औँठीमा हिरा, कुन्दन वा विभिन्न रङका स्टोन राख्ने कि नराख्ने भन्ने अर्को दुविधा हुन्छ । बेहुलीको पहिरन र अन्य […]",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Untitled-Design-8-1.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:57:24+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077768/from-floral-to-diamond-10-attractive-gold-ring-designs-for-brides",
-      "category": "national"
-    },
-    {
-      "title": "कर्जा प्रवाह सुस्त, चार महिनामा निजी क्षेत्रमा १ खर्ब ९६ अर्ब प्रवाह",
-      "description": "कुल कर्जामध्ये गैर वित्तीय संस्थागत क्षेत्रमा ६३ प्रतिशत र व्यक्तिगत तथा घरपरिवार क्षेत्रमा ३७ प्रतिशत कर्जा प्रवाह भएको छ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.setopati.com/favicon.ico",
-      "sourceName": "सेतोपाटी",
-      "publishedTime": "2026-12-15T11:57:00+00:00",
-      "articleUrl": "https://www.setopati.com/kinmel/banking/404910",
-      "category": "national"
-    },
-    {
-      "title": "तातोपानी नाका खोल्न दबाब दिँदा चीनको नयाँ अवरोध: नेपाल आउने सामानमा २५% कर, व्यापार ठप्प",
-      "description": "काठमाडौं । चीनसँगका प्रमुख व्यापारिक नाका एकपछि अर्को बन्द भइरहेको अवस्थामा नेपाल आउने सामानमा २५ प्रतिशतसम्म अतिरिक्त कर लगाउन खोजिएको विषयले उत्तरी नाकाको व्यापार थप अन्योलमा परेको छ। तातोपानी नाका सञ्चालन गर्न नेपाल सरकारले कूटनीतिक दबाब बढाइरहेका बेला तिब्बत सरकारले नेपालतर्फ निर्यात हुने सामानमा थप कर लगाउन खोजेको व्यवसायीहरूले बताएका छन्। चिनियाँ पक्षल",
-      "imageUrl": "",
-      "sourceLogo": "https://clickmandu.com/favicon.ico",
-      "sourceName": "क्लिकमाण्डु",
-      "publishedTime": "2026-12-15T11:56:46+00:00",
-      "articleUrl": "https://clickmandu.com/2026/12/512539.html",
-      "category": "business"
-    },
-    {
-      "title": "कञ्चनपुरमा सुदूरपश्चिम औद्योगिक व्यापार तथा पर्यटन महोत्सव हुँदै",
-      "description": "रमेश प्रसाद भट्टकञ्चनपुर, मङसिर २९ गते । ‘कृषि, उत्पादन र स्वरोजगार, आर्थिक समृद्धिको आधार’ भन्ने मूल नाराका साथ कञ्चनपुरमा १७ औँ संस्करणको सुदूरपश्चिम औद्योगिक व्यापार, कृषि मेला...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/396572/conversions/jjj22-original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-12-15T11:55:04+00:00",
-      "articleUrl": "https://gorkhapatraonline.com/news/232793",
-      "category": "national"
-    },
-    {
-      "title": "आनी छोइङको नियुक्तिसम्बन्धी फाइल पेस गर्न सर्वोच्चको आदेश",
-      "description": "सरकारले ३० कात्तिकमा डोल्मालाई लुम्बिनी विकास कोषको उपाध्यक्षमा नियुक्त गर्ने निर्णय गरेको थियो । त्यो निर्णय गलत भएको दाबीसहित सफलता बोगटीलगायतले सर्वोच्च अदालतमा निवेदन दिएका थिए ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2022/06/Aani-Chhoing-Dolma-2.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:54:41+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077842/supreme-court-orders-submission-of-file-related-to-ani-choings-appointment",
-      "category": "national"
-    },
-    {
-      "title": "नागरिक लगानी कोष सञ्चालक समितिको अध्यक्षमा अर्याल नियुक्त",
-      "description": "काठमाडौं । नागरिक लगानी कोष सञ्चालक समितिको अध्यक्षमा महालेखा नियन्त्रक वैकुण्ठ प्रसाद अर्याल नियुक्त भएका छन् । नवनियुक्त अध्यक्ष अर्यालले मंगलबार मंसिर २९ गते अर्थमन्त्री डा. स्वर्णिम वाग्ले समक्ष पद तथा गोपनीयताको शपथ लिने भएका हुन् । उनी नागरिक लगानी कोष ऐन, २०४७ (संशोधन सहित) को दफा २५ को उपदफा १ को खण्ड (क) अनुसार Continue reading \"नागरिक लगानी कोष सञ्",
-      "imageUrl": "https://media.arthasarokar.com/uploads/2026/12/baikuntha-prasad-aryal.jpg",
-      "sourceLogo": "https://arthasarokar.com/favicon.ico",
-      "sourceName": "अर्थ सरोकार",
-      "publishedTime": "2026-12-15T11:54:34+00:00",
-      "articleUrl": "https://arthasarokar.com/2026/12/aryal-appointed-as-chairman-of-the-citizens-investment-fund-board-of-directors.html",
-      "category": "business"
-    },
-    {
-      "title": "कोरला नाकाका १० कन्टेनरमा फरक सामान भेटिएको आशङ्का, चोभार सुक्खा बन्दरगाहमा छानबिन सुरु",
-      "description": "",
-      "imageUrl": "https://nepalsamaya.com/uploads/posts/mustang-lo_manthang_to_tibetan_border-30-grenze_zu_tibet-2015-gje_F0zUObCBiS-1797335552.jpg",
-      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
-      "sourceName": "नेपाल समय",
-      "publishedTime": "2026-12-15T11:52:49+00:00",
-      "articleUrl": "https://nepalsamaya.com/detail/148529",
-      "category": "national"
-    },
-    {
-      "title": "विदेशी मुद्रा सञ्चिति ४२ खर्ब नाघ्यो, साढे २१ महिनाको वस्तु आयात धान्ने",
-      "description": "चार महिनामा विदेशी विनिमय सञ्चिति ८.२ प्रतिशतले बढेको हो।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.setopati.com/favicon.ico",
-      "sourceName": "सेतोपाटी",
-      "publishedTime": "2026-12-15T11:50:51+00:00",
-      "articleUrl": "https://www.setopati.com/kinmel/economy/404908",
-      "category": "national"
-    },
-    {
-      "title": "नागरिक लगानी कोषको नेतृत्वमा वैकुण्ठप्रसाद अर्याल, अब कस्तो होला प्राथमिकता ?",
-      "description": "बैंकिङ खबर / नागरिक लगानी कोषको सञ्चालक समिति अध्यक्षमा महालेखा नियन्त्रक वैकुण्ठप्रसाद अर्याल नियुक्त भएका छन् । कोषको नेतृत्वमा नयाँ जिम्मेवारी पाएसँगै बचत संकलन, लगानी व्यवस्थापन तथा पुँजीबजार विकासमा महत्वपूर्ण भूमिका खेल्दै आएको संस्थाको आगामी कार्यदिशाप्रति चासो बढेको छ । नवनियुक्त अध्यक्ष अर्यालले मंगलबार अर्थमन्त्री डा. स्वर्णिम वाग्लेसमक्ष पद तथा गो",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-12-15T11:50:31+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/171371",
-      "category": "business"
-    },
-    {
-      "title": "सङ्घीयता सुदृढ पार्न अन्तरव्यवस्थापिका मञ्चले योगदान दिन्छ : राष्ट्रपति पौडेल",
-      "description": "काठमाडौँ । राष्ट्रपति रामचन्द्र पौडेलले अन्तरव्यवस्थापिका मञ्च सङ्घीय संसद् र प्रदेशसभाबीच अनुभव आदानप्रदान गर्ने महत्त्वपूर्ण थलोका रूपमा विकास हुनु खुसीको विषय भएको बताएका छन् । यस मञ्चले संसदीय अभ्यासलाई प्रभावकारी बनाउन, नीति निर्माणलाई मजबुत पार्न",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/ramchandra_5cZMjLLI4P.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-15T11:50:25+00:00",
-      "articleUrl": "https://www.ratopati.com/story/611952/inter-legislative-forum-contributes-to-strengthening-federalism-president-poudel",
-      "category": "politics"
-    },
-    {
-      "title": "समपूरक र विशेष अनुदानका लागि योजना आयोगद्वारा प्रस्ताव आह्वान, २६ अर्बको सिलिङ तय",
-      "description": "",
-      "imageUrl": "https://nepalsamaya.com/uploads/posts/yojana-aayog-1788778-1715252175.jpg",
-      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
-      "sourceName": "नेपाल समय",
-      "publishedTime": "2026-12-15T11:50:10+00:00",
-      "articleUrl": "https://nepalsamaya.com/detail/148528",
-      "category": "national"
-    },
-    {
-      "title": "संसद् अधिवेशनको मागमा विपक्षी अडिग, राष्ट्रपतिले भने: अध्ययन गरेर निर्णय गर्छु",
-      "description": "समावेदनको प्रमाणीकरणका लागि मंगलबार शीतलनिवास पुगेका उनीहरूले संविधानले दिएको अधिकार प्रयोग गरेर अधिवेशन माग गरिएको स्पष्ट पार्दै सरकारलाई संसद्प्रति जवाफदेही बनाउन तत्काल बैठक आह्वान गर्न आग्रह गरेका हुन् ।",
-      "imageUrl": "",
-      "sourceLogo": "https://nepallive.com/favicon.ico",
-      "sourceName": "नेपाल लाइभ",
-      "publishedTime": "2026-12-15T11:50:00+00:00",
-      "articleUrl": "https://nepallive.com/story/354307",
-      "category": "politics"
-    },
-    {
-      "title": "विदेशी मुद्रा सञ्चिति नाघ्यो ४२ खर्ब १७ अर्ब, १८.९ महिना आयात धान्न पर्याप्त",
-      "description": "अमेरिकी डलरमा रहेको सञ्चिति कात्तिक मसान्तसम्म १०.५ प्रतिशत वृद्धि भई २७ अर्ब ९७ करोड पुगेको छ ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:48:46+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077833/foreign-exchange-reserves-exceed-4-2-trillion-17-billion-enough-to-cover-18-9-months-of-imports",
-      "category": "business"
-    },
-    {
-      "title": "चितवन फुटबल क्लबले सार्वजनिक गर्‍यो नयाँ लोगो",
-      "description": "२९ मंसिर, काठमाडौं । चितवन फुटबल क्लबले नेपाल फुटबल लिग (एनएफएल) को पहिलो सिजनअघि नयाँ लोगो सार्वजनिक गरेको छ । क्लबले चितवनको स्थानीय पहिचान झल्काउने चितललाई नयाँ लोगोको केन्द्रमा राखेको छ । यसअङि एफसी चितवनको नाममानेपाल सुपर लिग खेलेको चितवनले टिमको नामपनि रिब्राण्डिङ गर्दै चितवन फुटबल क्लब राखेको छ । लोगोमा बर्गन्डी, क्रिम, कोरल पिंक […]",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/chitwan-football-club.png",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:48:12+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077831/chitwan-football-club-unveils-new-logo",
-      "category": "national"
-    },
-    {
-      "title": "लैङ्गिक हिंसाविरुद्ध इनड्राइभले चलायो सचेतना अभियान",
-      "description": "२९ मंसिर, काठमाडौं । विश्वव्यापी मोबिलिटी तथा डेलिभरी प्लेटफर्म इनड्राइभले लैङ्गिक हिंसाविरुद्धको १६ दिने अभियानअन्तर्गत नेपालमा डिजिटल हिंसाविरुद्ध सचेतना फैलाउन विभिन्न संवाद कार्यक्रम आयोजना गरेको छ । महिला तथा बालिकामाथि बढ्दो डिजिटल हिंसालाई सम्बोधन गर्ने उद्देश्यले कम्पनीले त्रिभुवन विश्वविद्यालय, काठमाडौं विश्वविद्यालय र के एन्ड के कलेजका विद्यार्थी त",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/inDrive_.jpeg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:47:58+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077827/indrive-launches-awareness-campaign-against-gender-based-violence",
-      "category": "business"
-    },
-    {
-      "title": "देउवा समूहको निवेदनबारे निर्वाचन आयोगले भन्यो- अध्ययनकै क्रममा छ",
-      "description": "निर्वाचन आयुक्त गुरुप्रसाद वाग्लेले देउवा समूहले नवनिर्वाचित कार्यसमिति अद्यावधिकका लागि दिएको निवेदन अध्ययनको क्रममा रहेको बताएका हुन् ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Nepali-congress-deuba-samuha-election-7.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:47:53+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077824/regarding-the-deuba-groups-application-the-election-commission-said-it-is-under-study",
-      "category": "politics"
-    },
-    {
-      "title": "नेपथ्यलाई मेलबर्नमा भव्य स्वागत",
-      "description": "मेलबर्न । अस्ट्रेलिया यात्रामा रहेको नेपथ्यले सोमबार मेलबर्नमा नेपाली लोकरक सुनाएको छ । नेपथ्यको प्रस्तुतिका क्रममा दर्शकको उफ्राइले फेस्टिभल हल थर्किएको थियो । ‘नेपथ्य आउँदा यहाँका नेपालीमाझ चहलपहलै अर्को हुने १८ वर्षदेखि अस्ट्रेलियामा बसोबास गर्दै आएका कीर्तिपुरका पियुष कायस्थले बताए । ‘सङ्गीतमा लामो निरन्तरता मात्र नभई विभिन्न कालखण्डमा देशको परिस्थिति र ",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Nepathya-concert-in-Melbourne.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:46:07+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077820/nepathya-receives-grand-welcome-in-melbourne",
-      "category": "entertainment"
-    },
-    {
-      "title": "सिर्जना बिराही र राजन ठकुरीको स्वरमा ‘मत भिरमा छु’ बजारमा, शिल्पा र खेम सेन्चुरीको अभिनय",
-      "description": "",
-      "imageUrl": "https://nepalsamaya.com/uploads/posts/69c89cdb-4648-4a47-a1bd-32eb966c23a2-1797335140.jpg",
-      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
-      "sourceName": "नेपाल समय",
-      "publishedTime": "2026-12-15T11:45:51+00:00",
-      "articleUrl": "https://nepalsamaya.com/detail/148527",
-      "category": "national"
-    },
-    {
-      "title": "महाधिवेशनपछि टुटफुट रोक्न लिङ्देनलाई ज्ञानेन्द्र शाहीको आग्रह",
-      "description": "काठमाडौं । राष्ट्रिय प्रजातन्त्र पार्टी (राप्रपा)का नेता ज्ञानेन्द्र शाहीले आन्तरिक प्रजातन्त्र सुदृढ गर्न तथा महाधिवेशनपछिका टुटफुट रोक्न नयाँ नेतृत्वसमक्ष आग्रह गरेका छन् । मंगलबार काठमाडौंमा आयोजित राप्रपा नवनिर्वाचित कार्यसमिति पदाधिकारी तथा सदस्यहरुलाइ प्रमाणपत्र वितरण कार्यक्रममा शाहीले प्रतिस्पर्धा हलबाटै सकिएको घोषणा गर्दै पार्टीलाई शुद्धीकरण र विचार",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-15T11:45:31+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/gyanendra-shahi-urges-lingden-to-prevent-disunity-after-the-general-convention",
-      "category": "national"
-    },
-    {
-      "title": "नागरिक लगानी कोषको अध्यक्षमा अर्याल",
-      "description": "गोरखापत्र समाचारदाताकाठमाडौं, मङ्सिर २९ गते । नागरिक लगानी कोष सञ्चालक समितिको अध्यक्षमा महालेखा नियन्त्रक वैकुण्ठ प्रसाद अर्याल नियुक्त हुनुभएको छ ।नवनियुक्त अध्यक्ष अर्यालले मङ्ग...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/396571/conversions/Cit-chairmain-original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-12-15T11:43:39+00:00",
-      "articleUrl": "https://gorkhapatraonline.com/news/232792",
-      "category": "national"
-    },
-    {
-      "title": "अमेरिकी कडाइका बीच चिनियाँ एआई कम्पनी डीपसीकले एनभिडिया र ह्वावेको चिपबाट अपग्रेड गर्‍यो मोडल",
-      "description": "एजेन्सी । चिनियाँ कृत्रिम बुद्धिमत्ता (एआई) कम्पनी डीपसीकले अमेरिकाले प्रतिबन्ध लगाउन प्रयास गरिरहेको अमेरिकी प्रविधि अर्थात् एनभिडिया कर्पोरेसनका साथै चिनियाँ कम्पनी ह्वावे टेक्नोलोजिजको चिप प्रयोग गरेर आफ्नो सबैभन्दा उन्नत एआई मोडललाई स्तरोन्नति गरेको छ । सोमबार कम्पनीले आफ्नो वेबसाइटमार्फत सार्वजनिक गरेको परिमार्जित भी४.१ फ्ल्यास १२१४ मोडलले कोडिङ र वैज्ञ",
-      "imageUrl": "",
-      "sourceLogo": "https://clickmandu.com/favicon.ico",
-      "sourceName": "क्लिकमाण्डु",
-      "publishedTime": "2026-12-15T11:43:15+00:00",
-      "articleUrl": "https://clickmandu.com/2026/12/512534.html",
-      "category": "business"
-    },
-    {
-      "title": "पुसमा दुई साताका लागि तातोपानी नाका खुल्ने",
-      "description": "काठमाडौँ। नेपाल र चीन सरकारबिचको सहमतिमा पुस महिनामा दुई साताका लागि तातोपानी नाका खुल्ने भएको छ। परराष्ट्र मन्त्रालयका अनुसार पुस १ देखि ५ गतेसम्म (डिसेम्बर १६ देखि २०) र पुस ९ देखि १३ गतेसम्म (डिसेम्बर २४",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/tatopani-naka-3_ozcaehg2l7_AaBE31HWeh.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-15T11:42:39+00:00",
-      "articleUrl": "https://www.ratopati.com/story/611951/tatopani-border-crossing-to-open-for-two-weeks-in-december",
-      "category": "national"
-    },
-    {
-      "title": "उपराष्ट्रपति यादव र भारतीय राजदूतबीच भेटवार्ता : भारतीय प्रधानन्यायाधीशको नेपाल भ्रमण हुने",
-      "description": "",
-      "imageUrl": "https://nepalsamaya.com/uploads/posts/rajduth2_4dbfbe09-1797334920.jpg",
-      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
-      "sourceName": "नेपाल समय",
-      "publishedTime": "2026-12-15T11:42:21+00:00",
-      "articleUrl": "https://nepalsamaya.com/detail/148526",
-      "category": "politics"
-    },
-    {
-      "title": "दुग्ध विकास संस्थानका निमित्त महाप्रबन्धकसहित ६ जना पक्राउ",
-      "description": "डीडीसीको करिब १२ करोड रुपैयाँ अपचलन भएको आरोपमा उनीहरूलाई अनुसन्धानका लागि पक्राउ गरिएको सीआईबीले भनेको छ ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2018/05/ddc-dugdha-bikash-samsthan.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:40:58+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077816/6-people-including-the-acting-general-manager-of-the-dairy-development-corporation-arrested",
-      "category": "national"
-    },
-    {
-      "title": "चुलिँदै महँगी, कात्तिकमा पुग्यो ६.०८ प्रतिशत",
-      "description": "अघिल्लो आव कात्तिकमा मुद्रास्फीति १.११ प्रतिशत थियो ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:39:20+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077814/inflation-on-the-rise-reaching-6-08-percent-in-kartik",
-      "category": "business"
-    },
-    {
-      "title": "सेयर बजारमा गिरावटकै निरन्तरता, कारोबार रकम पनि घट्यो",
-      "description": "भेषराज बेल्बासेकाठमाडौं, मङ्सिर २९ गते । सेयर बजारले गिरावटलाई नै निरन्तरता दिएको छ । साताको दोस्रो कारोबार दिन मङ्गलबार पनि सेयर बजारमा गिरावट आएको हो । नेपाल स्टक एक्सचेन्ज (नेप्...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/396569/conversions/share-29-original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-12-15T11:36:34+00:00",
-      "articleUrl": "https://gorkhapatraonline.com/news/232791",
-      "category": "national"
-    },
-    {
-      "title": "राष्ट्रपतिलाई प्रतिपक्षीहरूले भने– संसद्‌मा छलफल गर्नुपर्ने विषय धेरै छन्",
-      "description": "काठमाडौँ। संसद् अधिवेशन आह्वानको माग गर्दै ७६ जना सांसदको हस्ताक्षरसहित समावेदन दर्ता गराएका प्रतिपक्षी दलका नेताहरूले राष्ट्रपति रामचन्द्र पौडेलसँग भेट गरी सरकारका पछिल्ला गतिविधि र निर्णयमाथि संसद्मा छलफल हुनुपर्ने बताएका छन्। समावेदनको प्रमाणीकरणका लागि मंगलबार शीतलनिवास",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/discuss-prisedent-with-party_zS6I3t78n6.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-15T11:36:07+00:00",
-      "articleUrl": "https://www.ratopati.com/story/611949/opposition-tells-president-there-are-many-issues-to-be-discussed-in-parliament",
-      "category": "politics"
-    },
-    {
-      "title": "नामिबिया र नेपाल बलियो स्थितिमा, यस्तो छ अन्य टिमको अवस्था",
-      "description": "सबै टोलीले पाँच–पाँच खेल खेलिसक्दा आयोजक नेपाल र नामिबिया छनोटको बलियो स्थितिमा छन्। बाँकी दुई स्थानका लागि भने पाँच टोलीबीच प्रतिस्पर्धा देखिँदा जर्सी कमजोर अवस्थामा छ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/namibia-nepal-feat.png",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:35:33+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077775/namibia-and-nepal-are-in-a-strong-position-this-is-the-situation-of-other-teams",
-      "category": "national"
-    },
-    {
-      "title": "मानव अधिकार आयोगद्वारा सतर्कता केन्द्रका सचिवसँग सोधपुछ",
-      "description": "आयोगसम्बद्ध स्रोतका अनुसार १०० भन्दा बढी प्राविधिक र लेखाका कर्मचारीहरूको मोबाइल जफत गरी अनुसन्धान गरेको विषयमा आयोगले चासो राखेर सोधपुछ गरेको हो ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Chakra-budha.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:35:30+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077797/mobile-police",
-      "category": "national"
-    },
-    {
-      "title": "पुसमा पनि घट्यो बैंकहरूको ब्याजदर, मुद्दती निक्षेपमा औसत ३.८४९ प्रतिशत मात्रै",
-      "description": "बैंकिङ खबर / वाणिज्य बैंकहरूले पुस महिनाका लागि सार्वजनिक गरेको नयाँ ब्याजदरअनुसार निक्षेपमा पाइने प्रतिफल थप घटेको छ । बैंकहरूले व्यक्तिगत मुद्दती निक्षेपमा दिने अधिकतम ब्याजदरको औसत मंसिरको तुलनामा घटेर ३.८४९ प्रतिशतमा झरेको हो । यससँगै पछिल्ला महिनादेखि देखिँदै आएको निक्षेपको ब्याजदर घट्ने क्रमले पुसमा पनि निरन्तरता पाएको छ । २० वटा वाणिज्य बैंकले सार्वजन",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-12-15T11:33:49+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/171368",
-      "category": "business"
-    },
-    {
-      "title": "बाढीप्रभावित क्षेत्रभन्दा अन्य जिल्लामा बसेका पीडितले राहत पाउने प्रक्रिया के छ",
-      "description": "सङ्घीय सरकारले बाढीलगत्तै बाढीबाट प्रभावित सबै परिवारले स्थानीय सरकारसँगको समन्वयमा राहत पाउने घोषणा गरेको थियो। तर बाढीग्रस्त क्षेत्रमा आफन्त परेका तर आफूहरू अन्य जिल्लामा बसोबास गर्दै आएका कतिपय प्रभावित परिवारका सदस्यले भने राहत नपाएको गुनासो गरेका छन्।",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c3d7/live/35974d10-f87b-11f1-a11e-7d1d67700488.jpg",
-      "sourceLogo": "http://feeds.bbci.co.uk/favicon.ico",
-      "sourceName": "feeds.bbci.co.uk",
-      "publishedTime": "2026-12-15T11:33:02+00:00",
-      "articleUrl": "https://www.bbc.com/nepali/listen/c6lyw0vp95yno?at_medium=RSS&at_campaign=rss",
-      "category": "national"
-    },
-    {
-      "title": "सामसङका टीभी तथा घरायसी उपकरणमा जाडो अफर, २५ प्रतिशतसम्म क्यासब्याक",
-      "description": "२९ मंसिर, काठमाडौं । सामसङ नेपालले आफ्ना टीभी तथा घरायसी उपकरणमा २५ प्रतिशतसम्म क्यासब्याकसहित जाडो विशेष अफर सार्वजनिक गरेको छ । कम्पनीले ‘जाडो बाहिरै रहोस्, खुसी घरभित्रै’ अभियानअन्तर्गत टीभी, रेफ्रिजेरेटर, वासिङ मेसिन र एयर कन्डिसनर ९एसी० खरिदमा आकर्षक छुट तथा निःशुल्क उपहार ल्याएको हो । सीमित अवधिका लागि उपलब्ध यस अफरमा ग्राहकले सामसङका विभिन्न उत्पादन [",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/winter_samsung.jpeg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:32:32+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077793/winter-offer-on-samsung-tvs-and-home-appliances-up-to-25-percent-cashback",
-      "category": "business"
-    },
-    {
-      "title": "इनम सापकोटाकी पत्नी कवितालाई आयोगले बोलायो",
-      "description": "काठमाडौं । राष्ट्रिय मानवअधिकार आयोगले प्रहरी हिरासतमा रहेका इनम सापकोटाकी पत्नी कविता पाण्डेलाई बोलाएको छ । पाण्डेलाई बुधबार बिहान ११ बजे आयोगमा बोलाइएको हो । विचौलियाको आरोपमा पक्राउ परेका सापकोटामाथि अमानवीय व्यवहार भएको लगायतका दावी गर्दै कविताले आयोगमा उजुरी दिएकी थिइन् । उनको निवेदनपछि आयोगले इनमको अवस्थाबारे जानकारीसमेत लिएको थियो । इनम असोज १४ गते ..",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-15T11:30:52+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/inam-sapkotaki-patni-kavitalai-ayogle-bolayo",
-      "category": "national"
-    },
-    {
-      "title": "कात्तिकमा सवा खर्ब घट्यो रेमिट्यान्स",
-      "description": "चालु आव असोजमा २ खर्ब ६७ अर्ब ३४ करोड रेमिट्यान्स आएको थियो ।",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:30:51+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077794/remittances-decreased-by-1-25-trillion-in-kartik",
-      "category": "business"
-    },
-    {
-      "title": "प्रभु बैंक र एनटीटीएबीच एन–ट्याग सेवासम्बन्धी समझदारी",
-      "description": "काठमाडौं । प्रभु बैंक लिमिटेड र नेपाल ट्रिपर तथा ट्रक व्यवसायी समिति (एनटीटीए)बीच एन–ट्याग सेवासम्बन्धी समझदारी भएको छ । यातायात क्षेत्रमा डिजिटल भुक्तानी सेवालाई प्रवर्द्धन गर्ने तथा नगदरहित कारोबारलाई सहज बनाउने उद्देश्यका रोड बोर्ड नेपालबाट सञ्चालनमा आएको इलेक्ट्रोनिक टोल भुक्तानी सेवा एन–ट्यागलाई प्रवर्दन गर्न प्रभु बैंक र एनटीटीएबीच एन–ट्याग सेवा तथा अन",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-15T11:29:01+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/prabhu-bank-and-ntta-sign-agreement-on-n-tag-service",
-      "category": "national"
-    },
-    {
-      "title": "उपराष्ट्रपति यादव र भारतीय राजदूतबिच शिष्टाचार भेटवार्ता",
-      "description": "काठमाडौँ, मंसिर २९ गते । उपराष्ट्रपति रामसहाय प्रसाद यादवसँग नेपालका लागि भारतीय राजदूत सुधाकर दलेलाले मङ्गलबार लैनचौरस्थित उपराष्ट्रपतिको कार्यालयमा शिष्टाचार भेटवार्ता गर्नुभएको...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/396568/conversions/_DSC2553-original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-12-15T11:26:47+00:00",
-      "articleUrl": "https://gorkhapatraonline.com/news/232790",
-      "category": "politics"
-    },
-    {
-      "title": "राष्ट्रिय प्रतिरक्षा विश्वविद्यालय विधेयकमाथि छलफल गर्न ११ सदस्यीय उपसमिति गठन",
-      "description": "",
-      "imageUrl": "https://nepalsamaya.com/uploads/posts/photo-4_982109b8-1797333908.jpg",
-      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
-      "sourceName": "नेपाल समय",
-      "publishedTime": "2026-12-15T11:25:17+00:00",
-      "articleUrl": "https://nepalsamaya.com/detail/148525",
-      "category": "national"
-    },
-    {
-      "title": "डीडीसीका निमित्त नायब महाप्रबन्धक अधिकारीसहित ६ जना पक्राउ",
-      "description": "काठमाडौं । प्रहरीले दुग्ध विकास संस्थान (डीडीसी) का निमित्त नायब महाप्रबन्धक राजेन्द्र अधिकारीसहित ६ जना कर्मचारीलाई पक्राउ गरेको छ । डीडीसीको रकम अपचलनमा संलग्न रहेको आरोपमा उनीहरूलाई पक्राउ गरिएको केन्द्रीय अनुसन्धान ब्युरो (सीआईबी) का प्रवक्ता एसएसपी",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/ddc_If8nPkDzhF.jpg",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-15T11:24:39+00:00",
-      "articleUrl": "https://www.ratopati.com/story/611948/six-people-including-ddcs-acting-deputy-general-manager-arrested",
-      "category": "national"
-    },
-    {
-      "title": "देउवा पक्षको निवेदन दर्ता भएन, के भन्छ निर्वाचन आयोग ?",
-      "description": "काठमाडौँ । नेपाली कांग्रेसको देउवा पक्षले गरेको समानान्तर महाधिवेशनबाट निर्वाचित कार्यसमिति अद्यावधिकका लागि दिइएको निवेदन निर्वाचन आयोगले दर्ता गरेको छैन । सो समूहले सोमबार दिएको निवेदन मंगलबार पनि दर्ता नभएको र यस विषयमा अध्ययन भइरहेको",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/congress-deuba_MOUorFW3ap.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-15T11:23:04+00:00",
-      "articleUrl": "https://www.ratopati.com/story/611947/deubas-petition-was-not-registered-what-does-the-election-commission-say",
-      "category": "politics"
-    },
-    {
-      "title": "अन्तरव्यवस्थापिका मञ्चले संघीयता सुदृढ पार्ने राष्ट्रपतिको विश्वास",
-      "description": "२९ मंसिर, काठमाडौं । राष्ट्रपति रामचन्द्र पौडेलले अन्तरव्यवस्थापिका मञ्च संघीय संसद् र प्रदेशसभाबीच अनुभव आदानप्रदान गर्ने थलोका रूपमा विकसित भएको भन्दै खुसी व्यक्त गरेका छन् । अन्तरव्यवस्थापिका मञ्च नेपालको टीकापुर घोषणापत्र हस्तान्तरणका लागि मंगलबार शीतल निवास पुगेको टोलीलाई सम्बोधन गर्दै राष्ट्रपति पौडेलले खुसी प्रकट गरेका हुन् । उनले मञ्चले संसदीय अभ्यास",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Interparliamentary-Forum.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:21:46+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077783/president-confident-that-inter-legislative-forum-will-strengthen-federalism",
-      "category": "politics"
-    },
-    {
-      "title": "रेमिट्यान्सको बलियो साथले अर्थतन्त्रमा सुधार, शोधनान्तर बचत ३ खर्ब ५४ अर्ब नाघ्यो",
-      "description": "बैंकिङ खबर / वैदेशिक रोजगारीमा रहेका नेपालीले पठाउने विप्रेषण (रेमिट्यान्स) आप्रवाहमा उल्लेख्य वृद्धि भएपछि मुलुकको बाह्य आर्थिक अवस्थामा सुधार देखिएको छ । चालु आर्थिक वर्ष २०८३/८४ को पहिलो चार महिनामा रेमिट्यान्स आप्रवाह ८ खर्ब ४७ अर्ब रुपैयाँ नाघेको छ भने मुलुकको शोधनान्तर स्थिति ३ खर्ब ५४ अर्ब ४८ करोड रुपैयाँले बचतमा रहेको छ । चालु […] The post रेमिट्यान्",
-      "imageUrl": "",
-      "sourceLogo": "https://bankingkhabar.com/favicon.ico",
-      "sourceName": "बैंकिङ खबर",
-      "publishedTime": "2026-12-15T11:19:32+00:00",
-      "articleUrl": "https://bankingkhabar.com/archives/171366",
-      "category": "business"
-    },
-    {
-      "title": "एमालेले मुख्यमन्त्री फेरे अर्को सरकारको नेतृत्व नपाउने नेकपाको चेतावनी",
-      "description": "विराटनगर । कोशी प्रदेशमा मुख्यमन्त्री हिक्मतकुमार कार्की नेतृत्वको सरकार परिवर्तन गर्ने प्रयास भए सत्ता समीकरण बदलिने चेतावनी नेपाली कम्युनिस्ट पार्टी (नेकपा) ले दिएको छ। एमालेभित्रको आन्तरिक विवादका कारण वर्तमान सरकार हटाइए पुनः एमालेकै नेतृत्वमा अर्को सरकार बन्न नसक्ने नेकपाको भनाइ छ। मंगलबार प्रदेशसभामा आयोजित पत्रकार सम्मेलनमा नेकपा संसदीय दलका नेता इन्द",
-      "imageUrl": "",
-      "sourceLogo": "https://nepalnews.com/favicon.ico",
-      "sourceName": "नेपालन्युज",
-      "publishedTime": "2026-12-15T11:19:18+00:00",
-      "articleUrl": "https://nepalnews.com/2026/12/15/ncp-warns-that-uml-will-not-lead-the-next-government-if-it-changes-the-chief-minister/",
-      "category": "business"
-    },
-    {
-      "title": "फर्जी कागजात र सरुवा प्रकरणमा गाउँपालिका अध्यक्षसहित ८ जनाविरुद्ध मुद्दा",
-      "description": "काठमाडौँ । रौतहटको दुर्गा भगवती गाउँपालिकाका अध्यक्ष शम्भुकुमार सिंहसहित आठ जनाविरुद्ध अख्तियार दुरुपयोग अनुसन्धान आयोगले भ्रष्टाचार मुद्दा दायर गरेको छ । श्री सरस्वती माध्यमिक विद्यालय, पिपरा भलोहियालगायतका विद्यालयमा फर्जी कागजातका आधारमा शिक्षक नियुक्ति तथा सरुवा गरी",
-      "imageUrl": "https://rpcdn.ratopati.com/media/albums/ciaa_akhtiyar_nepal_8cg9ER8zqm.jpg",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-15T11:17:47+00:00",
-      "articleUrl": "https://www.ratopati.com/story/611945/case-filed-against-8-people-including-the-village-council-chairman-in-fake-documents-and-transfer-case",
-      "category": "national"
-    },
-    {
-      "title": "भेनेजुएलामा १२०० जनालाई आममाफी",
-      "description": "भेनेजुएलाकी अन्तरिम राष्ट्रपति डेल्सी रोड्रिगेजले राजनीतिक बन्दीसहित करिब १२०० जनालाई आममाफी दिएका छन्।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/vene.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:16:51+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077774/amnesty-for-1200-people-in-venezuela",
-      "category": "national"
-    },
-    {
-      "title": "ग्लोबल इक्विटी फन्डको सौर्य ऊर्जा लगानी २२७.५ मेगावाट पुग्यो",
-      "description": "२९ मंसिर, काठमाडौं । ग्लोबल इक्विटी फन्ड लिमिटेड (जीईएफ)ले नेपालमा सौर्य ऊर्जा क्षेत्रमा आफ्नो लगानी विस्तार गर्दै कुल २२७.५ मेगावाट क्षमताका आयोजनामा लगानी प्रतिबद्धता जनाएको छ । फन्डले अब ब्याट्री ऊर्जा भण्डारण प्रणालीसहितका सौर्य ऊर्जा आयोजनामा समेत लगानी विस्तार गर्ने योजना अघि सारेको छ । जीईएफले आफ्नो स्थायी पुँजी लगानी माध्यम नेपाल इन्फ्रास्ट्रक्चर फन्",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/global_equity.jpeg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-15T11:16:46+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2077771/global-equity-funds-solar-energy-investment-reaches-227-5-mw",
-      "category": "business"
-    },
-    {
-      "title": "पाडा बिक्रीको २ लाख १६ हजार लुट्न छिमेकीको हत्या",
-      "description": "विराटनगर । मोरङको सुनवर्षी नगरपालिका–५, गुहास टोलमा दुई हल पाडा बिक्री गरेको २ लाख १६ हजार रुपैयाँ लुट्ने उद्देश्यले एक व्यक्तिले आफ्नै छिमेकीको हत्या गरेको प्रहरी अनुसन्धानबाट खुलेको छ। पाडा बिक्रीमा मध्यस्थता गरेका छिमेकीले नै रकम हात पार्न ५६ वर्षीय बुद्धिनारायण ऋषिदेवको हत्या गरेको खुलेको हो। हत्याको आरोपमा प्रहरीले सोही टोलका ३४ वर्षीय महादेव साहलाई […]",
-      "imageUrl": "",
-      "sourceLogo": "https://nepalnews.com/favicon.ico",
-      "sourceName": "नेपालन्युज",
-      "publishedTime": "2026-12-15T11:16:21+00:00",
-      "articleUrl": "https://nepalnews.com/2026/12/15/neighbor-murdered-to-steal-rs-216000-from-pada-sale/",
-      "category": "business"
-    },
-    {
-      "title": "लिङ्देनको नयाँ शक्ति सन्तुलन",
-      "description": "राष्ट्रिय प्रजातन्त्र पार्टी (राप्रपा) को आठौँ महाधिवेशनले राजेन्द्रप्रसाद लिङ्देनलाई पुनः अध्यक्ष निर्वाचित गर्दै आगामी कार्यकालका लागि नयाँ नेतृत्व चयन गरेको छ। अध्यक्ष पदमा लिङ्देनले २ हजार ९२ मत प्राप्त गर्दा उनका प्रतिस्पर्धी ज्ञानबहादुर शाहीले १ हजार २९१ मत पाए। दुवैबीचको मतान्तर ८०१ छ। तर यो निर्वाचनको सबैभन्दा चर्चित परिणाम अध्यक्षको जित मात्रै होइन।",
-      "imageUrl": "",
-      "sourceLogo": "https://nepalnews.com/favicon.ico",
-      "sourceName": "नेपालन्युज",
-      "publishedTime": "2026-12-15T11:15:23+00:00",
-      "articleUrl": "https://nepalnews.com/2026/12/15/lingdens-new-balance-of-power/",
-      "category": "business"
-    },
-    {
-      "title": "निजी मेडिकल कलेजका इन्टर्न चिकित्सक आन्दोलनमा",
-      "description": "काठमाडौँ, मङ्सिर २९ गते । निजी मेडिकल कलेज तथा शिक्षण अस्पतालमा कार्यरत इन्टर्न चिकित्सकहरूले आफूहरूले पाउनुपर्ने पारिश्रमिक र श्रम अधिकार सुनिश्चित गर्न माग गर्दै आन्दोलन सुरु गर्...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/396567/conversions/doctor--original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-12-15T11:14:41+00:00",
-      "articleUrl": "https://gorkhapatraonline.com/news/232789",
-      "category": "national"
-    },
-    {
-      "title": "रुस र युक्रेनबिच अहिलेसम्मकै ठुलो संख्यामा बन्दी साटासाट हुँदै, दुवै पक्षबाट १ हजार ७०२ जनालाई रिहा गरिने",
-      "description": "किभ । रुस र युक्रेनले युद्ध सुरु भएयताकै सबैभन्दा ठुलो बन्दी साटासाट गर्ने भएका छन् । आगामी दुई दिनभित्र बेलारुसमा हुने यस प्रक्रियामा दुवै पक्षबाट करिब १ हजार ७०२ जना युद्धबन्दीलाई रिहा गरिने अमेरिकी राष्ट्रपति",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/image-55_hngOICgycV.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-15T11:13:50+00:00",
-      "articleUrl": "https://www.ratopati.com/story/611944/russia-and-ukraine-to-exchange-largest-ever-number-of-prisoners-release-1702-from-both-sides",
-      "category": "national"
-    },
-    {
-      "title": "सामसङको विन्टर अफर– २५ प्रतिशतसम्म क्यासब्याक, साउन्डबार र १२ महिनासम्म नेट टिभी प्याकेज निःशुल्क",
-      "description": "काठमाडौं । सामसङ नेपालले आफ्ना टिभी, रेफ्रिजरेटर, वासिङ मेसिन र एसीमा जाडोको विशेष अफर साथै आकर्षक क्यासब्याक र निःशुल्क उपहार अफर ल्याएको छ । ‘जाडो बाहिरै रहोस्, खुसी घरभित्रै’ क्याम्पेनमा सामसङले यस जाडोमा आफ्ना नयाँ प्रविधिका होम अप्लाएन्समार्फत दैनिक जीवनलाई अझ न्यानो, सजिलो र आरामदायी बनाउने लक्ष्य राखेको कम्पनीले जनाएको छ । कम्पनीका अनुसार यो ...",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-15T11:11:56+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/samsungs-winter-offer-up-to-25-percentage-cashback-a-soundbar-and-a-net-tv-package-for-up-to-12-months-for-free",
-      "category": "national"
     }
   ]
 }
