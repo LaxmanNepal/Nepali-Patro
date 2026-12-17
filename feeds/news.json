@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-17T20:27:19.482534+00:00",
-  "lastSuccessfulUpdate": "2026-12-17T20:27:19.482534+00:00",
-  "newestPublishedTime": "2026-12-17T18:14:00+00:00",
+  "updatedAt": "2026-12-17T23:44:16.524063+00:00",
+  "lastSuccessfulUpdate": "2026-12-17T23:44:16.524063+00:00",
+  "newestPublishedTime": "2026-12-17T23:20:55+00:00",
   "status": "fresh",
   "source": "feeds/feeds.js",
   "feedCount": 34,
-  "successfulFeeds": 31,
-  "failedFeeds": 3,
+  "successfulFeeds": 30,
+  "failedFeeds": 4,
   "failedFeedDetails": [
     {
       "url": "https://www.lokaantar.com/feed",
@@ -19,9 +19,23 @@
     {
       "url": "https://nepalpress.com/feed/",
       "error": "ParseError: XML or text declaration not at start of entity: line 2, column 0"
+    },
+    {
+      "url": "https://ictframe.com/feed",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
   "items": [
+    {
+      "title": "डलर, पाउन्ड र स्विस फ्र्यांकको भाउ बढ्यो, युरोको घट्यो",
+      "description": "३ पुस, काठमाडौं । नेपाल राष्ट्र बैंकका अनुसार आज अमेरिकी, अष्ट्रेलियन, क्यानेडियन र सिंगापुर डलरको भाउ बढेको छ । पाउन्ड स्टर्लिङ र स्विस फ्र्यांकको भाउ पनि बढ्दा युरोपियन युरोको भाउ भने घटेको छ । आज अमेरिकी डलर एकको खरिददर १४७ रुपैयाँ ३८ पैसा र बिक्रीदर १४७ रुपैयाँ ९८ पैसा छ । हिजो अमेरिकी डलर एकको […]",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2016/06/dollar-and-euro.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-17T23:20:55+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2079529/dollar-pound-and-swiss-franc-rise-euro-falls",
+      "category": "national"
+    },
     {
       "title": "१२ बजे १२ समाचार : सैनिक मारिएको घटनामा बोल्यो सरकार, सहकारीमार्फत डीडीसीको २५ करोड अपचलन",
       "description": "काठमाडौँ । आज मिति २०८३ साल पुस महिनाको २ गते बिहीबार । आज दिनभरका मुख्यमुख्य घटनाक्रमसहित रातोपाटीको रात्रिकालीन प्रस्तुति रातोपाटी ब्रिफिङमा १२ बजे १२ समाचार लिएर हाजिर भएका छौँ– १. शशांक समूहलाई धक्का नेपाली कांग्रेसको शशांक समूहले",
@@ -5011,16 +5025,6 @@
       "publishedTime": "2026-12-16T17:27:32+00:00",
       "articleUrl": "https://www.hamrokhelkud.com/detail/175812",
       "category": "sports"
-    },
-    {
-      "title": "सिरियामा नेपाली सैनिकमाथि आक्रमणको निन्दा, नेपालले इजरायलसँग माग्यो जानकारी",
-      "description": "१ पुस, काठमाडौ‌ । नेपालले सिरियामा संयुक्त राष्ट्रसङ्घीय शान्ति मिसनमा कार्यरत २ नेपाली शान्ति सैनिकको मृत्यु भएको घटनाबारे विस्तृत विवरण उपलब्ध गराउन इजरायल र संयुक्त राष्ट्रसंघलाई अनुरोध गरेको छ । परराष्ट्रमन्त्री शिशिर खनालले इजरायलका विदेशमन्त्री यायर लापिडसँग बुधबार राति टेलिफोन गरेर घटनाबारे सोधेका थिए । इजरायलले सिरियामा गरेको आक्रमणका क्रममा संयुक्त ",
-      "imageUrl": "",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-16T17:24:20+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2078759/nepal-condemns-attack-on-nepali-soldiers-in-syria-seeks-information-from-israel",
-      "category": "national"
     }
   ]
 }
