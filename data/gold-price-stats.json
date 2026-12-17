@@ -2,7 +2,7 @@
   "schema": "gold-price-stats/v1",
   "source": "Nepal Gold and Silver Dealers Association (NEGOSIDA)",
   "sourceUrl": "https://negosida.org/",
-  "generatedAt": "2026-12-17T07:16:23.703194+05:45",
+  "generatedAt": "2026-12-17T13:31:49.051018+05:45",
   "latestDate": "2026-12-17",
   "windows": {
     "7": {
@@ -30,11 +30,11 @@
         "count": 7,
         "min": 3125.0,
         "max": 3395.0,
-        "average": 3246.43,
+        "average": 3247.86,
         "first": 3275.0,
-        "last": 3125.0,
-        "change": -150.0,
-        "change_percent": -4.58
+        "last": 3135.0,
+        "change": -140.0,
+        "change_percent": -4.27
       }
     },
     "30": {
@@ -62,11 +62,11 @@
         "count": 30,
         "min": 3065.0,
         "max": 3920.0,
-        "average": 3449.67,
+        "average": 3450.0,
         "first": 3920.0,
-        "last": 3125.0,
-        "change": -795.0,
-        "change_percent": -20.28
+        "last": 3135.0,
+        "change": -785.0,
+        "change_percent": -20.03
       }
     },
     "90": {
@@ -94,11 +94,11 @@
         "count": 73,
         "min": 3065.0,
         "max": 4985,
-        "average": 4011.1,
+        "average": 4011.23,
         "first": 4985,
-        "last": 3125.0,
-        "change": -1860.0,
-        "change_percent": -37.31
+        "last": 3135.0,
+        "change": -1850.0,
+        "change_percent": -37.11
       }
     },
     "365": {
@@ -126,11 +126,11 @@
         "count": 73,
         "min": 3065.0,
         "max": 4985,
-        "average": 4011.1,
+        "average": 4011.23,
         "first": 4985,
-        "last": 3125.0,
-        "change": -1860.0,
-        "change_percent": -37.31
+        "last": 3135.0,
+        "change": -1850.0,
+        "change_percent": -37.11
       }
     }
   }
