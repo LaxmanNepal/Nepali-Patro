@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18T19:54:28.399486+00:00",
-  "lastSuccessfulUpdate": "2026-12-18T19:54:28.399486+00:00",
+  "updatedAt": "2026-12-18T23:12:36.199091+00:00",
+  "lastSuccessfulUpdate": "2026-12-18T23:12:36.199091+00:00",
   "newestPublishedTime": "2026-12-18T19:10:15+00:00",
   "status": "fresh",
   "source": "feeds/feeds.js",
   "feedCount": 34,
-  "successfulFeeds": 29,
-  "failedFeeds": 5,
+  "successfulFeeds": 28,
+  "failedFeeds": 6,
   "failedFeedDetails": [
     {
       "url": "https://rajdhanidaily.com/feed",
@@ -23,6 +23,10 @@
     {
       "url": "https://nepalpress.com/feed/",
       "error": "ParseError: XML or text declaration not at start of entity: line 2, column 0"
+    },
+    {
+      "url": "https://bankingkhabar.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.vikasnews.com/feed",
