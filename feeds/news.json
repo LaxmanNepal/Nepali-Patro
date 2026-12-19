@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T17:47:36.325918+00:00",
-  "lastSuccessfulUpdate": "2026-12-19T17:47:36.325918+00:00",
-  "newestPublishedTime": "2026-12-19T17:43:34+00:00",
+  "updatedAt": "2026-12-19T20:34:16.299201+00:00",
+  "lastSuccessfulUpdate": "2026-12-19T20:34:16.299201+00:00",
+  "newestPublishedTime": "2026-12-19T18:40:12+00:00",
   "status": "fresh",
   "source": "feeds/feeds.js",
   "feedCount": 34,
@@ -22,6 +22,36 @@
     }
   ],
   "items": [
+    {
+      "title": "हालान्डको २ गोलमा सिटीको जित",
+      "description": "",
+      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/IMG_6090-1797705601.png",
+      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
+      "sourceName": "हाम्रो खेलकुद",
+      "publishedTime": "2026-12-19T18:40:12+00:00",
+      "articleUrl": "https://www.hamrokhelkud.com/detail/175836",
+      "category": "sports"
+    },
+    {
+      "title": "१२ बजे १२ समाचार : खोकनाको १० वर्षे विवाद टुङ्गिने चरणमा, दूधको मूल्य वृद्धिले उपभोक्तालाई भार",
+      "description": "काठमाडौँ । आज मिति २०८३ साल पुस महिनाको ४ गते शनिबार । आज दिनभरका मुख्यमुख्य घटनाक्रमसहित रातोपाटीको रात्रिकालीन प्रस्तुती ‘रातोपाटी ब्रिफिङ’ मा १२ बजे १२ समाचार लिएर हाजिर भएका छौँ– १. रवि लामिछानेको मुद्दा फिर्ता विवाद राष्ट्रिय",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/cover-recovered-recovered_5LELETPpPD.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-19T18:14:00+00:00",
+      "articleUrl": "https://www.ratopati.com/story/612888/12-oclock-12-news-khokanas-10-year-dispute-nears-conclusion-milk-price-hike-burdens-consumers",
+      "category": "national"
+    },
+    {
+      "title": "गिल र कोहलीको शतकमा भारतको सानदार जित",
+      "description": "",
+      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/IMG_6088-1797703145.jpeg",
+      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
+      "sourceName": "हाम्रो खेलकुद",
+      "publishedTime": "2026-12-19T17:59:00+00:00",
+      "articleUrl": "https://www.hamrokhelkud.com/detail/175835",
+      "category": "sports"
+    },
     {
       "title": "कुरियर सेवालाई व्यवस्थित गर्न छुट्टै नियामक निकाय गठन गर्न माग [भिडियो]",
       "description": "",
@@ -4990,36 +5020,6 @@
       "sourceName": "नेपालन्युज",
       "publishedTime": "2026-12-18T13:18:29+00:00",
       "articleUrl": "https://nepalnews.com/2026/12/18/prime-ministers-office-ranks-11th-in-government-performance-evaluation/",
-      "category": "business"
-    },
-    {
-      "title": "इसेवा र सिटिजन्स बैंकबीच भर्चुअल क्रेडिट कार्ड सेवा सञ्चालनसम्बन्धी सम्झौता, अब इसेवा एपमै क्रेडिट कार्ड उपलब्ध",
-      "description": "काठमाडौं । नेपालको अग्रणी भुक्तानी प्रदायक इसेवा लिमिटेड र सिटिजन्स बैंक इन्टरनेसनल लिमिटेडबीच भर्चुअल क्रेडिट कार्ड सञ्चालनसम्बन्धी सम्झौता भएको छ । गत बुधबार सिटिजन्स बैंक इन्टरनेसनलको मुख्यालयमा आयोजित एक समारोहका बीच दुवै संस्थाका उच्च पदस्थ अधिकारीहरूले उक्त सम्झौता पत्रमा हस्ताक्षर गरेका हुन् । यस रणनीतिक सहकार्यअन्तर्गत इसेवाले भर्चुअल क्रेडिट कार्ड प",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-18T13:16:24+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/agreement-between-esewa-and-citizens-bank-to-operate-virtual-credit-card-service",
-      "category": "national"
-    },
-    {
-      "title": "वैदेशिक रोजगारसम्बन्धी ५३१ उजुरी",
-      "description": "मकवानपुर। बागमती प्रदेशमा गत आर्थिक वर्षमा वैदेशिक रोजगारसम्बन्धी ५३१ वटा उजुरी दर्ता भएका छन्। प्रदेशमा दर्ता उजुरी मध्ये ३०६ वटा समाधान भएका छ । प्रदेशमा दर्ता भएका उजुरीमध्ये ५७.६ प्रतिशत समाधान भएका हुन्। मन्त्रालयका अनुसार उजुरी",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/pgm_UXIpBTqzlY.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-18T13:16:07+00:00",
-      "articleUrl": "https://www.ratopati.com/story/612688/531-complaints-related-to-foreign-employment",
-      "category": "national"
-    },
-    {
-      "title": "शशांकको कठिन राजनीतिक यात्रा",
-      "description": "निर्वाचन आयोगले नेपाली कांग्रेसको शशांक कोइराला नेतृत्वको केन्द्रीय कार्यसमितिलाई अभिलेखमा अद्यावधिक गर्न अस्वीकार गरेपछि देउवा पक्षको राजनीतिक यात्रा नयाँ मोडमा पुगेको छ। पार्टीको नाम, झण्डा र चुनाव चिह्न गगन थापा नेतृत्वको कार्यसमितिका नाममा अद्यावधिक भइसकेको अवस्थामा आयोगले अर्को कार्यसमितिको विवरण थप्न आवश्यक नरहेको निष्कर्ष निकालेको छ। यससँगै शशांक कोइर",
-      "imageUrl": "",
-      "sourceLogo": "https://nepalnews.com/favicon.ico",
-      "sourceName": "नेपालन्युज",
-      "publishedTime": "2026-12-18T13:15:16+00:00",
-      "articleUrl": "https://nepalnews.com/2026/12/18/shashanks-difficult-political-journey/",
       "category": "business"
     }
   ]
