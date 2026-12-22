@@ -3,30 +3,30 @@
   "date_ad": "2026-12-22",
   "source": "Nepal Gold and Silver Dealers Association (NEGOSIDA)",
   "sourceUrl": "https://negosida.org/",
-  "updatedAt": "2026-12-22T06:46:02.972907+05:45",
+  "updatedAt": "2026-12-22T13:17:57.871904+05:45",
   "gold": {
     "type": "छापावाल",
     "unit": "प्रति तोला",
-    "price": "२४९,२००",
-    "change": "-०",
-    "trend": "flat",
-    "_numeric": 249200.0
+    "price": "२४५,१००",
+    "change": "-४,१००",
+    "trend": "down",
+    "_numeric": 245100.0
   },
   "silver": {
     "type": "चाँदी",
     "unit": "प्रति तोला",
-    "price": "३,१३०",
-    "change": "-०",
-    "trend": "flat",
-    "_numeric": 3130.0
+    "price": "३,०६०",
+    "change": "-७०",
+    "trend": "down",
+    "_numeric": 3060.0
   },
   "details": {
-    "fine_gold_tola": 249200.0,
-    "gold_22k_tola": 228270.0,
-    "silver_tola": 3130.0,
-    "fine_gold_10g": 213650.0,
-    "gold_22k_10g": 195705.0,
-    "silver_10g": 2683.5
+    "fine_gold_tola": 245100.0,
+    "gold_22k_tola": 224510.0,
+    "silver_tola": 3060.0,
+    "fine_gold_10g": 210135.0,
+    "gold_22k_10g": 192485.0,
+    "silver_10g": 2623.5
   },
   "history": [
     {
@@ -786,12 +786,12 @@
     {
       "date_ad": "2026-12-22",
       "date_bs": "पुष ७, २०८३",
-      "fine_gold_tola": 249200.0,
-      "gold_22k_tola": 228270.0,
-      "silver_tola": 3130.0,
-      "fine_gold_10g": 213650.0,
-      "gold_22k_10g": 195705.0,
-      "silver_10g": 2683.5
+      "fine_gold_tola": 245100.0,
+      "gold_22k_tola": 224510.0,
+      "silver_tola": 3060.0,
+      "fine_gold_10g": 210135.0,
+      "gold_22k_10g": 192485.0,
+      "silver_10g": 2623.5
     }
   ]
 }
