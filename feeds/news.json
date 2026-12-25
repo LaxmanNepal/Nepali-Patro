@@ -1,17 +1,13 @@
 {
-  "updatedAt": "2026-12-24T20:05:25.785370+00:00",
-  "lastSuccessfulUpdate": "2026-12-24T20:05:25.785370+00:00",
-  "newestPublishedTime": "2026-12-24T18:33:15+00:00",
+  "updatedAt": "2026-12-25T00:01:43.629152+00:00",
+  "lastSuccessfulUpdate": "2026-12-25T00:01:43.629152+00:00",
+  "newestPublishedTime": "2026-12-24T23:59:34+00:00",
   "status": "fresh",
   "source": "feeds/feeds.js",
   "feedCount": 34,
-  "successfulFeeds": 27,
-  "failedFeeds": 7,
+  "successfulFeeds": 31,
+  "failedFeeds": 3,
   "failedFeedDetails": [
-    {
-      "url": "https://rajdhanidaily.com/feed",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
     {
       "url": "https://www.lokaantar.com/feed",
       "error": "HTTPError: HTTP Error 404: Not Found"
@@ -23,21 +19,79 @@
     {
       "url": "https://nepalpress.com/feed/",
       "error": "ParseError: XML or text declaration not at start of entity: line 2, column 0"
-    },
-    {
-      "url": "https://bankingkhabar.com/feed",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://www.vikasnews.com/feed",
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "url": "https://www.nepalitelecom.com/feed",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
   "items": [
+    {
+      "title": "सात वर्षपछि लेते–धम्पु पुल निर्माण पुनः सुरु",
+      "description": "",
+      "imageUrl": "https://nepallive.net/uploads/posts/Lete-Ghampu-1798156758.jpg",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-12-24T23:59:34+00:00",
+      "articleUrl": "https://nepallive.com/story/355082",
+      "category": "national"
+    },
+    {
+      "title": "नेपालका लागि एफएओका प्रतिनिधिमा शेन होङ नियुक्त",
+      "description": "उनी सन् २०२० मा न्युयोर्कमा सम्पर्क अधिकृतका रूपमा एफएओमा आबद्ध भएका थिए ।",
+      "imageUrl": "https://nepallive.net/uploads/posts/Shen-Hong-1798156323.jpg",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-12-24T23:52:21+00:00",
+      "articleUrl": "https://nepallive.com/story/355081",
+      "category": "national"
+    },
+    {
+      "title": "नेपाल पुलिस स्कुल डिआइजीपी रनिङ फुटबलको फाइनलमा",
+      "description": "",
+      "imageUrl": "https://nepallive.net/uploads/posts/football-1645784667-1727182386.jpg",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-12-24T23:47:37+00:00",
+      "articleUrl": "https://nepallive.com/story/355080",
+      "category": "national"
+    },
+    {
+      "title": "जयन्दु बाल सुधारगृहका करिब ६० बालकमा छालाको सङ्क्रमण",
+      "description": "नयाँ आउने बालकलाई औषधि प्रयोग गरेपछि मात्रै सुधारगृहमा राख्ने गरिएको उनले बताए ।",
+      "imageUrl": "https://nepallive.net/uploads/posts/Jayendu-Bal-Sudhar-Griha-Banke1695351518.jpg",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-12-24T23:42:54+00:00",
+      "articleUrl": "https://nepallive.com/story/355079",
+      "category": "national"
+    },
+    {
+      "title": "लोकगायिका माया गुरुङलाई मर्स्याङ्दी गाउँपालिकाको सम्मान",
+      "description": "",
+      "imageUrl": "https://nepallive.net/uploads/posts/Maya-Gurung-1798155249.jpg",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-12-24T23:34:41+00:00",
+      "articleUrl": "https://nepallive.com/story/355078",
+      "category": "national"
+    },
+    {
+      "title": "काभ्रेसहितका जिल्लामा यस वर्ष सात सय पर्यटन पूर्वाधार निर्माणका कार्यक्रम",
+      "description": "१० पुस, काभ्रेपलाञ्चोक । बागमती प्रदेश सरकारले चालु आर्थिक वर्षमा काभ्रेपलाञ्चोकसहित प्रदेशका चार जिल्लामा करिब सात सय पर्यटन प्रवर्द्धन तथा पूर्वाधार विकासका कार्यक्रम सञ्चालन गर्ने भएको छ । यसका लागि जिल्लागत रूपमा पूर्वाधार विकासका कार्यक्रम तय भइसकेका छन् । प्रदेश सरकारले उद्योग, वाणिज्य तथा पर्यटन कार्यालय काभ्रेपलाञ्चोकमार्फत काभ्रेपलाञ्चोक, सिन्धुपाल्",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2025/10/kavre-kaflethok-5.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-24T23:20:40+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2084141/700-tourism-infrastructure-construction-programs-planned-in-kavre-this-year",
+      "category": "national"
+    },
+    {
+      "title": "डलर, युरो, पाउण्ड र स्वीस फ्र्यांकको भाउ बढ्यो",
+      "description": "१० पुस, काठमाडौं । राष्ट्र बैंकले आजका लागि निर्धारण गरेको विदेशी मुद्राको विनिमयदर अनुसार अमेरिकी डलर, युरो र पाउण्डको भाउ बढेको छ । स्वीस फ्र्यांक, अष्ट्रेलियन, क्यानेडियन र सिंगापुर डलरको भाउ पनि हिजोको तुलनामा आज बढेको छ । राष्ट्र बैंकका अनुसार आज अमेरिकी डलर एकको खरिददर १४८ रुपैयाँ ४० पैसा र बिक्रीदर १४९ रुपैयाँ निर्धारण […]",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2016/06/dollar-and-euro.jpg",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-24T23:15:10+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2084078/the-dollar-euro-pound-and-swiss-franc-rose-in-value-5",
+      "category": "national"
+    },
     {
       "title": "किशनको विस्फोटक ब्याटिङमा भारतलाई सिरिज",
       "description": "",
@@ -4967,76 +5021,6 @@
       "publishedTime": "2026-12-23T15:23:46+00:00",
       "articleUrl": "https://www.onlinekhabar.com/2026/12/2083344/ciaa-files-chargesheet-against-two-individuals-including-a-sub-engineer-and-a-construction-company",
       "category": "national"
-    },
-    {
-      "title": "पोखरालाई वातावरणमैत्री पर्यटकीय सहर बनाउन तीनै तहबीच सहकार्य आवश्यक : मुख्यमन्त्री पाण्डे",
-      "description": "८ पुस, कास्की । गण्डकी प्रदेशका मुख्यमन्त्री सुरेन्द्रराज पाण्डेले पोखरालाई थप व्यवस्थित, समुन्नत र वातावरणमैत्री पर्यटकीय सहर बनाउन तीनै तहका सरकारबीच सहकार्य, समन्वय र साझा प्रयास आवश्यक रहेको बताएका छन् । पोखरा महानगरपालिकाको ६८ औं स्थापना दिवसका अवसरमा बुधबार आयोजित समारोहलाई सम्बोधन गर्दै उनले पोखराको विकास र समृद्धिका लागि प्रदेश सरकार र महानगरपालिका ब",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/10/Surendra-pandey.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-23T15:23:20+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2083342/collaboration-between-all-three-levels-is-necessary-to-make-pokhara-an-environmentally-friendly-tourist-city-chief-minister-pandey",
-      "category": "politics"
-    },
-    {
-      "title": "महोत्सवले आर्थिक गतिविधि चलायमान बनाउँछ: मुख्यमन्त्री आचार्य",
-      "description": "सिराज खान बाँके, पुस ८ गते । लुम्बिनी प्रदेशका मुख्यमन्त्री चेत नारायण आचार्यले आर्थिक बिकासका लागि स्थानीयस्तरमा आयोजना गरिने मेला महोत्सवको ठुलो महत्त्व रहेको बताउनु भएको छ। बाँक...",
-      "imageUrl": "https://gorkhapatraonline.com/storage/media/397899/conversions/unnamed-original.jpg",
-      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
-      "sourceName": "गोरखापत्र",
-      "publishedTime": "2026-12-23T15:22:36+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/233761",
-      "category": "politics"
-    },
-    {
-      "title": "ग्राहक तान्न नगद पुरस्कार र चिट्ठा योजना चलाउने टेलिकम र इन्टरनेट सेवा प्रदायकमाथि नियामकको अंकुश",
-      "description": "",
-      "imageUrl": "",
-      "sourceLogo": "https://www.techpana.com/favicon.ico",
-      "sourceName": "टेकपाना",
-      "publishedTime": "2026-12-23T15:20:49+00:00",
-      "articleUrl": "https://techpana.com/nta-bans-cash-prize-lucky-draw-schemes/",
-      "category": "technology"
-    },
-    {
-      "title": "विकासका लागि सबै एकजुट हुनुपर्ने प्रदेश प्रमुख मियाँको जोड",
-      "description": "सुदूरपश्चिम । सुदूरपश्चिम प्रदेश प्रमुख नजिर मियाँले सत्तापक्ष, प्रतिपक्ष र सबै सरोकारवाला एकजुट भएमा मात्रै विकास सम्भव हुने बताए । कैलालीको गौरीगङ्गा उद्योग वाणिज्य सङ्घको आयोजनामा आजदेखि सुरु प्रथम गौरीगङ्गा महोत्सवको उद्घाटन गर्दै उनले चुनावका बेला",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/najir-miya_o5K0CCMC5h.jpg",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-23T15:17:06+00:00",
-      "articleUrl": "https://www.ratopati.com/story/613810/provincial-chief-miya-stresses-that-everyone-should-unite-for-development",
-      "category": "national"
-    },
-    {
-      "title": "क्रिसमसको युद्धविराम सुरु हुनुअघि युक्रेनमा रुसको ठूलो आक्रमण, १९ जनाको मृत्यु",
-      "description": "युक्रेनी राष्ट्रपति भोलोदिमिर जेलेन्स्कीले रातभरको आक्रमणमा रुसले ३६ वटा ब्यालिस्टिक मिसाइलसहित कुल ७६ वटा क्षेप्यास्त्र र २४० वटा ड्रोन प्रहार गरेको बताएका छन् ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Ukraine.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-23T15:16:36+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2083338/russia-launches-major-offensive-in-ukraine-before-christmas-ceasefire-begins-killing-19",
-      "category": "national"
-    },
-    {
-      "title": "कपिलवस्तुमा २८ करोडको होल्डिङ सेन्टर प्रयोगविहीन, हस्तान्तरण अन्योलमा",
-      "description": "कपिलवस्तु । कोरोना महामारीका बेला सङ्क्रमितको उपचार तथा भारतबाट नेपाल प्रवेश गर्ने नागरिकलाई क्वारेन्टाइन र आइसोलेसनमा राख्न कपिलवस्तुको कृष्णनगरमा निर्माण गरिएको करिब २८ करोड रुपैयाँको होल्डिङ सेन्टर अहिले प्रयोगविहीन बनेको छ । मन्त्रिपरिषद्को निर्णयअनुसार नेपाली सेनामार्फत",
-      "imageUrl": "https://rpcdn.ratopati.com/media/albums/kapilbastu_hpUAuzFK1J.jpg",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-23T15:13:28+00:00",
-      "articleUrl": "https://www.ratopati.com/story/613809/holding-center-worth-rs-280-million-in-kapilvastu-is-unused-handover-in-doubt",
-      "category": "national"
-    },
-    {
-      "title": "धरानमा खुला गल्फ प्रतियोगिता हुने, विजेतालाई कार पुरस्कार",
-      "description": "",
-      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/ae3db156-16da-4e51-aa43-6dae6d34fcb2-1798038443.jpeg",
-      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
-      "sourceName": "हाम्रो खेलकुद",
-      "publishedTime": "2026-12-23T15:08:00+00:00",
-      "articleUrl": "https://www.hamrokhelkud.com/detail/175866",
-      "category": "sports"
     }
   ]
 }
