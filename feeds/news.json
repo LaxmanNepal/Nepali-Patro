@@ -1,17 +1,13 @@
 {
-  "updatedAt": "2026-12-26T19:43:58.352444+00:00",
-  "lastSuccessfulUpdate": "2026-12-26T19:43:58.352444+00:00",
-  "newestPublishedTime": "2026-12-26T18:25:00+00:00",
+  "updatedAt": "2026-12-26T23:00:18.953690+00:00",
+  "lastSuccessfulUpdate": "2026-12-26T23:00:18.953690+00:00",
+  "newestPublishedTime": "2026-12-26T20:07:43+00:00",
   "status": "fresh",
   "source": "feeds/feeds.js",
   "feedCount": 34,
-  "successfulFeeds": 27,
-  "failedFeeds": 7,
+  "successfulFeeds": 31,
+  "failedFeeds": 3,
   "failedFeedDetails": [
-    {
-      "url": "https://rajdhanidaily.com/feed",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
     {
       "url": "https://www.lokaantar.com/feed",
       "error": "HTTPError: HTTP Error 404: Not Found"
@@ -23,21 +19,29 @@
     {
       "url": "https://nepalpress.com/feed/",
       "error": "ParseError: XML or text declaration not at start of entity: line 2, column 0"
-    },
-    {
-      "url": "https://bankingkhabar.com/feed",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://www.vikasnews.com/feed",
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "url": "https://www.nepalitelecom.com/feed",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
   "items": [
+    {
+      "title": "केंद्रीय रेल राज्य मंत्री वी. सोमन्ना 2 जनवरी को आएंगे बढ़नी, चार रेल सुविधाओं की देंगे सौगात",
+      "description": "नकहा जंगल-गोंडा डेमू ट्रेन का बढ़नी तक होगा शुभारंभ, दो ट्रेनों का विस्तार और एक ट्रेन का बढ़नी में शुरू होगा ठहराव; सांसद जगदंबिका पाल भी रहेंगे मौजूद ‘हाड़ा’ विकास सिंह सिद्धार्थनगर : जिले के रेल यात्रियों के लिए नए साल की शुरुआत अच्छी खबर लेकर आ रही है। केंद्रीय रेल एवं जल शक्ति राज्य ... Read more The post केंद्रीय रेल राज्य मंत्री वी. सोमन्ना 2 जनवरी को",
+      "imageUrl": "",
+      "sourceLogo": "https://www.vikasnews.com/favicon.ico",
+      "sourceName": "विकास न्यूज",
+      "publishedTime": "2026-12-26T20:07:43+00:00",
+      "articleUrl": "https://vikasnews.com/19199/",
+      "category": "business"
+    },
+    {
+      "title": "बढ़नी और सिद्धार्थनगर स्टेशन पर यात्री सुविधाओं व विकास कार्यों का डीआरएम ने लिया जायजा",
+      "description": "कोहरे में सुरक्षित रेल संचालन को लेकर अधिकारियों को दिए सख्त निर्देश, अमृत भारत स्टेशन योजना के कार्य गुणवत्ता के साथ समय से पूरा कराने पर जोर ‘हाड़ा’ विकास सिंह सिद्धार्थनगर : पूर्वोत्तर रेलवे के लखनऊ मंडल की मंडल रेल प्रबंधक (डीआरएम) शिखा श्रीवास्तव ने शनिवार को बढ़नी और सिद्धार्थनगर रेलवे स्टेशन का व्यापक निरीक्षण ... Read more The post बढ़नी और सिद्धार्थ",
+      "imageUrl": "",
+      "sourceLogo": "https://www.vikasnews.com/favicon.ico",
+      "sourceName": "विकास न्यूज",
+      "publishedTime": "2026-12-26T19:39:00+00:00",
+      "articleUrl": "https://vikasnews.com/19188/",
+      "category": "business"
+    },
     {
       "title": "ब्राइटनको जितमा हिन्सेलवुडको २ गोल",
       "description": "",
@@ -65,7 +69,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2026-12-26T17:46:44+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234106",
+      "articleUrl": "https://gorkhapatraonline.com/news/234106",
       "category": "national"
     },
     {
@@ -75,7 +79,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2026-12-26T17:38:14+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234105",
+      "articleUrl": "https://gorkhapatraonline.com/news/234105",
       "category": "national"
     },
     {
@@ -85,7 +89,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2026-12-26T17:30:34+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234104",
+      "articleUrl": "https://gorkhapatraonline.com/news/234104",
       "category": "national"
     },
     {
@@ -95,7 +99,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2026-12-26T17:10:35+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234103",
+      "articleUrl": "https://gorkhapatraonline.com/news/234103",
       "category": "national"
     },
     {
@@ -105,7 +109,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2026-12-26T17:07:06+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234102",
+      "articleUrl": "https://gorkhapatraonline.com/news/234102",
       "category": "national"
     },
     {
@@ -135,7 +139,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2026-12-26T16:51:08+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234100",
+      "articleUrl": "https://gorkhapatraonline.com/news/234100",
       "category": "national"
     },
     {
@@ -155,7 +159,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2026-12-26T16:48:30+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234099",
+      "articleUrl": "https://gorkhapatraonline.com/news/234099",
       "category": "national"
     },
     {
@@ -205,7 +209,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2026-12-26T16:38:59+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234098",
+      "articleUrl": "https://gorkhapatraonline.com/news/234098",
       "category": "national"
     },
     {
@@ -255,7 +259,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2026-12-26T16:18:56+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234097",
+      "articleUrl": "https://gorkhapatraonline.com/news/234097",
       "category": "national"
     },
     {
@@ -455,7 +459,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2026-12-26T15:46:26+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234096",
+      "articleUrl": "https://gorkhapatraonline.com/news/234096",
       "category": "politics"
     },
     {
@@ -5017,26 +5021,6 @@
       "publishedTime": "2026-12-25T12:37:18+00:00",
       "articleUrl": "https://www.ratopati.com/story/614209/100-hectares-of-land-for-tribal-stadium-registered-in-governments-name",
       "category": "politics"
-    },
-    {
-      "title": "लगानीमैत्री वातावरणमा पर्यटन र उद्योग क्षेत्रको विकास सम्भव : उपाध्यक्ष थापा",
-      "description": "१० पुस, पोखरा । पोखरा उद्योग वाणिज्य संघका उद्योग उपाध्यक्ष संयोजक सौगात थापाले उद्योगी तथा व्यवसायीलाई राज्यले प्रोत्साहन र संरक्षण गर्ने वातावरण निर्माण भए मात्रै लगानी वृद्धि र आर्थिक समृद्धि सम्भव हुने बताएका छन् । ‘समृद्ध गण्डकी प्रदेशका लागि पर्यटन र उद्योग’ विषयक अन्तरक्रिया कार्यक्रमका संयोजक समेत रहेका थापाले धन्यवाद ज्ञापन गर्दै उद्योग व्यवसायमा सं",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Saugat-Thapa.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-25T12:37:11+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2084592/development-of-tourism-and-industry-sectors-possible-in-investment-friendly-environment-vice-president-thapa",
-      "category": "national"
-    },
-    {
-      "title": "धरान बुल्स एफसीको डाइरेक्टर अफ फुटबलमा सञ्जीव श्रेष्ठ नियुक्त",
-      "description": "धरान। नेपाल फुटबल लिग (एनएफएल) को तयारीमा रहेको धरान बुल्स एफसीले सञ्जीव श्रेष्ठलाई डाइरेक्टर अफ फुटबल पदमा नियुक्त गरेको छ। थ्री स्टार क्लब तथा नेपाली युवा राष्ट्रिय टोलीका पूर्वखेलाडी श्रेष्ठसँग घरेलु फुटबलको अनुभवसँगै अन्तर्राष्ट्रिय स्तरको प्रशिक्षण,",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/dharan-buls_YUkZXrfbq2.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-25T12:35:35+00:00",
-      "articleUrl": "https://www.ratopati.com/story/614208/sanjeev-shrestha-appointed-as-director-of-football-of-dharan-bulls-fc",
-      "category": "national"
     }
   ]
 }
