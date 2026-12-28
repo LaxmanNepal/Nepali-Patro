@@ -2,7 +2,7 @@
   "schema": "gold-price-stats/v1",
   "source": "Nepal Gold and Silver Dealers Association (NEGOSIDA)",
   "sourceUrl": "https://negosida.org/",
-  "generatedAt": "2026-12-28T08:26:08.796901+05:45",
+  "generatedAt": "2026-12-28T16:09:44.602933+05:45",
   "latestDate": "2026-12-28",
   "windows": {
     "7": {
@@ -10,31 +10,31 @@
         "count": 7,
         "min": 245100.0,
         "max": 249200.0,
-        "average": 247471.43,
+        "average": 247200.0,
         "first": 249200.0,
-        "last": 248100.0,
-        "change": -1100.0,
-        "change_percent": -0.44
+        "last": 246200.0,
+        "change": -3000.0,
+        "change_percent": -1.2
       },
       "gold_22k_tola": {
         "count": 7,
         "min": 224510.0,
         "max": 228270.0,
-        "average": 226684.29,
+        "average": 226435.71,
         "first": 228270.0,
-        "last": 227260.0,
-        "change": -1010.0,
-        "change_percent": -0.44
+        "last": 225520.0,
+        "change": -2750.0,
+        "change_percent": -1.2
       },
       "silver_tola": {
         "count": 7,
         "min": 3045.0,
         "max": 3130.0,
-        "average": 3096.43,
+        "average": 3094.29,
         "first": 3130.0,
-        "last": 3110.0,
-        "change": -20.0,
-        "change_percent": -0.64
+        "last": 3095.0,
+        "change": -35.0,
+        "change_percent": -1.12
       }
     },
     "30": {
@@ -42,31 +42,31 @@
         "count": 30,
         "min": 242600.0,
         "max": 267200.0,
-        "average": 250660.0,
+        "average": 250596.67,
         "first": 267200.0,
-        "last": 248100.0,
-        "change": -19100.0,
-        "change_percent": -7.15
+        "last": 246200.0,
+        "change": -21000.0,
+        "change_percent": -7.86
       },
       "gold_22k_tola": {
         "count": 30,
         "min": 222220.0,
         "max": 244755.0,
-        "average": 229604.67,
+        "average": 229546.67,
         "first": 244755.0,
-        "last": 227260.0,
-        "change": -17495.0,
-        "change_percent": -7.15
+        "last": 225520.0,
+        "change": -19235.0,
+        "change_percent": -7.86
       },
       "silver_tola": {
         "count": 30,
         "min": 3045.0,
         "max": 3490.0,
-        "average": 3193.17,
+        "average": 3192.67,
         "first": 3490.0,
-        "last": 3110.0,
-        "change": -380.0,
-        "change_percent": -10.89
+        "last": 3095.0,
+        "change": -395.0,
+        "change_percent": -11.32
       }
     },
     "90": {
@@ -74,31 +74,31 @@
         "count": 83,
         "min": 242600.0,
         "max": 322700,
-        "average": 280328.92,
+        "average": 280306.02,
         "first": 316700,
-        "last": 248100.0,
-        "change": -68600.0,
-        "change_percent": -21.66
+        "last": 246200.0,
+        "change": -70500.0,
+        "change_percent": -22.26
       },
       "gold_22k_tola": {
         "count": 79,
         "min": 222220.0,
         "max": 295595,
-        "average": 254898.54,
+        "average": 254876.52,
         "first": 290100,
-        "last": 227260.0,
-        "change": -62840.0,
-        "change_percent": -21.66
+        "last": 225520.0,
+        "change": -64580.0,
+        "change_percent": -22.26
       },
       "silver_tola": {
         "count": 83,
         "min": 3045.0,
         "max": 4985,
-        "average": 3902.23,
+        "average": 3902.05,
         "first": 4985,
-        "last": 3110.0,
-        "change": -1875.0,
-        "change_percent": -37.61
+        "last": 3095.0,
+        "change": -1890.0,
+        "change_percent": -37.91
       }
     },
     "365": {
@@ -106,31 +106,31 @@
         "count": 83,
         "min": 242600.0,
         "max": 322700,
-        "average": 280328.92,
+        "average": 280306.02,
         "first": 316700,
-        "last": 248100.0,
-        "change": -68600.0,
-        "change_percent": -21.66
+        "last": 246200.0,
+        "change": -70500.0,
+        "change_percent": -22.26
       },
       "gold_22k_tola": {
         "count": 79,
         "min": 222220.0,
         "max": 295595,
-        "average": 254898.54,
+        "average": 254876.52,
         "first": 290100,
-        "last": 227260.0,
-        "change": -62840.0,
-        "change_percent": -21.66
+        "last": 225520.0,
+        "change": -64580.0,
+        "change_percent": -22.26
       },
       "silver_tola": {
         "count": 83,
         "min": 3045.0,
         "max": 4985,
-        "average": 3902.23,
+        "average": 3902.05,
         "first": 4985,
-        "last": 3110.0,
-        "change": -1875.0,
-        "change_percent": -37.61
+        "last": 3095.0,
+        "change": -1890.0,
+        "change_percent": -37.91
       }
     }
   }
