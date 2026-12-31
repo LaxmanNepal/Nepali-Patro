@@ -1,9 +1,9 @@
 {
-  "date_bs": "पुष १५, २०८३",
-  "date_ad": "2026-12-30",
+  "date_bs": "पुष १६, २०८३",
+  "date_ad": "2026-12-31",
   "source": "Nepal Gold and Silver Dealers Association (NEGOSIDA)",
   "sourceUrl": "https://negosida.org/",
-  "updatedAt": "2026-12-30T13:05:42.501890+05:45",
+  "updatedAt": "2026-12-31T07:43:02.393451+05:45",
   "gold": {
     "type": "छापावाल",
     "unit": "प्रति तोला",
@@ -856,6 +856,16 @@
     {
       "date_ad": "2026-12-30",
       "date_bs": "पुष १५, २०८३",
+      "fine_gold_tola": 246200.0,
+      "gold_22k_tola": 225520.0,
+      "silver_tola": 3095.0,
+      "fine_gold_10g": 211075.0,
+      "gold_22k_10g": 193345.0,
+      "silver_10g": 2653.5
+    },
+    {
+      "date_ad": "2026-12-31",
+      "date_bs": "पुष १६, २०८३",
       "fine_gold_tola": 246200.0,
       "gold_22k_tola": 225520.0,
       "silver_tola": 3095.0,
