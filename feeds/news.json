@@ -1,13 +1,17 @@
 {
-  "updatedAt": "2026-12-31T16:16:54.964451+00:00",
-  "lastSuccessfulUpdate": "2026-12-31T16:16:54.964451+00:00",
-  "newestPublishedTime": "2026-12-31T16:15:09+00:00",
+  "updatedAt": "2026-12-31T21:52:58.035339+00:00",
+  "lastSuccessfulUpdate": "2026-12-31T21:52:58.035339+00:00",
+  "newestPublishedTime": "2026-12-31T18:33:01+00:00",
   "status": "fresh",
   "source": "feeds/feeds.js",
   "feedCount": 34,
-  "successfulFeeds": 31,
-  "failedFeeds": 3,
+  "successfulFeeds": 30,
+  "failedFeeds": 4,
   "failedFeedDetails": [
+    {
+      "url": "https://www.annapurnapost.com/rss",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
     {
       "url": "https://www.lokaantar.com/feed",
       "error": "HTTPError: HTTP Error 404: Not Found"
@@ -22,6 +26,226 @@
     }
   ],
   "items": [
+    {
+      "title": "शार्क ट्यांकबाट ‘लेकबेसी’ ले पायो डेढ करोड लगानी",
+      "description": "तीन जना शार्कले ३० प्रतिशत सेयरका लागि १ करोड ५० लाख रुपैयाँ लगानी गर्ने प्रस्तावमा डिल भयो ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2027/01/NAMUNA-LEK-BESI.png",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-31T18:33:01+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2027/01/2088589/lekbase-receives-rs-15-million-investment-from-shark-tank",
+      "category": "national"
+    },
+    {
+      "title": "१२ बजे १२ समाचार : धरौटी बुझाएर रिहा भए माधव नेपाल, कर्णालीमा संसदीय समिति ‘पेन्डुलम’",
+      "description": "आज २०८३ पुस १६ गते बिहीबार । आज दिनभरका मुख्य १२ घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१२ बजे १२ समाचार’मा प्रस्तुत गरेका छौँ । १. धरौटी बुझाएर रिहा भए माधवकुमार नेपाल पूर्वप्रधानमन्त्री माधवकुमार नेपाल एक करोड धरौटी",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/cover-recovered-recovered_AoN9e7lfra.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-31T18:14:00+00:00",
+      "articleUrl": "https://www.ratopati.com/story/615527/12-oclock-12-news-madhav-kumar-nepal-released-on-bail",
+      "category": "politics"
+    },
+    {
+      "title": "रुस र युक्रेनबिच नयाँ वर्षको अवसरमा युद्धविराम, अधिकांश क्षेत्रमा पालना",
+      "description": "किएभ, पुस १६ गते । रुस र युक्रेनबिच नयाँ वर्षका अवसरमा घोषणा गरिएको युद्धविराम अधिकांश क्षेत्रमा पालना भइरहेको देखिएको छ। रुसले अग्रपङ्क्तिका युद्ध क्षेत्रमा युद्धविराम उल्लङ्घन गर...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/399097/conversions/ukraine5-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-31T18:04:07+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/234614",
+      "category": "national"
+    },
+    {
+      "title": "क्वारेन्टाइन स्थापनाका लागि प्रधानमन्त्रीलाई ज्ञापनपत्र",
+      "description": "कृष्णबहादुर धामीदार्चुला, पुस १६ गते । हालै सञ्चालनमा आएको दार्चुलास्थित महाकाली नदीमाथि निर्मित नेपाल–भारत जोड्ने मोटरेबल पुल छेउमा आवश्यक जनशक्ति र भौतिक पूर्वाधारसहित स्थायी क्व...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/399096/conversions/darchula-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-31T18:03:38+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/234613",
+      "category": "politics"
+    },
+    {
+      "title": "द्रुतमार्गको भौतिक प्रगति ५२ प्रतिशत, तीन वर्षभित्र सम्पन्न गर्ने सेनाको प्रतिबद्धता [भिडियो]",
+      "description": "",
+      "imageUrl": "https://nepalsamaya.com/uploads/posts/photo-28_5ab12973-1798739830.jpg",
+      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
+      "sourceName": "नेपाल समय",
+      "publishedTime": "2026-12-31T17:57:20+00:00",
+      "articleUrl": "https://nepalsamaya.com/detail/149009",
+      "category": "national"
+    },
+    {
+      "title": "गैरदलीय स्थानीय तहको माग गर्दै रास्वपा कार्यालयमा ध्यानाकर्षण सभा, संघर्ष जारी राख्ने चेतावनी [भिडियो]",
+      "description": "",
+      "imageUrl": "https://nepalsamaya.com/uploads/posts/photo-4_f392f1bc-1798739092.jpeg",
+      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
+      "sourceName": "नेपाल समय",
+      "publishedTime": "2026-12-31T17:55:11+00:00",
+      "articleUrl": "https://nepalsamaya.com/detail/149008",
+      "category": "politics"
+    },
+    {
+      "title": "सरकारको रवैया लोकतान्त्रिक ढंगको देखिएको छैन : विश्वप्रकाश शर्मा [भिडियो]",
+      "description": "",
+      "imageUrl": "https://nepalsamaya.com/uploads/posts/photo-3_c11979bd-(1)-1798739663.jpg",
+      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
+      "sourceName": "नेपाल समय",
+      "publishedTime": "2026-12-31T17:54:31+00:00",
+      "articleUrl": "https://nepalsamaya.com/detail/149007",
+      "category": "politics"
+    },
+    {
+      "title": "मेलमिलापसम्बन्धी विधेयकमा आठ विषय टुङ्ग्याउनुपर्ने छ : मन्त्री गौतम [भिडियो]",
+      "description": "",
+      "imageUrl": "https://nepalsamaya.com/uploads/posts/photo_c22a0e87-1798739091.jpg",
+      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
+      "sourceName": "नेपाल समय",
+      "publishedTime": "2026-12-31T17:53:26+00:00",
+      "articleUrl": "https://nepalsamaya.com/detail/149006",
+      "category": "politics"
+    },
+    {
+      "title": "‘हिप्पी स्टे’ ले पायो शार्क ट्यांकबाट २ करोड लगानी",
+      "description": "२५ प्रतिशत सेयरका लागि २ करोड रुपैयाँ लगानी गर्ने शार्क क्याबिनेट श्रेष्ठको प्रस्ताव गौतमले स्वीकारे ।",
+      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/HIPPE-STAY.png",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-31T17:53:17+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2088586/hippie-stay-gets-20-million-rupees-investment-from-shark-tank",
+      "category": "national"
+    },
+    {
+      "title": "सिंहदरबार नजिक डिल्लीबजारमा सरकारविरुद्ध विप्लव समूहका युवाहरूको मसाल जुलुस [भिडियो]",
+      "description": "",
+      "imageUrl": "https://nepalsamaya.com/uploads/posts/photo-2_570db6ea-1798739569.png",
+      "sourceLogo": "https://nepalsamaya.com/favicon.ico",
+      "sourceName": "नेपाल समय",
+      "publishedTime": "2026-12-31T17:52:56+00:00",
+      "articleUrl": "https://nepalsamaya.com/detail/149005",
+      "category": "politics"
+    },
+    {
+      "title": "नयाँ वर्षको पूर्वसन्ध्यामा उपत्यकामा ट्राफिक निगरानी कडा",
+      "description": "काठमाडौँ, पुस १६ गते । अङ्ग्रेजी नयाँ वर्ष सन् २०२७ को पूर्वसन्ध्यामा काठमाडौँ उपत्यकामा सुरक्षा तथा ट्राफिक व्यवस्थापनलाई प्रभावकारी बनाउन ट्राफिक प्रहरी २४ सै घण्टा परिचालन हुने...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/399094/conversions/image_10f4b0f6-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-31T17:45:34+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/234612",
+      "category": "national"
+    },
+    {
+      "title": "अङ्ग्रेजी नयाँ वर्ष : ठमेलमा पर्यटकको चहलपहल",
+      "description": "काठमाडौँ, पुस १६ गते । अङ्ग्रेजी नयाँ वर्ष सन् २०२७ को स्वागतका लागि काठमाडौँको प्रमुख पर्यटकीय गन्तव्य ठमेल उल्लासमय बनेको छ ।नयाँ वर्ष सुरु हुन केही घण्टामात्र बाँकी रहँदा ठमेलका...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/399093/conversions/1000246637-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-31T17:31:12+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/234611",
+      "category": "national"
+    },
+    {
+      "title": "एक करोड धरौटी बुझाएर घर फर्किए माधव नेपाल",
+      "description": "१६ पुस, काठमाडौं । पूर्वप्रधानमन्त्री माधव कुमार नेपाल विशेष अदालतले मागे अनुसारको एक करोड रुपैयाँ धरौटी बुझाएका छन् । यससँगै उनले अब बाहिरै रहेर मुद्दा लड्न पाउने छन् । सरकारीकरण हुनुपर्ने जग्गा सट्टापट्टा गरेर बिक्री गर्न मन्त्रिपरिषदबाट अनुमति दिएको आरोपमा भ्रष्टाचार मुद्दा खेपेका नेपाललाई आज विशेष अदालतले एक करोड धरौटी माग गरेको थियो । विशेष […]",
+      "imageUrl": "",
+      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
+      "sourceName": "अनलाइनखबर",
+      "publishedTime": "2026-12-31T17:19:00+00:00",
+      "articleUrl": "https://www.onlinekhabar.com/2026/12/2088581/madhav-nepal-returns-home-after-posting-a-bail-of-rs-10-million",
+      "category": "national"
+    },
+    {
+      "title": "अतिसबाजीसहित सिड्नीमा अङ्ग्रेजी नयाँ वर्ष २०२७ को स्वागत",
+      "description": "अस्ट्रेलिया । अस्ट्रेलियाको प्रसिद्ध बन्दरगाह सहर सिड्नीमा भव्य अतिसबाजीसहित नयाँ वर्ष सन् २०२७ को भव्य स्वागत गरिएको छ । आफूलाई ‘विश्वको नयाँ वर्षको राजधानी’ भन्ने सिड्नी नयाँ वर्षलाई स्वागत गर्ने विश्वका प्रमुख सहरमध्ये एक हो। शुक्रबार मध्यरातमा",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/capture_bPwIxBuPLP.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-31T17:03:54+00:00",
+      "articleUrl": "https://www.ratopati.com/story/615526/sydney-welcomes-english-new-year-2027-with-fanfare",
+      "category": "national"
+    },
+    {
+      "title": "ट्रमा सेन्टरमा १२८ स्लाइसको अत्याधुनिक सिटी स्क्यान सञ्चालनमा",
+      "description": "सराेज ढुङ्गेल काठमाडौँ, पुस १६ गते । राष्ट्रिय ट्रमा सेन्टरले १२८ स्लाइस क्षमताको अत्याधुनिक सिटी स्क्यान मेसिन सञ्चालनमा ल्याएको छ । दुर्घटनामा परी घाइते भएका तथा आकस्मिक उपचारका...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/399091/conversions/1798723733586-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-31T16:55:51+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/234609",
+      "category": "national"
+    },
+    {
+      "title": "लेकसाइडमा अंग्रेजी नयाँ वर्षको रमझम, उर्लियो भीड (तस्बिरहरू)",
+      "description": "पोखरा । अंग्रेजी नयाँ वर्ष २०२७ लाई स्वागत गर्न पोखराको लेकसाइडमा सर्वसाधारणको ठुलो भीड लागेको छ । नयाँ वर्षको उल्लासमा रमाउन पुगेका पोखरेली, स्वदेशी तथा विदेशी पर्यटकको बाक्लो उपस्थितिले लेक साइडका सडक, होटल तथा रेस्टुरेन्टमा",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/cover-recovered-recovered_LntWFL51UT.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-31T16:44:13+00:00",
+      "articleUrl": "https://www.ratopati.com/story/615525/english-new-years-eve-celebrations-at-lakeside-crowds-roar-photos",
+      "category": "national"
+    },
+    {
+      "title": "जमुनाहा नाकाबाट चार सय २२ महिला तथा बालबालिकाको उद्धार",
+      "description": "सिराज खानबाँके, पुस १६ गते । मानव बेचबिखनको उच्च जोखिममा रहेको पश्चिम नेपालको प्रमुख नाका जमुनाहा नाकाबाट बेचबिखनको जोखिममा रहेका चार सय २२ जना महिला तथा बालबालिकाको उद्धार गरिएको...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/399090/conversions/maeeti-nepal-nepalgunj-ko-programm-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-31T16:43:25+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/234608",
+      "category": "national"
+    },
+    {
+      "title": "एक करोडको बैंक ग्यारेन्टी बुझाएर रिहा भए माधवकुमार नेपाल",
+      "description": "काठमाडौं । पूर्वप्रधानमन्त्री तथा नेकपाका सहसंयोजक माधवकुमार नेपाल एक करोड रुपैयाँ बराबरको बैंक ग्यारेन्टी बुझाएर रिहा भएका छन्। मोरङको सार्वजनिक जग्गा हिनामिना प्रकरणमा विशेष अदालतले एक करोड रुपैयाँ धरौटी माग गरेपछि उनले बैंक जमानत बुझाएका हुन्। बिहीबार विशेष अदालतका न्यायाधीशहरू बासुदेव आचार्य, नारायणप्रसाद पौडेल र उमेश कोइरालाको इजलासले नेपालसँग एक करोड र",
+      "imageUrl": "",
+      "sourceLogo": "https://nepalnews.com/favicon.ico",
+      "sourceName": "नेपालन्युज",
+      "publishedTime": "2026-12-31T16:37:38+00:00",
+      "articleUrl": "https://nepalnews.com/2026/12/31/madhav-kumar-nepal-released-after-paying-a-bank-guarantee-of-rs-10-million/",
+      "category": "business"
+    },
+    {
+      "title": "लस एन्जलस ओलम्पिकमा क्रिकेट : पाँच टोली पक्का, एक स्थानका लागि आठ टोली भिड्ने",
+      "description": "सन् २०२८ मा अमेरिकाको लस एन्जलसमा आयोजना हुने ओलम्पिक खेलकुदमा क्रिकेटतर्फ प्रतिस्पर्धा गर्ने पाँच पुरुष टोलीको टुंगो लागेको छ।",
+      "imageUrl": "",
+      "sourceLogo": "https://www.setopati.com/favicon.ico",
+      "sourceName": "सेतोपाटी",
+      "publishedTime": "2026-12-31T16:31:00+00:00",
+      "articleUrl": "https://www.setopati.com/sports/cricket/406117",
+      "category": "national"
+    },
+    {
+      "title": "आगलागीबाट एक करोड १५ लाख बराबरको क्षति",
+      "description": "सरिता दाहालहेटौंडा, पुस १६ गते। मकवानपुर जिल्लाको थाहा नगरमा तीन वटा घरमा आगलागी हुँदा एक करोड १५ लाख रुपियाँ बराबरको क्षति भएको छ।बिहीबार मकवानपुर जिल्लाको थाहा नगरपालिका ७ ओखरगा...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/399089/conversions/agalagi-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2026-12-31T16:27:41+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/234607",
+      "category": "national"
+    },
+    {
+      "title": "स्थानीयतहबाटै भूमि व्यवस्थापन सेवा सुरु",
+      "description": "बागलुङको गलकोट नगरपालिकाले स्थानीय तहबाटै भूमि व्यवस्थापनसम्बन्धी सेवा दिन थालेको छ।",
+      "imageUrl": "https://nepallive.net/uploads/posts/galkot-nagar2021-08-15-02-38-18-e1657522613376-1798734111.jpeg",
+      "sourceLogo": "https://nepallive.com/favicon.ico",
+      "sourceName": "नेपाल लाइभ",
+      "publishedTime": "2026-12-31T16:21:58+00:00",
+      "articleUrl": "https://nepallive.com/story/355726",
+      "category": "national"
+    },
+    {
+      "title": "धरौटी बुझाएर रिहा भए माधवकुमार नेपाल",
+      "description": "काठमाडौँ । पूर्वप्रधानमन्त्री माधवकुमार नेपाल १ करोड धरौटी बुझाएर रिहा भएका छन् । विशेष अदालतले रिजाल क्यानिङ्ग एण्ड कम्पनी प्रालिको हदबन्दी छुट जग्गा सट्टापट्टा तथा बिक्री वितरण सम्बन्धी भ्रष्टाचार मुद्दामा नेपालसँग एक करोड रुपैयाँ धरौटी",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/madhav-nepal-1_ciGg5Se87f.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2026-12-31T16:18:22+00:00",
+      "articleUrl": "https://www.ratopati.com/story/615523/madhav-kumar-nepal-released-on-bail",
+      "category": "national"
+    },
     {
       "title": "१० बजे १० समाचार : माधव नेपाललाई १ करोड धरौटी मागियाे, बीपीको नीतिलाई गिज्याउँदै कांग्रेस",
       "description": "आज २०८३ पुस १६ गते बिहीबार । आज दिनभरका मुख्य १० घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१० बजे १० समाचार’मा प्रस्तुत गरेका छौँ । माधवकुमार नेपाललाई १ करोड धरौटी माग्ने आदेश विशेष अदालतले मोरङको रिजाल क्यानिङ एन्ड",
@@ -4800,226 +5024,6 @@
       "sourceName": "नेपाल लाइभ",
       "publishedTime": "2026-12-30T15:31:59+00:00",
       "articleUrl": "https://nepallive.com/story/355627",
-      "category": "national"
-    },
-    {
-      "title": "कांग्रेसको आन्तरिक निर्वाचनमा प्यानल बनाउन रोक, भोजभतेर, नगद र उपहार बाँड्न नपाइने",
-      "description": "मतदातालाई दबाब दिए उम्मेदवार समेत कारबाहीमा पर्ने",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-30T15:31:28+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/formation-of-panels-prohibited-in-congress-internal-elections-distribution-of-feasts-cash-and-gifts-also-banned",
-      "category": "politics"
-    },
-    {
-      "title": "बनेपामा त्रिभुवनको शालिक पुनःनिर्माण शिलान्यास",
-      "description": "काभ्रेपलाञ्चोक। काभ्रेपलाञ्चोकको बनेपास्थित ऐतिहासिक पहिचानसँग जोडिएको राष्ट्रपिता त्रिभुवन शाहको शालिक पुनःनिर्माणको आज शिलान्यास गरिएको छ । बनेपाको चारदोबाटो चोकमा आयोजित कार्यक्रममा बनेपा नगरपालिकाका नगर प्रमुख शान्तिरत्न शाक्यले शालिक पुनःनिर्माणको शिलान्यास गरे । शिलान्यास कार्यक्रममा नगर प्रमुख शाक्यले",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/VZsugNlbll.jpg",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-30T15:30:56+00:00",
-      "articleUrl": "https://www.ratopati.com/story/615280/foundation-stone-laid-for-reconstruction-of-tribhuvan-statue-in-banepa",
-      "category": "national"
-    },
-    {
-      "title": "पक्राउ पुर्जीपछि रुद्र पाण्डेले भने : ‘नेपाल आएर अदालतमा हाजिर हुनेछु’",
-      "description": "काठमाडौँ । आफूविरुद्ध पक्राउ पुर्जी जारी भएपछि रुद्र पाण्डेले आगामी जनवरी ३० तारिखमा नेपाल फर्किएर अदालतमा हाजिर हुने बताएका छन् । नेपाल प्रहरीको साइबर ब्युरोको अनुरोधमा काठमाडौँ जिल्ला अदालतले पक्राउ पुर्जी जारी गरेपछि हाल अमेरिकामा रहेका पाण्डेले बुधबार साँझ सामाजिक सञ्जालमार्फत प्रतिक्रिया दिएका हुन् । ‘फेकुविरुद्धको आन्दोलन जारी छ ! जनवरी ३० तारिखमा नेपा",
-      "imageUrl": "",
-      "sourceLogo": "https://rajdhanidaily.com/favicon.ico",
-      "sourceName": "राजधानी",
-      "publishedTime": "2026-12-30T15:29:05+00:00",
-      "articleUrl": "https://rajdhanidaily.com/id/153890/",
-      "category": "national"
-    },
-    {
-      "title": "रूस–युक्रेनबिच १ हजार ४०४ युद्धबन्दी साटासाट हुँदै",
-      "description": "काठमाडौँ । रुस र युक्रेनले बुधबारदेखि १ हजार ४०४ युद्धबन्दी साटासाट गर्न थालेका छन् । दुवै देशले बेलारुसमा बिहीबारसम्म ७०२–७०२ जना युद्धबन्दी रिहा गर्ने सहमति गरेका छन् । सन् २०२२ फेब्रुअरीमा युद्ध सुरु भएयता दुई देशबिच",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/putin-zelensky_GU4lfxh6JC.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-30T15:28:11+00:00",
-      "articleUrl": "https://www.ratopati.com/story/615279/russia-ukraine-exchange-1404-prisoners-of-war",
-      "category": "national"
-    },
-    {
-      "title": "निशा अधिकारीको नियुक्तिलाई लिएर रास्वपा सांसदबिच जुहारी",
-      "description": "काठमाडौँ । अभिनेत्री निशा अधिकारीलाई ‘नेपाल आरोग्य पर्यटन वर्ष २०२७’ को राष्ट्रिय संयोजकमा नियुक्त गरिएको विषयमा राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सांसदबिच सामाजिक सञ्जालमा जुहारी चलेको छ । संस्कृति, पर्यटन तथा नागरिक उड्डयनमन्त्री खडकराज पौडेलको मन्त्रिस्तरीय",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/ganesh-samikshya_K1QrsUnuEZ.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-30T15:23:40+00:00",
-      "articleUrl": "https://www.ratopati.com/story/615278/rpp-mps-clash-over-nisha-adhikaris-appointment",
-      "category": "politics"
-    },
-    {
-      "title": "रेड्रागनको आधिकारिक वितरक बन्यो आईटिम",
-      "description": "विश्वप्रसिद्ध गेमिङ उपकरण ब्रान्ड रेड्रागनले नेपालका लागि आईटिम प्रालिलाई आधिकारिक वितरक नियुक्त गरेको छ।",
-      "imageUrl": "https://nepallive.net/uploads/posts/Pic_edited-1798644127.jpg",
-      "sourceLogo": "https://nepallive.com/favicon.ico",
-      "sourceName": "नेपाल लाइभ",
-      "publishedTime": "2026-12-30T15:22:34+00:00",
-      "articleUrl": "https://nepallive.com/story/355626",
-      "category": "national"
-    },
-    {
-      "title": "एमाले अध्यक्ष ओली परिवारमा फेरि शोक, दाजु पुण्यप्रसाद रहेनन्",
-      "description": "काठमाडौं । नेकपा (एमाले)का अध्यक्ष एवं पूर्वप्रधानमन्त्री केपी शर्मा ओलीको परिवारमा पुनः शोक परेको छ । अध्यक्ष ओलीका दाजु पुण्यप्रसाद ओलीको बुधबार ८३ वर्षको उमेरमा निधन भएको हो । पुण्यप्रसादको निधनपछि अध्यक्ष ओलीसहित परिवारका सदस्यहरूले उनको पार्थिव शरीरमा पुष्प अर्पण गर्दै अन्तिम बिदाइ गरेका छन् । पुण्यप्रसादको आजै पशुपति आर्यघाटमा अन्त्येष्टि गरिएको हो । अ",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-30T15:21:01+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/uml-chairman-oli-in-family-mourning-elder-brother-punya-prasad-passes-away",
-      "category": "politics"
-    },
-    {
-      "title": "महोत्तरीमा २५ हजार बढी मतदाता नाम दर्ता",
-      "description": "१५ पुस, महोत्तरी । महोत्तरी जिल्लामा गत वर्ष २०८२ फागुन २१ को प्रतिनिधिसभा निर्वाचनयता हालसम्म २५ हजार चार जनाले मतदाता नामावलीमा समावेश हुन नाम दर्ता गराएका छन् । नयाँ दर्तामध्ये गत भदौ १५ अघि निवेदन दिएका नौ हजार ६५२ जनाको नाम मतदाता नामावलीमा समावेश भइसकेको जिल्ला निर्वाचन कार्यालय महोत्तरीका जिल्ला निर्वाचन अधिकारी रञ्जिता झाले जानकारी […]",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2022/05/Matadata_Parichaya-Patra01.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-30T15:19:27+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2087820/over-25000-voters-registered-in-mahottari",
-      "category": "national"
-    },
-    {
-      "title": "जेभियर ‘ए’ र ह्वाइटहाउस अन्तिम दुईमा",
-      "description": "",
-      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/IMG_6379-1798643866.jpeg",
-      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
-      "sourceName": "हाम्रो खेलकुद",
-      "publishedTime": "2026-12-30T15:18:01+00:00",
-      "articleUrl": "https://www.hamrokhelkud.com/detail/175923",
-      "category": "sports"
-    },
-    {
-      "title": "आरुघाटमा फेला परेको नवजात शिशु श्रेष्ठ दम्पतीलाई जिम्मा लगाइयो",
-      "description": "गोरखा। गोरखाको आरुघाटमा सालनालसहित बेवारिसे अवस्थामा फेला परेका नवजात शिशुले २५ दिनपछि पारिवारिक संरक्षण पाएका छन् । एकीकृत सेवा कार्यालय गोरखाले संरक्षक नियुक्तिको वैधानिक प्रक्रिया पूरा गरी आज भीमसेनथापा गाउँपालिका–८ बोर्लाङका हरिबहादुर श्रेष्ठ दम्पतीलाई शिशुको जिम्मा",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/S1R32R6gnM.jpg",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-30T15:14:41+00:00",
-      "articleUrl": "https://www.ratopati.com/story/615276/newborn-baby-found-in-arughat-handed-over-to-shrestha-couple",
-      "category": "national"
-    },
-    {
-      "title": "टर्कीले रुसी एस–४०० हवाई प्रतिरक्षा प्रणाली हटायो",
-      "description": "टर्की । टर्कीले रुसमा निर्मित एस–४०० लामो दूरीको हवाई तथा क्षेप्यास्त्र प्रतिरक्षा प्रणाली आफ्नो देशबाट हटाइएको छ। टर्कीको रक्षा मन्त्रालयले बुधबार विज्ञप्ति जारी गर्दै उक्त प्रतिरक्षा प्रणाली देशबाट हटाइएको र यसबारे रक्षामन्त्रीले अमेरिकी रक्षामन्त्री पिट हेगसेथलाई पत्र पठाएको जानकारी दिएको छ। मन्त्रालयले प्रतिरक्षा प्रणाली कहाँ स्थानान्तरण गरिएको हो भन्नेब",
-      "imageUrl": "",
-      "sourceLogo": "https://nepalnews.com/favicon.ico",
-      "sourceName": "नेपालन्युज",
-      "publishedTime": "2026-12-30T15:14:41+00:00",
-      "articleUrl": "https://nepalnews.com/2026/12/30/turkey-removes-russian-s-400-air-defense-system/",
-      "category": "business"
-    },
-    {
-      "title": "बेवारिसे अवस्थामा फेला परेका शिशुले पाए संरक्षक",
-      "description": "जिल्ला अदालत गोरखाको मङ्गलबारको आदेशअनुसार शिशुलाई श्रेष्ठ दम्पतीको जिम्मा लगाइएको कार्यालय प्रमुख दशरथ शर्माले जानकारी दिए ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Shishu.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-30T15:08:27+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2087816/abandoned-baby-found-finds-a-guardian",
-      "category": "national"
-    },
-    {
-      "title": "रुद्रराज पाण्डे अदालतमा हाजिर हुने",
-      "description": "काठमाडौँ। ​नक्कली पीएचडी उपाधिविरुद्ध आवाज उठाउँदै आएका रुद्र राज पाण्डेले अदालतमा हाजिरी हुने बताएका छ्न । सामाजिक सञ्जाल फेसबुकमार्फत सार्वजनिक धारणा राख्दै उनले आगामी जनवरी ३० तारिख अर्थात माघ १६/मा नेपाल आएर अदालतमा हाजिर हुने",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/rudra-pandey_s6qgsysgeI.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-30T15:07:42+00:00",
-      "articleUrl": "https://www.ratopati.com/story/615275/rudra-raj-pandey-to-appear-in-court",
-      "category": "national"
-    },
-    {
-      "title": "डा. टकराज गुरुङले गरे गण्डकी कांग्रेसको सभापतिमा उम्मेदवारी घोषणा",
-      "description": "१५ पुस, काठमाडौं । नेपाली कांग्रेस गण्डकी प्रदेशको सभापति पदमा लमजुङका नेता डा. टकराज गुरुङले उम्मेदवारी घोषणा गरेका छन् । विद्यार्थी संगठनदेखि जिल्ला नेतृत्व र प्रदेश सरकारसम्मको जिम्मेवारी सम्हालिसकेको र त्यो अनुभव अब पार्टीको प्रदेश कार्यसमितिमा बसेर सदुपयोग गर्ने भन्दै उनले उम्मेदवारी घोषणा गरेका हुन् । उनी १४ औं महाधिवेशनबाट लमजुङ कांग्रेसको जिल्ला सभाप",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Takraj-gurung.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-30T15:04:12+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2087813/dr-takraj-gurung-announces-candidacy-for-the-post-of-president-of-gandaki-congress",
-      "category": "politics"
-    },
-    {
-      "title": "बंगलादेशका आईएम नीरलाई हेटौंडा कप बुद्धिचालको उपाधि",
-      "description": "",
-      "imageUrl": "https://www.hamrokhelkud.com/uploads/posts/att.CYEMlv5Y7HmVTLEGvPI0eaKvXacabEVfo1wwbf-RJVc-1798642964.jpeg",
-      "sourceLogo": "https://www.hamrokhelkud.com/favicon.ico",
-      "sourceName": "हाम्रो खेलकुद",
-      "publishedTime": "2026-12-30T15:02:54+00:00",
-      "articleUrl": "https://www.hamrokhelkud.com/detail/175922",
-      "category": "sports"
-    },
-    {
-      "title": "गुगलको एआई प्रविधिमाथि ह्याकरको धावा, दुई शक्तिशाली मोडलको कोड चोरी",
-      "description": "काठमाडाैँ। प्रविधि कम्पनी गुगलका दुई अत्याधुनिक कृत्रिम बौद्धिकता (एआई) मोडलको गोप्य कोड ह्याकरले चोरी गरेका छन् । क्रिसमसका बेला भएको साइबर आक्रमणमार्फत ह्याकरले गुगलका एआई प्रणालीको कोड चोरी गरेको कम्पनीले मंगलबार सार्वजनिक गरेको हो । गुगलका अनुसार",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/google_fL25FPXjIL.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-30T15:02:02+00:00",
-      "articleUrl": "https://www.ratopati.com/story/615274/hackers-attack-googles-ai-technology-steal-code-for-two-powerful-models",
-      "category": "national"
-    },
-    {
-      "title": "वर्तमान सरकार निरंकुशताको बाटोमा : महासचिव पोखरेल",
-      "description": "सिन्धुली । नेकपा (एमाले)का महासचिव शंकर पोखरेलले वर्तमान सरकार निरंकुशताको बाटोबाट अगाडि बढेको बताएका छन् । बुधबार प्रेस चौतारी नेपाल सिन्धुलीले आयोजना गरेको पत्रकार भेटघाट कार्यक्रममा उनले यस्तो बताएका हुन् । महासचिव पोखरेलले वर्तमान सरकारले विद्यार्थी संगठन, कर्मचारी संगठनको खारेजी, सल्लाहकारबाट सरकार सञ्चालन गरेर फासीवादतर्फ उन्मुख भएको बताए । उनले मनमोहन",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-30T15:00:21+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/current-government-on-the-path-to-authoritarianism-general-secretary-pokharel",
-      "category": "politics"
-    },
-    {
-      "title": "कांग्रेसको प्रदेश अधिवेशनमा प्यानलगत प्रतिस्पर्धा गर्न नपाइने",
-      "description": "प्यानल प्रवृतिले पार्टीलाइ कमजोर बनाएको र राम्रो व्यक्तित्व भएको भन्दा श्रोत साधन धेरै परिचालन गर्ने व्यक्ती हाबी भएकाले प्यानल बनाउन नपाइने व्यवस्था गर्नुपरेको पार्टीका उपसभापति डा. चन्द्र भण्डारीले बताए ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2021/01/Nepali-Congress-Protest-6.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-30T14:58:14+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2087810/panel-based-competition-will-not-be-allowed-at-the-congress-provincial-convention",
-      "category": "politics"
-    },
-    {
-      "title": "चीनको कृषि प्रशोधन उद्योगमा प्रविधिको योगदान ६४ प्रतिशत नाघ्यो",
-      "description": "काठमाडौँ । चीनको कृषि प्रशोधन उद्योगमा विज्ञान तथा प्रविधिको प्रयोग विस्तार हुँदै जाँदा कृषि उत्पादनको गुणस्तर, प्रशोधन क्षमता र आर्थिक मूल्यमा उल्लेखनीय वृद्धि भएको छ । सन् २०२५ मा चीनको कृषि उत्पादन वृद्धिमा विज्ञान तथा प्रविधिको योगदान ६४ प्रतिशतभन्दा बढी पुगेको एक प्रतिवेदनले देखाएको छ । प्रविधिको प्रयोगले परम्परागत कृषि प्रशोधन प्रणालीलाई आधुनिक, स्मार्",
-      "imageUrl": "",
-      "sourceLogo": "https://nepalnews.com/favicon.ico",
-      "sourceName": "नेपालन्युज",
-      "publishedTime": "2026-12-30T14:54:56+00:00",
-      "articleUrl": "https://nepalnews.com/2026/12/30/technologys-contribution-to-chinas-agricultural-processing-industry-exceeds-64-percent/",
-      "category": "business"
-    },
-    {
-      "title": "सुस्त छन् कर्णालीका विकास आयोजना, बजेट कार्यान्वयनमा अनेक समस्या",
-      "description": "समीक्षाका क्रममा आयोजनाको भौतिक र वित्तीय प्रगति, निर्माणपूर्वको तयारी, प्राविधिक व्यवस्थापन, जनशक्ति परिचालन र निर्माणको गुणस्तरमा कमजोरी रहेको विषय उठेका छन् ।",
-      "imageUrl": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Karnali-2.jpg",
-      "sourceLogo": "https://www.onlinekhabar.com/favicon.ico",
-      "sourceName": "अनलाइनखबर",
-      "publishedTime": "2026-12-30T14:49:17+00:00",
-      "articleUrl": "https://www.onlinekhabar.com/2026/12/2087715/karnalis-development-projects-are-slow-there-are-many-problems-in-budget-implementation",
-      "category": "national"
-    },
-    {
-      "title": "फोटोन इलेक्ट्रिक बसका चालकलाई एमएडब्लू वृद्धिको प्राविधिक तालिम",
-      "description": "काठमाडौं । एमएडब्लू वृद्धि कमर्सियल भेहिकल्स प्रालिले फोटोन इलेक्ट्रिक बसका चालकहरूका लागि प्राविधिक तालिम प्रदान गरेको छ । कम्पनीले पुस ९ देखि १४ सम्म काठमाडौंको पेप्सीकोलास्थित एमएडब्लू वृद्धि फोटोन टेक्निकल ट्रेनिङ एकेडेमीमा तालिम सञ्चालन गरेको हो । तालिम फोटोनका चीनबाट आएका प्राविधिक विशेषज्ञ एसिया प्यासिफिक रिजन इम्पावरमेन्ट एक्सपर्ट तथा सर्भिस टेक्निकल",
-      "imageUrl": "",
-      "sourceLogo": "https://dainiknepal.com/favicon.ico",
-      "sourceName": "दैनिक नेपाल",
-      "publishedTime": "2026-12-30T14:48:08+00:00",
-      "articleUrl": "https://www.dainiknepal.com/details/maw-provides-technical-training-to-foton-electric-bus-drivers",
-      "category": "national"
-    },
-    {
-      "title": "दोस्रो अन्तर्राष्ट्रिय बुद्धिचालको उपाधि बङ्गलादेशका मनोन रेजा नीरलाई",
-      "description": "काठमाडौँ, १५ पुस । दोस्रो अन्तरराष्ट्रिय बुद्धिचाल प्रतियोगिताको उपाधि बङ्गलादेशका खेलाडी मनोन रेजा नीरले जितेका छन् । हेटौँडा चेस क्लबको आयोजनामा पुस १० देखि काठमाडौँको बुद्धनगरस्थित क्वालिटी बैङ्केटमा सुरु भएको प्रतियोगितामा नीरले नौ अङ्क जोड्दै पहिलो",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/wChWI2cm44.jpg",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-30T14:46:26+00:00",
-      "articleUrl": "https://www.ratopati.com/story/615273/manon-reza-neer-of-bangladesh-wins-second-international-intellectual-title",
       "category": "national"
     }
   ]
