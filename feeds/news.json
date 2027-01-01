@@ -1,16 +1,20 @@
 {
-  "updatedAt": "2027-01-01T17:44:44.664743+00:00",
-  "lastSuccessfulUpdate": "2027-01-01T17:44:44.664743+00:00",
-  "newestPublishedTime": "2027-01-01T17:35:07+00:00",
+  "updatedAt": "2027-01-01T22:54:12.638515+00:00",
+  "lastSuccessfulUpdate": "2027-01-01T22:54:12.638515+00:00",
+  "newestPublishedTime": "2027-01-01T18:25:01+00:00",
   "status": "fresh",
   "source": "feeds/feeds.js",
   "feedCount": 34,
-  "successfulFeeds": 30,
-  "failedFeeds": 4,
+  "successfulFeeds": 29,
+  "failedFeeds": 5,
   "failedFeedDetails": [
     {
       "url": "https://www.annapurnapost.com/rss",
       "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://rajdhanidaily.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lokaantar.com/feed",
@@ -27,13 +31,43 @@
   ],
   "items": [
     {
+      "title": "महिला आयोगकी अध्यक्ष पराजुलीले भ्रष्टाचार गरेको संसदीय उपसमितिको निष्कर्ष, महाभियोग लगाउन सिफारिस",
+      "description": "प्रतिनिधिसभाको सार्वजनिक लेखा समितिअन्तर्गत गठित अध्ययन उपसमितिले राष्ट्रिय महिला आयोगकी अध्यक्ष कमलाकुमारी पराजुलीले भ्रष्टाचारजन्य कार्य गरेको निष्कर्ष निकालेको छ।",
+      "imageUrl": "",
+      "sourceLogo": "https://www.setopati.com/favicon.ico",
+      "sourceName": "सेतोपाटी",
+      "publishedTime": "2027-01-01T18:25:01+00:00",
+      "articleUrl": "https://www.setopati.com/politics/406199",
+      "category": "politics"
+    },
+    {
+      "title": "१२ बजे १२ समाचार : एमालेमा ५० वर्षे ‘मापदण्ड’प्रति असन्तुष्टि, रोकिएन देश छाड्नेको लर्को",
+      "description": "काठमाडौँ । आज मिति २०८३ साल पुस महिनाको १७ गते शुक्रबार । आज दिनभरका मुख्यमुख्य घटनाक्रमसहित रातोपाटीको रात्रिकालीन प्रस्तुति ‘रातोपाटी ब्रिफिङ’ मा १२ बजे १२ समाचार लिएर हाजिर भएका छौँ– १. इनम थुनामा काठमाडौँ जिल्ला अदालतले इनम",
+      "imageUrl": "https://npcdn.ratopati.com/media/news/untitled-1_LB2IvkqLFV.webp",
+      "sourceLogo": "https://ratopati.com/favicon.ico",
+      "sourceName": "रातोपाटी",
+      "publishedTime": "2027-01-01T18:14:00+00:00",
+      "articleUrl": "https://www.ratopati.com/story/615749/12-oclock-12-news-dissatisfaction-with-50-year-old-standards-in-uml-the-rush-to-leave-the-country-has-not-stopped",
+      "category": "politics"
+    },
+    {
+      "title": "थारू आयोगको प्रतिवेदन गण्डकी प्रदेश प्रमुखसमक्ष पेस",
+      "description": "फडिन्द्र अधिकारीकास्की, पुस १७ गते । थारू आयोग नेपालले गण्डकी प्रदेशका प्रदेश प्रमुखसमक्ष वार्षिक प्रतिवेदन पेस गरेको छ । आयोगका कार्यवाहक अध्यक्ष सुवोधसिंह थारु र सदस्य भोलाराम चौ...",
+      "imageUrl": "https://gorkhapatraonline.com/storage/media/399202/conversions/Tharu-aayog-1-original.jpg",
+      "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
+      "sourceName": "गोरखापत्र",
+      "publishedTime": "2027-01-01T17:47:51+00:00",
+      "articleUrl": "https://gorkhapatraonline.com/news/234696",
+      "category": "national"
+    },
+    {
       "title": "सरकारी निर्माण कम्पनीमार्फत भञ्ज्याङ–बेलासे सडक बन्ने",
       "description": "प्रकाश नेपालइलाम, पुस १७ गते । लामो समयदेखि अलपत्र रहेको केचना–कञ्चनजङ्घा सडक अन्तर्गत इलामको बेलासे–भञ्ज्याङ खण्ड निर्माण सम्पन्न हुन नसक्दा धुलो, हिलो र सास्ती खेप्दै आएका इलामका...",
       "imageUrl": "https://gorkhapatraonline.com/storage/media/399201/conversions/mantri-sunil-lamsal-(4)-original.jpg",
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2027-01-01T17:35:07+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234695",
+      "articleUrl": "https://gorkhapatraonline.com/news/234695",
       "category": "politics"
     },
     {
@@ -43,7 +77,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2027-01-01T17:19:30+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234694",
+      "articleUrl": "https://gorkhapatraonline.com/news/234694",
       "category": "national"
     },
     {
@@ -53,7 +87,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2027-01-01T17:12:25+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234693",
+      "articleUrl": "https://gorkhapatraonline.com/news/234693",
       "category": "national"
     },
     {
@@ -463,7 +497,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2027-01-01T15:46:40+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234691",
+      "articleUrl": "https://gorkhapatraonline.com/news/234691",
       "category": "national"
     },
     {
@@ -523,7 +557,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2027-01-01T15:35:26+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234690",
+      "articleUrl": "https://gorkhapatraonline.com/news/234690",
       "category": "politics"
     },
     {
@@ -1273,7 +1307,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2027-01-01T12:10:54+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234689",
+      "articleUrl": "https://gorkhapatraonline.com/news/234689",
       "category": "politics"
     },
     {
@@ -1333,7 +1367,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2027-01-01T11:52:10+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234688",
+      "articleUrl": "https://gorkhapatraonline.com/news/234688",
       "category": "national"
     },
     {
@@ -1353,7 +1387,7 @@
       "sourceLogo": "https://gorkhapatraonline.com/favicon.ico",
       "sourceName": "गोरखापत्र",
       "publishedTime": "2027-01-01T11:43:07+00:00",
-      "articleUrl": "https://www.gorkhapatraonline.com/news/234687",
+      "articleUrl": "https://gorkhapatraonline.com/news/234687",
       "category": "national"
     },
     {
@@ -4994,36 +5028,6 @@
       "sourceName": "दैनिक नेपाल",
       "publishedTime": "2026-12-31T15:02:56+00:00",
       "articleUrl": "https://www.dainiknepal.com/details/special-court-demands-a-bail-amount-of-10-million-rupees-from-madhav-nepal",
-      "category": "national"
-    },
-    {
-      "title": "पर्यटन बोर्डको स्थापनाको २८ वर्ष पूरा, विविध कार्यक्रमसहित वार्षिकोत्सव",
-      "description": "वार्षिकोत्सवका क्रममा गीतसङ्गीत र सांस्कृतिक नृत्य प्रस्तुत गरिएको थियो। समारोहमा सिङ्गिङ बोलको प्रत्यक्ष प्रस्तुति पनि राखिएको थियो। औपचारिक कार्यक्रमसँगै भएका विविध सांस्कृतिक तथा साङ्गीतिक प्रस्तुतिले समारोहमा उत्सवको माहोल बनाएको थियो।",
-      "imageUrl": "https://www.news24nepal.com/uploads/posts/d47743b6-7062-45a2-b47a-cbcc12e410a2-1798729227.jpg",
-      "sourceLogo": "https://www.news24nepal.com/favicon.ico",
-      "sourceName": "न्यूज २४ नेपाल",
-      "publishedTime": "2026-12-31T15:01:05+00:00",
-      "articleUrl": "https://www.news24nepal.com/detail/14368",
-      "category": "national"
-    },
-    {
-      "title": "साढे ३ केजी गाँजा ‘हाइड्रोपोनिक विड’ सहित दुई भारतीय नागरिक पक्राउ",
-      "description": "काठमाडौँ । प्रहरीले थाइल्याण्डबाट मलेसिया हुँदै काठमाडौँ ल्याएको साढे ३ केजी गाँजा ‘हाइड्रोपोनिक विड’ सहित दुई जना भारतीय नागरिकलाई पक्राउ गरेको छ । लागुऔषध नियन्त्रण ब्यूराेको शाखा कार्यालय त्रिभुवन अन्तर्राष्ट्रिय विमानस्थलबाट खटिएको प्रहरीले उनीहरूलाई पक्राउ",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/pakrau_SEqK6vStd5.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-31T14:59:24+00:00",
-      "articleUrl": "https://www.ratopati.com/story/615510/two-indian-nationals-arrested-with-35-kg-of-marijuana-hydroponic-weed",
-      "category": "national"
-    },
-    {
-      "title": "१० उपसचिवकाे सरुवा, काे कहाँ ? (सूची)",
-      "description": "काठमाडाैँ ।भूमि व्यवस्था,सहकारी,संघीय मामिला तथा सामान्य प्रशासन मन्त्रालयले १० जना उपसचिवकाे सरुवा गरेकाे छ । बिहीबारकाे मन्त्रालयस्तरीय निर्णयअनुसार उनीहरूकाे सरुवा गरिएकाे हाे। सूची",
-      "imageUrl": "https://npcdn.ratopati.com/media/news/karmachari_0Pir7QnIjy.webp",
-      "sourceLogo": "https://ratopati.com/favicon.ico",
-      "sourceName": "रातोपाटी",
-      "publishedTime": "2026-12-31T14:55:15+00:00",
-      "articleUrl": "https://www.ratopati.com/story/615509/transfer-of-10-deputy-secretaries-who-is-where-list",
       "category": "national"
     }
   ]
